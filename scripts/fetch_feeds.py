@@ -372,7 +372,7 @@ def build_feed(config, previous, fetcher, now, no_fetch=False):
         age = timedelta(days=src["maxAgeDays"]) if "maxAgeDays" in src else max_age
         kept = [i for i in merged.values() if picks or parse_iso(i["published"]) >= now - age]
         kept.sort(key=lambda i: (i["published"], i["id"]), reverse=True)
-        kept = kept[:per_source]
+        kept = kept[:src.get("maxPerSource", per_source)]
         if no_fetch:
             state = "ok" if kept else "pending"
         else:

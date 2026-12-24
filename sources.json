@@ -90,7 +90,9 @@
         "breach"
       ],
       "maxPerSource": 8,
-      "disclosure": "Also sells subscriptions and services."
+      "disclosure": "Also sells subscriptions and services.",
+      "topicsOnly": true,
+      "exclude_regex": "BreachForums"
     },
     {
       "id": "krebs",
@@ -108,7 +110,8 @@
       ],
       "topics": [
         "breach"
-      ]
+      ],
+      "topicsOnly": true
     },
     {
       "id": "commprep",
@@ -131,19 +134,24 @@
     },
     {
       "id": "wes",
-      "name": "Wes Fryer: Media Literacy with Wes",
+      "name": "Wes Fryer: newsletters and blogs",
       "short": "Wes Fryer",
       "kind": "stream",
       "type": "Educator",
-      "description": "My own newsletter. Only posts about scams, security, and getting prepared are shown here.",
-      "homepage": "https://wfryer.substack.com",
+      "description": "My own writing. Only posts about scams, security, and getting prepared are shown here.",
+      "homepage": "https://wesfryer.com/newsroom/",
       "fetch": [
+        {
+          "type": "rss",
+          "url": "https://wesfryer.com/feed.xml"
+        },
         {
           "type": "rss",
           "url": "https://wfryer.substack.com/feed"
         }
       ],
-      "maxAgeDays": 180
+      "maxAgeDays": 180,
+      "url_regex": "wfryer\\.substack\\.com|learningsigns\\.wesfryer\\.com|speedofcreativity\\.org"
     },
     {
       "id": "picks",
@@ -203,7 +211,8 @@
       "topics": [
         "deep"
       ],
-      "topicsOnly": true
+      "topicsOnly": true,
+      "maxPerSource": 6
     },
     {
       "id": "hunt",
@@ -223,7 +232,8 @@
       "topics": [
         "deep"
       ],
-      "topicsOnly": true
+      "topicsOnly": true,
+      "maxPerSource": 6
     },
     {
       "id": "sn",

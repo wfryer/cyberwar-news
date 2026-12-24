@@ -273,7 +273,8 @@ class CyberwarTests(unittest.TestCase):
     def run_one(self, sid, *titles):
         cfg = self.cfg()
         src = [s for s in cfg["sources"] if s["id"] == sid][0]
-        items = "".join(f"<item><title>{t}</title><link>https://www.ic3.gov/PSA/{i}</link>"
+        base = "https://wfryer.substack.com/p/" if sid == "wes" else "https://www.ic3.gov/PSA/"
+        items = "".join(f"<item><title>{t}</title><link>{base}{i}</link>"
                         "<pubDate>Sun, 01 Nov 2026 12:00:00 GMT</pubDate></item>"
                         for i, t in enumerate(titles))
         rss = f"<rss><channel>{items}</channel></rss>".encode()
@@ -293,6 +294,14 @@ class CyberwarTests(unittest.TestCase):
         got = self.run_one("wes", "Speed Dating Feedback for Scratch Projects",
                            "Password Manager Tips", "Ready for power outages")
         self.assertEqual(got, {"Password Manager Tips": ["do"], "Ready for power outages": ["prepare"]})
+
+    def test_max_items_can_be_set_per_source(self):
+        items = "".join(f"<item><title>Episode {n}</title><link>https://example.org/{n}</link>"
+                        f"<pubDate>Sun, 0{n} Oct 2026 12:00:00 GMT</pubDate></item>" for n in range(1, 6))
+        src = {"id": "s", "name": "S", "kind": "stream", "maxPerSource": 2,
+               "fetch": [{"type": "rss", "url": "https://example.org/f"}]}
+        rss = f"<rss><channel>{items}</channel></rss>".encode()
+        self.assertEqual(len(ff.build_feed({"sources": [src]}, {}, lambda u: rss, NOW)["items"]), 2)
 
     def test_podcasts_stay_in_go_deeper(self):
         self.assertEqual(self.run_one("sn", "Major ransomware breach explained"),

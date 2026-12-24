@@ -164,28 +164,6 @@
  ],
  "items": [
   {
-   "id": "6885bf8c5aa8",
-   "source": "hibp",
-   "title": "CCIJP - 84,944 breached accounts",
-   "url": "https://haveibeenpwned.com/Breach/CCIJP",
-   "published": "2026-12-24T16:26:38Z",
-   "summary": "In December 2026, data from the Commission de la carte d'identité des journalistes professionnels (CCIJP) was published to a hacking forum . Responsible for issuing press cards to professional journalists in France, the CCIJP confirmed…",
-   "topics": [
-    "breach"
-   ]
-  },
-  {
-   "id": "e6017a7d53db",
-   "source": "hibp",
-   "title": "Stanley Black & Decker - 4,571,203 breached accounts",
-   "url": "https://haveibeenpwned.com/Breach/StanleyBlackAndDecker",
-   "published": "2026-12-23T18:38:13Z",
-   "summary": "In December 2026, the Redwire extortion group claimed to have breached tool manufacturer Stanley Black & Decker , the parent company of brands including DeWalt, Craftsman and Black+Decker. Redwire subsequently published over 7M support…",
-   "topics": [
-    "breach"
-   ]
-  },
-  {
    "id": "6814cdb1dd01",
    "source": "sn",
    "title": "Gemini Titanium - When Malware Warns You",
@@ -194,17 +172,6 @@
    "summary": "Google crashes back into the AI frontlines with Gemini Titanium, a cyber defense powerhouse that's stirring up the race to find and fix code vulnerabilities before attackers do. With more AI-driven bugs and exploits surfacing than ever…",
    "topics": [
     "deep"
-   ]
-  },
-  {
-   "id": "c529b7d71ebb",
-   "source": "krebs",
-   "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
-   "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
-   "published": "2026-12-21T23:05:56Z",
-   "summary": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime…",
-   "topics": [
-    "breach"
    ]
   },
   {
@@ -241,17 +208,6 @@
    ]
   },
   {
-   "id": "aa26dc82ae85",
-   "source": "hibp",
-   "title": "Nestlé - 1,048,287 breached accounts",
-   "url": "https://haveibeenpwned.com/Breach/Nestle",
-   "published": "2026-12-20T07:18:08Z",
-   "summary": "In December 2026, reports emerged of a data breach at Swiss food and beverage company Nestlé . The extortion group The Cabal subsequently published a copy of Nestlé's Microsoft Entra ID directory containing almost 1M employee and external…",
-   "topics": [
-    "breach"
-   ]
-  },
-  {
    "id": "6cc0341029ad",
    "source": "ic3",
    "title": "North Korean TraderTraitor Operated Fictitious Company \"CITA Lab\" to Target Blockchain and Cryptocurrency Company DevOps Employees",
@@ -282,18 +238,6 @@
    "summary": "Legal battles in Europe and the US are forcing major DNS providers to block or pull out of entire countries, raising urgent questions about censorship, precedent, and the future of an open internet. A very rough week for Microsoft's IIS…",
    "topics": [
     "deep"
-   ]
-  },
-  {
-   "id": "8d286c5d2a39",
-   "source": "krebs",
-   "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
-   "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-   "published": "2026-12-16T03:00:29Z",
-   "summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms…",
-   "topics": [
-    "breach",
-    "prepare"
    ]
   },
   {
@@ -330,40 +274,6 @@
    ]
   },
   {
-   "id": "2cad4c152a5e",
-   "source": "hibp",
-   "title": "Fnatic - 269,727 breached accounts",
-   "url": "https://haveibeenpwned.com/Breach/Fnatic",
-   "published": "2026-12-12T15:59:56Z",
-   "summary": "In December 2026, the esports organisation Fnatic suffered a data breach that exposed 270k unique email addresses. The compromised data also included usernames, countries, dates of birth, linked social media profiles, membership purchases…",
-   "topics": [
-    "breach",
-    "do"
-   ]
-  },
-  {
-   "id": "548024698358",
-   "source": "krebs",
-   "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
-   "url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
-   "published": "2026-12-11T13:07:34Z",
-   "summary": "Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation. In the weeks since…",
-   "topics": [
-    "breach"
-   ]
-  },
-  {
-   "id": "f75f8f459aef",
-   "source": "hibp",
-   "title": "BreachForums (breached.st) - 330,428 breached accounts",
-   "url": "https://haveibeenpwned.com/Breach/BreachForumsBreachedSt",
-   "published": "2026-12-10T22:12:44Z",
-   "summary": "In December 2026, a data breach of the breached.st incarnation of the BreachForums hacking forum was published to a rival forum . The data contained 330k unique email addresses along with usernames and display names, with account creation…",
-   "topics": [
-    "breach"
-   ]
-  },
-  {
    "id": "44f91159e5aa",
    "source": "ftc",
    "title": "Looking for seasonal work? Steer clear of job scams",
@@ -386,17 +296,6 @@
    ]
   },
   {
-   "id": "a1a2256693ca",
-   "source": "krebs",
-   "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
-   "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
-   "published": "2026-12-09T00:42:14Z",
-   "summary": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet…",
-   "topics": [
-    "breach"
-   ]
-  },
-  {
    "id": "e8b37d47f56a",
    "source": "hunt",
    "title": "Weekly Update 533: The LifeStance Breach",
@@ -405,17 +304,6 @@
    "summary": "Presently sponsored by: Report URI: Guarding you from rogue JavaScript! Don’t get pwned; get real-time alerts & prevent breaches #SecureYourSite It's telling that, as I sit here in Vienna just 4 and a bit days after recording this, the…",
    "topics": [
     "deep"
-   ]
-  },
-  {
-   "id": "f4fc4b05ff12",
-   "source": "hibp",
-   "title": "DoorDash (2026) - 273,905,108 breached accounts",
-   "url": "https://haveibeenpwned.com/Breach/DoorDash2026",
-   "published": "2026-12-07T06:46:10Z",
-   "summary": "In November 2026, DoorDash identified an AI-powered cyberattack and subsequent data breach they believe commenced in October . A group calling themselves \"The Cabal\" later claimed responsibility for the breach and published a sample of…",
-   "topics": [
-    "breach"
    ]
   },
   {
@@ -438,51 +326,6 @@
    "summary": "By BCP Staff Have you gotten something in the mail about a home warranty, seeming to be from your mortgage or utility company? It might have gotten your attention with language like “final notice” or “immediate response required” at the…",
    "topics": [
     "do"
-   ]
-  },
-  {
-   "id": "91b8f15b2bba",
-   "source": "hibp",
-   "title": "LifeStance - 1,683,676 breached accounts",
-   "url": "https://haveibeenpwned.com/Breach/LifeStance",
-   "published": "2026-12-02T20:04:17Z",
-   "summary": "In December 2026, the Redwire ransomware group published data they claimed to have obtained from LifeStance Health . The group sent emails directly to patients of the mental and behavioural health services provider, claiming the company…",
-   "topics": [
-    "breach"
-   ]
-  },
-  {
-   "id": "90ac76e5f96e",
-   "source": "krebs",
-   "title": "Lawmakers Probe Data Security at ID Verification Firms",
-   "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
-   "published": "2026-12-02T15:17:48Z",
-   "summary": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers…",
-   "topics": [
-    "breach"
-   ]
-  },
-  {
-   "id": "1e5c66d669da",
-   "source": "hibp",
-   "title": "BreachForums (2026) - 711,462 breached accounts",
-   "url": "https://haveibeenpwned.com/Breach/BreachForums2026",
-   "published": "2026-12-02T06:50:23Z",
-   "summary": "In December 2026, a recent incarnation of the BreachForums hacking forum was breached by a rival forum and its data published publicly . The data included 711k unique email addresses belonging to both registered users and individuals whose…",
-   "topics": [
-    "breach",
-    "do"
-   ]
-  },
-  {
-   "id": "0896b9d6e5ec",
-   "source": "hibp",
-   "title": "ARTE - 576,724 breached accounts",
-   "url": "https://haveibeenpwned.com/Breach/ARTE",
-   "published": "2026-12-02T05:03:09Z",
-   "summary": "In November 2026, data from several services operated by the French-German broadcaster ARTE was published to a public hacking forum . The data included 577k unique email addresses, with approximately 20% of the addresses appearing…",
-   "topics": [
-    "breach"
    ]
   },
   {
@@ -527,18 +370,6 @@
    "summary": "Presently sponsored by: Report URI: Guarding you from rogue JavaScript! Don’t get pwned; get real-time alerts & prevent breaches #SecureYourSite It's kinda freaky reading a blog post written about my own emails . It's so familiar, yet so…",
    "topics": [
     "deep"
-   ]
-  },
-  {
-   "id": "241dcbe4c5c6",
-   "source": "hibp",
-   "title": "Decathlon - 137,535 breached accounts",
-   "url": "https://haveibeenpwned.com/Breach/Decathlon",
-   "published": "2026-11-29T23:50:14Z",
-   "summary": "In November 2026, French sporting goods retailer Decathlon suffered a data breach at one of its external service providers . The data was subsequently published to a popular hacking forum and contained 138k unique email addresses alongside…",
-   "topics": [
-    "breach",
-    "do"
    ]
   },
   {
@@ -588,18 +419,6 @@
    ]
   },
   {
-   "id": "a5fabf1bfd91",
-   "source": "hibp",
-   "title": "Bromcom - 355,051 breached accounts",
-   "url": "https://haveibeenpwned.com/Breach/Bromcom",
-   "published": "2026-11-23T06:36:04Z",
-   "summary": "In September 2026, UK education software provider Bromcom suffered a data breach involving a legacy single sign-on (SSO) registration system . The incident exposed 355k unique email addresses belonging to staff and pupils at UK schools…",
-   "topics": [
-    "breach",
-    "do"
-   ]
-  },
-  {
    "id": "50699f46d53a",
    "source": "hunt",
    "title": "Weekly Update 531: Optimizely. Script Dependencies & Third Parties",
@@ -611,40 +430,6 @@
    ]
   },
   {
-   "id": "93138fbb4db2",
-   "source": "krebs",
-   "title": "CTO of ‘RansomwareHelp’ Indicted for Wire Fraud",
-   "url": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
-   "published": "2026-11-21T00:36:39Z",
-   "summary": "The chief technology officer and co-founder of ransomwarehelp.com, a six year old Florida business that claimed to use \"advanced cryptographic tools\" to restore data locked by ransomware, has been charged with wire fraud after an FBI sting…",
-   "topics": [
-    "breach"
-   ]
-  },
-  {
-   "id": "dd12a24b0183",
-   "source": "hibp",
-   "title": "Too Lost - 724,323 breached accounts",
-   "url": "https://haveibeenpwned.com/Breach/TooLost",
-   "published": "2026-11-20T19:17:16Z",
-   "summary": "In November 2026, an unauthorised party claimed to have obtained data from the music distributor for independent artists, Too Lost. The data contained 724k unique email addresses belonging to artists, their collaborators and fans. Some…",
-   "topics": [
-    "breach",
-    "do"
-   ]
-  },
-  {
-   "id": "e16e6ae134e9",
-   "source": "hibp",
-   "title": "Careers360 - 3,609,421 breached accounts",
-   "url": "https://haveibeenpwned.com/Breach/Careers360",
-   "published": "2026-11-20T03:44:54Z",
-   "summary": "In November 2026, data allegedly taken from the Indian education and careers platform Careers360 appeared on a public hacking forum . The 22M records included 3.6M unique email addresses alongside names, phone numbers, genders and caste…",
-   "topics": [
-    "breach"
-   ]
-  },
-  {
    "id": "6e6775f9771c",
    "source": "sn",
    "title": "Formal Code Verification - When All Your Apps Go Dark",
@@ -653,17 +438,6 @@
    "summary": "What if AI could finally prove your code is bug-free? A new advance out of MIT and Google DeepMind is redefining what's possible in software verification—and it could mean a future with provably correct code, not just wishful thinking…",
    "topics": [
     "deep"
-   ]
-  },
-  {
-   "id": "c55996444218",
-   "source": "krebs",
-   "title": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
-   "url": "https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/",
-   "published": "2026-11-18T02:52:04Z",
-   "summary": "At least 178 top web destinations unwittingly served a variety of malware exploits against visitors over the past 24 hours thanks to a security vulnerability involving Optimizely, a company that helps websites customize user experiences…",
-   "topics": [
-    "breach"
    ]
   },
   {
@@ -689,41 +463,6 @@
    ]
   },
   {
-   "id": "8900726e7a13",
-   "source": "hibp",
-   "title": "CastleRAT - 430,557 breached accounts",
-   "url": "https://haveibeenpwned.com/Breach/CastleRAT",
-   "published": "2026-11-13T05:41:32Z",
-   "summary": "In November 2026, Europol and international law enforcement partners dismantled infrastructure supporting several malware operations . Among them was CastleRAT, a remote access trojan (RAT) that enabled criminals to remotely control…",
-   "topics": [
-    "breach",
-    "do"
-   ]
-  },
-  {
-   "id": "8cdc4a0f74c8",
-   "source": "krebs",
-   "title": "Who Runs the Ransomware Group Qilin?",
-   "url": "https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/",
-   "published": "2026-11-11T18:06:01Z",
-   "summary": "The cybercrime group Qilin has emerged as the world's most active ransomware affiliate program, claiming at least 365 victim organizations in the past three months alone. But even top Russian hackers make operational security mistakes, and…",
-   "topics": [
-    "breach"
-   ]
-  },
-  {
-   "id": "fe1c08740164",
-   "source": "hibp",
-   "title": "YouHack - 7,160,849 breached accounts",
-   "url": "https://haveibeenpwned.com/Breach/YouHack",
-   "published": "2026-11-11T07:29:19Z",
-   "summary": "In May 2013, the Russian-language hacking forum YouHack suffered a data breach that was later redistributed as part of a larger corpus of data . The breach exposed 107k forum members' email addresses, usernames, IP addresses and MD5…",
-   "topics": [
-    "breach",
-    "do"
-   ]
-  },
-  {
    "id": "149cd5848c6b",
    "source": "sn",
    "title": "The hole in OpenSSH - Password Bypass in Plain Sight",
@@ -732,17 +471,6 @@
    "summary": "From hacked French refrigerators igniting fires to a massive OpenSSH authentication bug hiding in plain sight for a decade, this week's stories expose how lapses in basic security ripple into chaos—and why AI is now both a weapon and…",
    "topics": [
     "deep"
-   ]
-  },
-  {
-   "id": "9364f9baac68",
-   "source": "krebs",
-   "title": "Microsoft Fixes Nearly 1,100 Security Vulnerabilities",
-   "url": "https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/",
-   "published": "2026-11-10T21:55:03Z",
-   "summary": "Microsoft did another four-digit patch drop today, releasing updates to fix almost 1,100 security vulnerabilities in its Windows operating systems and supported software. This month's Patch Tuesday addresses 63 critical flaws -- including…",
-   "topics": [
-    "breach"
    ]
   },
   {
@@ -765,17 +493,6 @@
    "summary": "Presently sponsored by: Report URI: Guarding you from rogue JavaScript! Don’t get pwned; get real-time alerts & prevent breaches #SecureYourSite The kids-and-social-media discussion is just dumb. It's not the premise of delaying their…",
    "topics": [
     "deep"
-   ]
-  },
-  {
-   "id": "49bf8b366c47",
-   "source": "krebs",
-   "title": "Want to Rent an Internet Address at the White House?",
-   "url": "https://krebsonsecurity.com/2026/11/want-to-rent-an-internet-address-at-the-white-house/",
-   "published": "2026-11-05T04:36:17Z",
-   "summary": "Several staffers at the White House are using computers or mobile devices equipped with residential proxy services that render their internet address available for others to rent, security experts warned today. One of the proxy services is…",
-   "topics": [
-    "breach"
    ]
   },
   {
