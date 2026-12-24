@@ -6,7 +6,7 @@ The feed behind [cyberwar.wesfryer.com/news](https://cyberwar.wesfryer.com/news/
 
 1. `sources.json` lists every source, who is behind it, and how to fetch it.
 2. `scripts/fetch_feeds.py` (Python standard library only) reads each source and writes `feed.json`.
-3. `.github/workflows/update-feed.yml` runs the script every 30 minutes and commits `feed.json` only when something changed.
+3. `.github/workflows/update-feed.yml` runs the script every 30 minutes, and whenever the source list or script changes. It commits `feed.json` only when something changed.
 4. The News page on the website reads `feed.json` from this repository.
 
 ## What belongs in this feed

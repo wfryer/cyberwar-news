@@ -5,6 +5,13 @@ on:
     # GitHub may delay scheduled runs by several minutes during busy periods.
     - cron: "*/30 * * * *"
   workflow_dispatch:
+  # Also run right away when the source list or the script changes.
+  push:
+    branches: [main]
+    paths:
+      - "sources.json"
+      - "scripts/**"
+      - ".github/workflows/update-feed.yml"
 
 permissions:
   contents: write
