@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T18:11:50Z",
+ "generatedAt": "2026-12-24T19:09:03Z",
  "sources": [
   {
    "id": "ftc",
@@ -182,8 +182,7 @@
    "published": "2026-08-06T12:00:00Z",
    "summary": "Over three hours. Contains profanity. A longtime investigator of major hacks describes who attacks us and why.",
    "topics": [
-    "deep",
-    "breach"
+    "deep"
    ],
    "dateOnly": true
   },

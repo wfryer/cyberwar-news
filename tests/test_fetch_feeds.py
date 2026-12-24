@@ -294,6 +294,10 @@ class CyberwarTests(unittest.TestCase):
                            "Password Manager Tips", "Ready for power outages")
         self.assertEqual(got, {"Password Manager Tips": ["do"], "Ready for power outages": ["prepare"]})
 
+    def test_podcasts_stay_in_go_deeper(self):
+        self.assertEqual(self.run_one("sn", "Major ransomware breach explained"),
+                         {"Major ransomware breach explained": ["deep"]})
+
     def test_source_defaults_and_exclusions(self):
         self.assertEqual(self.run_one("hibp", "Nestle - 1,048,287 breached accounts"),
                          {"Nestle - 1,048,287 breached accounts": ["breach"]})

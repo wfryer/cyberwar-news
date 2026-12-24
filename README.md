@@ -25,6 +25,7 @@ Left out: general consumer finance, product news, politics, and technical bullet
 Edit `sources.json`. Useful settings for a source:
 
 - `topics`: topics every item from this source belongs to, such as `["breach"]`
+- `topicsOnly`: use only the `topics` listed, and ignore the word lists
 - `exclude_regex`: drop items whose title matches
 - `maxAgeDays`: keep older items from sources that post rarely
 - `disclosure`: what the source sells or invests in

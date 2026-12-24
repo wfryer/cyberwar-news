@@ -181,7 +181,8 @@
       "disclosure": "Perlroth invests in cybersecurity companies. Mandia runs Armadin, an AI security company, and Peña is a founder there.",
       "topics": [
         "deep"
-      ]
+      ],
+      "topicsOnly": true
     },
     {
       "id": "thief",
@@ -201,7 +202,8 @@
       "disclosure": "Made with Rubrik, a company that sells security products.",
       "topics": [
         "deep"
-      ]
+      ],
+      "topicsOnly": true
     },
     {
       "id": "hunt",
@@ -220,7 +222,8 @@
       "disclosure": "Have I Been Pwned also sells subscriptions and services.",
       "topics": [
         "deep"
-      ]
+      ],
+      "topicsOnly": true
     },
     {
       "id": "sn",
@@ -240,7 +243,8 @@
       "topics": [
         "deep"
       ],
-      "maxPerSource": 4
+      "maxPerSource": 4,
+      "topicsOnly": true
     }
   ]
 }

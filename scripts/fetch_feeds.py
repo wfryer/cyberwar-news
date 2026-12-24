@@ -253,6 +253,8 @@ def safe_http_url(url):
 def find_topics(src, topics, text):
     """Topic ids for an item: the source's own defaults plus any that match."""
     found = list(src.get("topics", []))
+    if src.get("topicsOnly"):
+        return found
     for name, pattern in topics.items():
         if name not in found and re.search(pattern, text, re.I):
             found.append(name)
