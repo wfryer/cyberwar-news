@@ -1,0 +1,203 @@
+{
+ "generatedAt": "2026-12-24T18:11:50Z",
+ "sources": [
+  {
+   "id": "ftc",
+   "name": "Federal Trade Commission consumer alerts",
+   "short": "FTC",
+   "kind": "stream",
+   "type": "U.S. government agency",
+   "description": "Short, plain-language warnings about current scams, with steps to protect yourself. Only alerts about scams, hacking, and identity theft are shown here.",
+   "homepage": "https://consumer.ftc.gov/consumer-alerts",
+   "status": {
+    "state": "pending",
+    "itemCount": 0,
+    "newest": null
+   }
+  },
+  {
+   "id": "ic3",
+   "name": "FBI Internet Crime Complaint Center",
+   "short": "FBI",
+   "kind": "stream",
+   "type": "U.S. government agency",
+   "description": "Public warnings from the FBI about internet crimes, including scams that use AI. Some alerts are written for businesses.",
+   "homepage": "https://www.ic3.gov/PSA",
+   "status": {
+    "state": "pending",
+    "itemCount": 0,
+    "newest": null
+   }
+  },
+  {
+   "id": "itrc",
+   "name": "Identity Theft Resource Center",
+   "short": "ITRC",
+   "kind": "stream",
+   "type": "Nonprofit organization",
+   "description": "Help and advice for people whose identity or personal information was stolen.",
+   "homepage": "https://www.idtheftcenter.org",
+   "status": {
+    "state": "pending",
+    "itemCount": 0,
+    "newest": null
+   }
+  },
+  {
+   "id": "hibp",
+   "name": "Have I Been Pwned: latest breaches",
+   "short": "Have I Been Pwned",
+   "kind": "stream",
+   "type": "Free tool",
+   "description": "A running list of data breaches, showing what was stolen and how many accounts were affected. Created by Troy Hunt.",
+   "homepage": "https://haveibeenpwned.com",
+   "disclosure": "Also sells subscriptions and services.",
+   "status": {
+    "state": "pending",
+    "itemCount": 0,
+    "newest": null
+   }
+  },
+  {
+   "id": "krebs",
+   "name": "Brian Krebs: Krebs on Security",
+   "short": "Krebs",
+   "kind": "stream",
+   "type": "Independent journalist",
+   "description": "In-depth investigations of cybercrime and the people behind it.",
+   "homepage": "https://krebsonsecurity.com",
+   "status": {
+    "state": "pending",
+    "itemCount": 0,
+    "newest": null
+   }
+  },
+  {
+   "id": "commprep",
+   "name": "Wes Fryer: Communitarian Prepper videos",
+   "short": "Communitarian Prepper",
+   "kind": "stream",
+   "type": "Educator",
+   "description": "My videos about getting ready for outages and emergencies with your family and neighbors.",
+   "homepage": "https://commprep.wesfryer.com",
+   "status": {
+    "state": "pending",
+    "itemCount": 0,
+    "newest": null
+   }
+  },
+  {
+   "id": "wes",
+   "name": "Wes Fryer: Media Literacy with Wes",
+   "short": "Wes Fryer",
+   "kind": "stream",
+   "type": "Educator",
+   "description": "My own newsletter. Only posts about scams, security, and getting prepared are shown here.",
+   "homepage": "https://wfryer.substack.com",
+   "status": {
+    "state": "pending",
+    "itemCount": 0,
+    "newest": null
+   }
+  },
+  {
+   "id": "picks",
+   "name": "Wes' picks: interviews",
+   "short": "Wes' picks",
+   "kind": "stream",
+   "type": "Hand-picked interviews",
+   "description": "Longer interviews I recommend with Nicole Perlroth and Kevin Mandia. They appear on many different shows, so I add these by hand.",
+   "homepage": "https://cyberwar.wesfryer.com/watch/",
+   "disclosure": "Perlroth invests in cybersecurity companies. Mandia runs Armadin, an AI security company, and Peña is a founder there.",
+   "status": {
+    "state": "ok",
+    "itemCount": 3,
+    "newest": "2026-11-24T12:00:00Z"
+   }
+  },
+  {
+   "id": "thief",
+   "name": "Nicole Perlroth: To Catch a Thief podcast",
+   "short": "To Catch a Thief",
+   "kind": "stream",
+   "type": "Podcast",
+   "description": "A documentary series about hacking by other countries. Season 2 is about North Korea.",
+   "homepage": "https://www.rubrik.com/lp/to-catch-a-thief-podcast.html",
+   "disclosure": "Made with Rubrik, a company that sells security products.",
+   "status": {
+    "state": "pending",
+    "itemCount": 0,
+    "newest": null
+   }
+  },
+  {
+   "id": "hunt",
+   "name": "Troy Hunt",
+   "short": "Troy Hunt",
+   "kind": "stream",
+   "type": "Security researcher",
+   "description": "Creator of Have I Been Pwned, the free website that checks whether your email address was in a data breach.",
+   "homepage": "https://www.troyhunt.com",
+   "disclosure": "Have I Been Pwned also sells subscriptions and services.",
+   "status": {
+    "state": "pending",
+    "itemCount": 0,
+    "newest": null
+   }
+  },
+  {
+   "id": "sn",
+   "name": "Steve Gibson and Leo Laporte: Security Now",
+   "short": "Security Now",
+   "kind": "stream",
+   "type": "Podcast",
+   "description": "A weekly show that explains security news in detail. Episodes are long and can get technical.",
+   "homepage": "https://twit.tv/shows/security-now",
+   "disclosure": "Includes paid ads from sponsors, some of them security companies. Gibson also sells software.",
+   "status": {
+    "state": "pending",
+    "itemCount": 0,
+    "newest": null
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "080a08da7bc0",
+   "source": "picks",
+   "title": "Nicole Perlroth on The Ezra Klein Show",
+   "url": "https://www.youtube.com/watch?v=f1jI38-E0rQ",
+   "published": "2026-11-24T12:00:00Z",
+   "summary": "About an hour. A former New York Times cybersecurity reporter explains what AI is changing.",
+   "topics": [
+    "deep"
+   ],
+   "dateOnly": true
+  },
+  {
+   "id": "4138344934a7",
+   "source": "picks",
+   "title": "Kevin Mandia on the Shawn Ryan Show",
+   "url": "https://www.youtube.com/watch?v=PKmcJscwh4o",
+   "published": "2026-08-06T12:00:00Z",
+   "summary": "Over three hours. Contains profanity. A longtime investigator of major hacks describes who attacks us and why.",
+   "topics": [
+    "deep",
+    "breach"
+   ],
+   "dateOnly": true
+  },
+  {
+   "id": "7464d6019e05",
+   "source": "picks",
+   "title": "Nicole Perlroth and Evan Peña with Cybercrime Magazine",
+   "url": "https://www.youtube.com/watch?v=0Vrc756olgQ",
+   "published": "2026-04-03T12:00:00Z",
+   "summary": "16 minutes. A short interview recorded at a cybersecurity conference.",
+   "topics": [
+    "deep"
+   ],
+   "dateOnly": true
+  }
+ ]
+}
