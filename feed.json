@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T13:43:37Z",
+ "generatedAt": "2026-12-25T13:44:38Z",
  "sources": [
   {
    "id": "ftc",
@@ -40,7 +40,7 @@
    "status": {
     "state": "ok",
     "itemCount": 6,
-    "newest": "2026-12-25T13:43:37Z"
+    "newest": "2026-12-16T12:00:00Z"
    }
   },
   {
@@ -206,85 +206,6 @@
   }
  ],
  "items": [
-  {
-   "id": "f51c85126571",
-   "source": "nca",
-   "title": "Microsoft Down, FAA Ground Stop, Optimizely Hack, Apple Outage: What's Going On, What's Next, and What to Do",
-   "url": "https://www.staysafeonline.org/articles/microsoft-down-faa-ground-stop-optimizely-hack-apple-outage-what-s-going-on-what-s-next-and-what-to-do",
-   "published": "2026-12-25T13:43:37Z",
-   "summary": "",
-   "topics": [
-    "do",
-    "prepare"
-   ],
-   "dateApprox": true,
-   "titleFromPage": true
-  },
-  {
-   "id": "82630bc5fc7e",
-   "source": "nca",
-   "title": "What to Do If Your Phone Is Stolen or Lost: How to Protect Your Accounts and Personal Info",
-   "url": "https://www.staysafeonline.org/articles/what-to-do-if-your-phone-is-stolen-or-lost-how-to-protect-your-accounts-and-personal-info",
-   "published": "2026-12-25T13:43:37Z",
-   "summary": "",
-   "topics": [
-    "do"
-   ],
-   "dateApprox": true,
-   "titleFromPage": true
-  },
-  {
-   "id": "5bd810897a11",
-   "source": "nca",
-   "title": "Manage Your Privacy Settings",
-   "url": "https://www.staysafeonline.org/articles/manage-your-privacy-settings",
-   "published": "2026-12-25T13:43:37Z",
-   "summary": "",
-   "topics": [
-    "do"
-   ],
-   "dateApprox": true,
-   "titleFromPage": true
-  },
-  {
-   "id": "4546396d9b5b",
-   "source": "nca",
-   "title": "7 Online Safety Predictions for 2027: How We Can Push for More Resilience and Better System Design",
-   "url": "https://www.staysafeonline.org/articles/7-online-safety-predictions-for-2027-how-we-can-push-for-more-resilience-and-better-system-design",
-   "published": "2026-12-25T13:43:37Z",
-   "summary": "",
-   "topics": [
-    "do"
-   ],
-   "dateApprox": true,
-   "titleFromPage": true
-  },
-  {
-   "id": "382d2f219be4",
-   "source": "nca",
-   "title": "Safe Online Holiday Shopping: 9 Tips to Avoid Scams in 2026",
-   "url": "https://www.staysafeonline.org/articles/safe-online-holiday-shopping-9-tips-to-avoid-scams-in-2026",
-   "published": "2026-12-25T13:43:37Z",
-   "summary": "",
-   "topics": [
-    "do"
-   ],
-   "dateApprox": true,
-   "titleFromPage": true
-  },
-  {
-   "id": "05793ec7f601",
-   "source": "nca",
-   "title": "Celebrating Unsung Heroes This Critical Infrastructure Security and Resilience Month: How Organizations Can Prepare for Disruptions",
-   "url": "https://www.staysafeonline.org/articles/celebrating-unsung-heroes-this-critical-infrastructure-security-and-resilience-month-how-organizations-can-prepare-for-disruptions",
-   "published": "2026-12-25T13:43:37Z",
-   "summary": "",
-   "topics": [
-    "do"
-   ],
-   "dateApprox": true,
-   "titleFromPage": true
-  },
   {
    "id": "6885bf8c5aa8",
    "source": "hibp",
@@ -495,6 +416,32 @@
    ]
   },
   {
+   "id": "5bd810897a11",
+   "source": "nca",
+   "title": "Manage Your Privacy Settings",
+   "url": "https://www.staysafeonline.org/articles/manage-your-privacy-settings",
+   "published": "2026-12-16T12:00:00Z",
+   "summary": "",
+   "topics": [
+    "do"
+   ],
+   "dateOnly": true,
+   "titleFromPage": true
+  },
+  {
+   "id": "4546396d9b5b",
+   "source": "nca",
+   "title": "7 Online Safety Predictions for 2027: How We Can Push for More Resilience and Better System Design",
+   "url": "https://www.staysafeonline.org/articles/7-online-safety-predictions-for-2027-how-we-can-push-for-more-resilience-and-better-system-design",
+   "published": "2026-12-16T12:00:00Z",
+   "summary": "",
+   "topics": [
+    "do"
+   ],
+   "dateOnly": true,
+   "titleFromPage": true
+  },
+  {
    "id": "b34c5929faaa",
    "source": "sn",
    "title": "Content Control via DNS - DNS Filtering Fiasco",
@@ -548,6 +495,19 @@
    "topics": [
     "do"
    ]
+  },
+  {
+   "id": "82630bc5fc7e",
+   "source": "nca",
+   "title": "What to Do If Your Phone Is Stolen or Lost: How to Protect Your Accounts and Personal Info",
+   "url": "https://www.staysafeonline.org/articles/what-to-do-if-your-phone-is-stolen-or-lost-how-to-protect-your-accounts-and-personal-info",
+   "published": "2026-12-14T12:00:00Z",
+   "summary": "",
+   "topics": [
+    "do"
+   ],
+   "dateOnly": true,
+   "titleFromPage": true
   },
   {
    "id": "2cad4c152a5e",
@@ -726,6 +686,19 @@
    ]
   },
   {
+   "id": "05793ec7f601",
+   "source": "nca",
+   "title": "Celebrating Unsung Heroes This Critical Infrastructure Security and Resilience Month: How Organizations Can Prepare for Disruptions",
+   "url": "https://www.staysafeonline.org/articles/celebrating-unsung-heroes-this-critical-infrastructure-security-and-resilience-month-how-organizations-can-prepare-for-disruptions",
+   "published": "2026-11-30T12:00:00Z",
+   "summary": "",
+   "topics": [
+    "do"
+   ],
+   "dateOnly": true,
+   "titleFromPage": true
+  },
+  {
    "id": "62acd5eeafea",
    "source": "hunt",
    "title": "Weekly Update 532: The HIBP CLI, MZK9-GH0, AI Breach Disclosure Analysis",
@@ -758,6 +731,20 @@
     "do",
     "breach"
    ]
+  },
+  {
+   "id": "f51c85126571",
+   "source": "nca",
+   "title": "Microsoft Down, FAA Ground Stop, Optimizely Hack, Apple Outage: What's Going On, What's Next, and What to Do",
+   "url": "https://www.staysafeonline.org/articles/microsoft-down-faa-ground-stop-optimizely-hack-apple-outage-what-s-going-on-what-s-next-and-what-to-do",
+   "published": "2026-11-24T12:00:00Z",
+   "summary": "",
+   "topics": [
+    "do",
+    "prepare"
+   ],
+   "dateOnly": true,
+   "titleFromPage": true
   },
   {
    "id": "080a08da7bc0",
@@ -836,6 +823,19 @@
    "topics": [
     "breach"
    ]
+  },
+  {
+   "id": "382d2f219be4",
+   "source": "nca",
+   "title": "Safe Online Holiday Shopping: 9 Tips to Avoid Scams in 2026",
+   "url": "https://www.staysafeonline.org/articles/safe-online-holiday-shopping-9-tips-to-avoid-scams-in-2026",
+   "published": "2026-11-09T12:00:00Z",
+   "summary": "",
+   "topics": [
+    "do"
+   ],
+   "dateOnly": true,
+   "titleFromPage": true
   },
   {
    "id": "49bf8b366c47",
