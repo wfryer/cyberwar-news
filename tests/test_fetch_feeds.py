@@ -235,6 +235,11 @@ class BuildTests(unittest.TestCase):
         self.assertEqual(calls, ["https://example.org/list", "https://example.org/articles/b"])
         self.assertEqual(second["items"][0]["title"], "Lock Your Phone")
 
+    def test_page_heading_finds_a_date_above_the_heading(self):
+        html = "<div>Privacy</div><div><span>Dec 16, 2026</span> | 4 Min Read</div><h1>Manage Settings</h1><p>x</p>"
+        title, shown = ff.page_heading(html)
+        self.assertEqual((title, ff.iso(shown)), ("Manage Settings", "2026-12-16T12:00:00Z"))
+
     def test_old_items_expire_and_future_dates_are_clamped(self):
         old = {"items": [{"id": "x", "source": "s", "title": "Old", "url": "https://example.org/old",
                           "published": "2026-08-01T00:00:00Z", "summary": ""}]}

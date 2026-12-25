@@ -241,16 +241,23 @@ def page_date(html_text):
 def page_heading(html_text):
     """Return (title, shown date) from an article's main heading, or (None, None).
 
-    The date is the first one written like "Dec 16, 2026" soon after the heading.
+    The date is the one written like "Dec 16, 2026" just above or below the heading.
     """
     m = re.search(r"<h1\b[^>]*>(.*?)</h1>", html_text, re.I | re.S)
     title = strip_html(m.group(1)) if m else ""
     if not title:
         return None, None
-    after = strip_html(re.sub(r"<(script|style)\b.*?</\1>", " ",
-                              html_text[m.end():m.end() + 20000], flags=re.I | re.S))[:400]
-    d = re.search(r"\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.? "
-                  r"(\d{1,2}), (20\d\d)\b", after)
+    def plain(part):
+        # A cut can leave half a tag at either end, so trim those first.
+        part = re.sub(r"^[^<>]*>|<[^<>]*$", " ", part)
+        part = re.sub(r"<(script|style|svg)\b.*?</\1>", " ", part, flags=re.I | re.S)
+        return strip_html(re.sub(r"<[^>]+>", " ", part))
+
+    date_re = (r"\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.? "
+               r"(\d{1,2}), (20\d\d)\b")
+    above = list(re.finditer(date_re, plain(html_text[max(0, m.start() - 8000):m.start()])[-300:]))
+    d = above[-1] if above else re.search(
+        date_re, plain(html_text[m.end():m.end() + 8000])[:300])
     if not d:
         return title, None
     try:
@@ -319,7 +326,7 @@ def run_source(src, fetcher, now, old, summary_chars=280, topics=None):
             if strat.get("page_titles"):
                 # The list page has no usable titles, so read each new article once.
                 known = old.get(e["url"])
-                if known and known.get("titleFromPage"):
+                if known and known.get("titleFromPage") and not known.get("dateApprox"):
                     e["title"], e["published"] = known["title"], parse_iso(known["published"])
                     e["date_only"] = known.get("dateOnly", False)
                     e["approx"] = known.get("dateApprox", False)
