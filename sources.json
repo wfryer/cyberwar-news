@@ -184,13 +184,14 @@
       "fetch": [
         {
           "type": "rss",
-          "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=PLcCkQ9mj_ok_2NEyzYsicDt3XwCeCD6yd"
+          "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=PLb9tosQdE5cqQSRjfo3t9Tsfz7Gcb2NVP"
         }
       ],
       "topics": [
         "prepare"
       ],
-      "maxAgeDays": 1500
+      "maxAgeDays": 1500,
+      "exclude_regex": "submarine sermons"
     },
     {
       "id": "wes",
