@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T13:42:13Z",
+ "generatedAt": "2026-12-25T13:43:37Z",
  "sources": [
   {
    "id": "ftc",
@@ -40,7 +40,7 @@
    "status": {
     "state": "ok",
     "itemCount": 6,
-    "newest": "2026-12-25T13:42:13Z"
+    "newest": "2026-12-25T13:43:37Z"
    }
   },
   {
@@ -209,74 +209,81 @@
   {
    "id": "f51c85126571",
    "source": "nca",
-   "title": "ReadRead",
+   "title": "Microsoft Down, FAA Ground Stop, Optimizely Hack, Apple Outage: What's Going On, What's Next, and What to Do",
    "url": "https://www.staysafeonline.org/articles/microsoft-down-faa-ground-stop-optimizely-hack-apple-outage-what-s-going-on-what-s-next-and-what-to-do",
-   "published": "2026-12-25T13:42:13Z",
+   "published": "2026-12-25T13:43:37Z",
    "summary": "",
    "topics": [
-    "do"
+    "do",
+    "prepare"
    ],
-   "dateApprox": true
-  },
-  {
-   "id": "ba33f814f254",
-   "source": "nca",
-   "title": "ReadRead",
-   "url": "https://www.staysafeonline.org/articles/what-is-a-biso-and-why-does-your-organization-need-one",
-   "published": "2026-12-25T13:42:13Z",
-   "summary": "",
-   "topics": [
-    "do"
-   ],
-   "dateApprox": true
+   "dateApprox": true,
+   "titleFromPage": true
   },
   {
    "id": "82630bc5fc7e",
    "source": "nca",
-   "title": "ReadRead",
+   "title": "What to Do If Your Phone Is Stolen or Lost: How to Protect Your Accounts and Personal Info",
    "url": "https://www.staysafeonline.org/articles/what-to-do-if-your-phone-is-stolen-or-lost-how-to-protect-your-accounts-and-personal-info",
-   "published": "2026-12-25T13:42:13Z",
+   "published": "2026-12-25T13:43:37Z",
    "summary": "",
    "topics": [
     "do"
    ],
-   "dateApprox": true
+   "dateApprox": true,
+   "titleFromPage": true
   },
   {
    "id": "5bd810897a11",
    "source": "nca",
-   "title": "ReadRead",
+   "title": "Manage Your Privacy Settings",
    "url": "https://www.staysafeonline.org/articles/manage-your-privacy-settings",
-   "published": "2026-12-25T13:42:13Z",
+   "published": "2026-12-25T13:43:37Z",
    "summary": "",
    "topics": [
     "do"
    ],
-   "dateApprox": true
-  },
-  {
-   "id": "57e77c694882",
-   "source": "nca",
-   "title": "ReadRead",
-   "url": "https://www.staysafeonline.org/articles/how-to-write-the-ultimate-biso-bso-job-description-(with-template-)",
-   "published": "2026-12-25T13:42:13Z",
-   "summary": "",
-   "topics": [
-    "do"
-   ],
-   "dateApprox": true
+   "dateApprox": true,
+   "titleFromPage": true
   },
   {
    "id": "4546396d9b5b",
    "source": "nca",
-   "title": "ReadRead",
+   "title": "7 Online Safety Predictions for 2027: How We Can Push for More Resilience and Better System Design",
    "url": "https://www.staysafeonline.org/articles/7-online-safety-predictions-for-2027-how-we-can-push-for-more-resilience-and-better-system-design",
-   "published": "2026-12-25T13:42:13Z",
+   "published": "2026-12-25T13:43:37Z",
    "summary": "",
    "topics": [
     "do"
    ],
-   "dateApprox": true
+   "dateApprox": true,
+   "titleFromPage": true
+  },
+  {
+   "id": "382d2f219be4",
+   "source": "nca",
+   "title": "Safe Online Holiday Shopping: 9 Tips to Avoid Scams in 2026",
+   "url": "https://www.staysafeonline.org/articles/safe-online-holiday-shopping-9-tips-to-avoid-scams-in-2026",
+   "published": "2026-12-25T13:43:37Z",
+   "summary": "",
+   "topics": [
+    "do"
+   ],
+   "dateApprox": true,
+   "titleFromPage": true
+  },
+  {
+   "id": "05793ec7f601",
+   "source": "nca",
+   "title": "Celebrating Unsung Heroes This Critical Infrastructure Security and Resilience Month: How Organizations Can Prepare for Disruptions",
+   "url": "https://www.staysafeonline.org/articles/celebrating-unsung-heroes-this-critical-infrastructure-security-and-resilience-month-how-organizations-can-prepare-for-disruptions",
+   "published": "2026-12-25T13:43:37Z",
+   "summary": "",
+   "topics": [
+    "do"
+   ],
+   "dateApprox": true,
+   "titleFromPage": true
   },
   {
    "id": "6885bf8c5aa8",
