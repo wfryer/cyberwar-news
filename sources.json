@@ -5,7 +5,7 @@
     "summaryChars": 240
   },
   "topics": {
-    "do": "\\b(?:scam\\w*|phish\\w*|imposters?|impersonat\\w*|pretend\\w* to be|protect (?:yourself|your)|how to (?:avoid|spot|protect|recover|secure)|passwords?|passkeys?|two-factor|multi-?factor|identity theft|freeze your credit)\\b",
+    "do": "\\b(?:scam\\w*|phish\\w*|imposters?|impersonat\\w*|pretend\\w* to be|protect (?:yourself|your)|how to (?:avoid|spot|protect|recover|secure)|passwords?|passkeys?|two-factor|multi-?factor|identity theft|freeze your credit|stay safe|safely|security update)\\b",
     "breach": "\\b(?:breach\\w*|hack(?:ed|ers?|ing|s)|ransomware|malware|cyber ?attack\\w*|data leaks?|stolen data|extort\\w*|botnets?)\\b",
     "prepare": "\\b(?:prepper|preparedness|be prepared|outages?|blackouts?|off-?grid|backups?|emergency (?:kit|plan|readiness))\\b"
   },
@@ -51,6 +51,29 @@
       "topics": [
         "do"
       ]
+    },
+    {
+      "id": "nca",
+      "name": "National Cybersecurity Alliance: Stay Safe Online",
+      "short": "Stay Safe Online",
+      "kind": "stream",
+      "type": "Nonprofit organization",
+      "description": "Practical guides for staying safe online at home and at work.",
+      "homepage": "https://www.staysafeonline.org",
+      "fetch": [
+        {
+          "type": "links",
+          "url": "https://www.staysafeonline.org/articles",
+          "link_regex": "staysafeonline\\.org/articles/[^/?#]+$",
+          "page_dates": true
+        }
+      ],
+      "topics": [
+        "do"
+      ],
+      "exclude_regex": "\\bBISO\\b|job description|webinar",
+      "maxAgeDays": 120,
+      "maxPerSource": 6
     },
     {
       "id": "itrc",
@@ -112,6 +135,41 @@
         "breach"
       ],
       "topicsOnly": true
+    },
+    {
+      "id": "record",
+      "name": "The Record",
+      "short": "The Record",
+      "kind": "stream",
+      "type": "News organization",
+      "description": "Daily news about cyberattacks on companies, cities, and public services. Only stories about breaches and attacks are shown here.",
+      "homepage": "https://therecord.media",
+      "fetch": [
+        {
+          "type": "rss",
+          "url": "https://therecord.media/feed"
+        }
+      ],
+      "maxPerSource": 6,
+      "disclosure": "Published by Recorded Future, a company that sells security services."
+    },
+    {
+      "id": "mwb",
+      "name": "Malwarebytes blog",
+      "short": "Malwarebytes",
+      "kind": "stream",
+      "type": "Security company",
+      "description": "Plain advice and news about scams, breaches, and keeping your devices safe.",
+      "homepage": "https://www.malwarebytes.com/blog",
+      "fetch": [
+        {
+          "type": "rss",
+          "url": "https://www.malwarebytes.com/blog/feed/index.xml"
+        }
+      ],
+      "exclude_regex": "malwarebytes|how we |award|certification",
+      "maxPerSource": 6,
+      "disclosure": "Malwarebytes sells security software. Its product news is left out here."
     },
     {
       "id": "commprep",
