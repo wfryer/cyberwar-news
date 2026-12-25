@@ -1,953 +1,1120 @@
 {
-  "generatedAt": "2026-12-25T13:44:38Z",
-  "sources": [
-    {
-      "id": "ftc",
-      "name": "Federal Trade Commission consumer alerts",
-      "short": "FTC",
-      "kind": "stream",
-      "type": "U.S. government agency",
-      "description": "Short, plain-language warnings about current scams, with steps to protect yourself. Only alerts about scams, hacking, and identity theft are shown here.",
-      "homepage": "https://consumer.ftc.gov/consumer-alerts",
-      "status": {
-        "state": "ok",
-        "itemCount": 7,
-        "newest": "2026-12-21T16:19:00Z"
-      }
-    },
-    {
-      "id": "ic3",
-      "name": "FBI Internet Crime Complaint Center",
-      "short": "FBI",
-      "kind": "stream",
-      "type": "U.S. government agency",
-      "description": "Public warnings from the FBI about internet crimes, including scams that use AI. Some alerts are written for businesses.",
-      "homepage": "https://www.ic3.gov/PSA",
-      "status": {
-        "state": "ok",
-        "itemCount": 5,
-        "newest": "2026-12-17T17:00:00Z"
-      }
-    },
-    {
-      "id": "nca",
-      "name": "National Cybersecurity Alliance: Stay Safe Online",
-      "short": "Stay Safe Online",
-      "kind": "stream",
-      "type": "Nonprofit organization",
-      "description": "Practical guides for staying safe online at home and at work.",
-      "homepage": "https://www.staysafeonline.org",
-      "status": {
-        "state": "ok",
-        "itemCount": 6,
-        "newest": "2026-12-16T12:00:00Z"
-      }
-    },
-    {
-      "id": "itrc",
-      "name": "Identity Theft Resource Center",
-      "short": "ITRC",
-      "kind": "stream",
-      "type": "Nonprofit organization",
-      "description": "Help and advice for people whose identity or personal information was stolen.",
-      "homepage": "https://www.idtheftcenter.org",
-      "status": {
-        "state": "ok",
-        "itemCount": 1,
-        "newest": "2026-11-24T15:54:57Z"
-      }
-    },
-    {
-      "id": "hibp",
-      "name": "Have I Been Pwned: latest breaches",
-      "short": "Have I Been Pwned",
-      "kind": "stream",
-      "type": "Free tool",
-      "description": "A running list of data breaches, showing what was stolen and how many accounts were affected. Created by Troy Hunt.",
-      "homepage": "https://haveibeenpwned.com",
-      "disclosure": "Also sells subscriptions and services.",
-      "status": {
-        "state": "ok",
-        "itemCount": 8,
-        "newest": "2026-12-24T16:26:38Z"
-      }
-    },
-    {
-      "id": "krebs",
-      "name": "Brian Krebs: Krebs on Security",
-      "short": "Krebs",
-      "kind": "stream",
-      "type": "Independent journalist",
-      "description": "In-depth investigations of cybercrime and the people behind it.",
-      "homepage": "https://krebsonsecurity.com",
-      "status": {
-        "state": "ok",
-        "itemCount": 10,
-        "newest": "2026-12-21T23:05:56Z"
-      }
-    },
-    {
-      "id": "record",
-      "name": "The Record",
-      "short": "The Record",
-      "kind": "stream",
-      "type": "News organization",
-      "description": "Daily news about cyberattacks on companies, cities, and public services. Only stories about breaches and attacks are shown here.",
-      "homepage": "https://therecord.media",
-      "disclosure": "Published by Recorded Future, a company that sells security services.",
-      "status": {
-        "state": "ok",
-        "itemCount": 3,
-        "newest": "2026-12-23T21:25:00Z"
-      }
-    },
-    {
-      "id": "mwb",
-      "name": "Malwarebytes blog",
-      "short": "Malwarebytes",
-      "kind": "stream",
-      "type": "Security company",
-      "description": "Plain advice and news about scams, breaches, and keeping your devices safe.",
-      "homepage": "https://www.malwarebytes.com/blog",
-      "disclosure": "Malwarebytes sells security software. Its product news is left out here.",
-      "status": {
-        "state": "ok",
-        "itemCount": 6,
-        "newest": "2026-12-24T11:49:33Z"
-      }
-    },
-    {
-      "id": "commprep",
-      "name": "Wes Fryer: Communitarian Prepper videos",
-      "short": "Communitarian Prepper",
-      "kind": "stream",
-      "type": "Educator",
-      "description": "My videos about getting ready for outages and emergencies with your family and neighbors.",
-      "homepage": "https://commprep.wesfryer.com",
-      "status": {
-        "state": "ok",
-        "itemCount": 15,
-        "newest": "2026-11-15T02:17:43Z"
-      }
-    },
-    {
-      "id": "wes",
-      "name": "Wes Fryer: newsletters and blogs",
-      "short": "Wes Fryer",
-      "kind": "stream",
-      "type": "Educator",
-      "description": "My own writing. Only posts about scams, security, and getting prepared are shown here.",
-      "homepage": "https://wesfryer.com/newsroom/",
-      "status": {
-        "state": "ok",
-        "itemCount": 1,
-        "newest": "2026-12-03T02:07:43Z"
-      }
-    },
-    {
-      "id": "picks",
-      "name": "Wes' picks: interviews",
-      "short": "Wes' picks",
-      "kind": "stream",
-      "type": "Hand-picked interviews",
-      "description": "Longer interviews I recommend with Nicole Perlroth and Kevin Mandia. They appear on many different shows, so I add these by hand.",
-      "homepage": "https://cyberwar.wesfryer.com/watch/",
-      "disclosure": "Perlroth invests in cybersecurity companies. Mandia runs Armadin, an AI security company, and Peña is a founder there.",
-      "status": {
-        "state": "ok",
-        "itemCount": 3,
-        "newest": "2026-11-24T12:00:00Z"
-      }
-    },
-    {
-      "id": "thief",
-      "name": "Nicole Perlroth: To Catch a Thief podcast",
-      "short": "To Catch a Thief",
-      "kind": "stream",
-      "type": "Podcast",
-      "description": "A documentary series about hacking by other countries. Season 2 is about North Korea.",
-      "homepage": "https://www.rubrik.com/lp/to-catch-a-thief-podcast.html",
-      "disclosure": "Made with Rubrik, a company that sells security products.",
-      "status": {
-        "state": "ok",
-        "itemCount": 6,
-        "newest": "2026-07-14T08:00:00Z"
-      }
-    },
-    {
-      "id": "hunt",
-      "name": "Troy Hunt",
-      "short": "Troy Hunt",
-      "kind": "stream",
-      "type": "Security researcher",
-      "description": "Creator of Have I Been Pwned, the free website that checks whether your email address was in a data breach.",
-      "homepage": "https://www.troyhunt.com",
-      "disclosure": "Have I Been Pwned also sells subscriptions and services.",
-      "status": {
-        "state": "ok",
-        "itemCount": 6,
-        "newest": "2026-12-21T17:40:04Z"
-      }
-    },
-    {
-      "id": "sn",
-      "name": "Steve Gibson and Leo Laporte: Security Now",
-      "short": "Security Now",
-      "kind": "stream",
-      "type": "Podcast",
-      "description": "A weekly show that explains security news in detail. Episodes are long and can get technical.",
-      "homepage": "https://twit.tv/shows/security-now",
-      "disclosure": "Includes paid ads from sponsors, some of them security companies. Gibson also sells software.",
-      "status": {
-        "state": "ok",
-        "itemCount": 4,
-        "newest": "2026-12-23T01:28:46Z"
-      }
-    }
-  ],
-  "items": [
-    {
-      "id": "6885bf8c5aa8",
-      "source": "hibp",
-      "title": "CCIJP - 84,944 breached accounts",
-      "url": "https://haveibeenpwned.com/Breach/CCIJP",
-      "published": "2026-12-24T16:26:38Z",
-      "summary": "In December 2026, data from the Commission de la carte d'identité des journalistes professionnels (CCIJP) was published to a hacking forum . Responsible for issuing press cards to professional journalists in France, the CCIJP confirmed…",
-      "topics": [
-        "breach"
-      ]
-    },
-    {
-      "id": "9aa8754a9fa3",
-      "source": "mwb",
-      "title": "How to set up your new phone safely this Christmas",
-      "url": "https://www.malwarebytes.com/blog/how-to/2026/12/how-to-set-up-your-new-phone-safely-this-christmas",
-      "published": "2026-12-24T11:49:33Z",
-      "summary": "The first hour with a new phone decides how safe it will be. Here's how to move your data without losing anything, lock it down, and set up a child's first phone.",
-      "topics": [
-        "do"
-      ]
-    },
-    {
-      "id": "bbafc4e6bd92",
-      "source": "record",
-      "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
-      "url": "https://therecord.media/moneygram-new-york-state-5-million-settlement",
-      "published": "2026-12-23T21:25:00Z",
-      "summary": "New York state's Department of Financial Services said MoneyGram violated several cybersecurity regulations before the attack. The digital payment company said it was pleased to have resolved the lawsuit.",
-      "topics": [
-        "breach"
-      ]
-    },
-    {
-      "id": "0754c253199f",
-      "source": "record",
-      "title": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
-      "url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
-      "published": "2026-12-23T20:00:00Z",
-      "summary": "The government of Omaha, Nebraska, confirmed it is being extorted by hackers who stole data related to the city’s nearly 500,000 residents amid a raft of incidents affecting local governments across the U.S.",
-      "topics": [
-        "breach"
-      ]
-    },
-    {
-      "id": "e6017a7d53db",
-      "source": "hibp",
-      "title": "Stanley Black & Decker - 4,571,203 breached accounts",
-      "url": "https://haveibeenpwned.com/Breach/StanleyBlackAndDecker",
-      "published": "2026-12-23T18:38:13Z",
-      "summary": "In December 2026, the Redwire extortion group claimed to have breached tool manufacturer Stanley Black & Decker , the parent company of brands including DeWalt, Craftsman and Black+Decker. Redwire subsequently published over 7M support…",
-      "topics": [
-        "breach"
-      ]
-    },
-    {
-      "id": "e893e1ee6018",
-      "source": "record",
-      "title": "Fidelity becomes latest UK investment platform to report data breach",
-      "url": "https://therecord.media/fidelity-uk-investment-platform-data-breach",
-      "published": "2026-12-23T16:30:00Z",
-      "summary": "The British arm of Fidelity International joins Hargreaves Lansdown and AJ Bell amid an outbreak of cyber incidents against U.K. investment platforms in the run-up to Christmas.",
-      "topics": [
-        "breach"
-      ]
-    },
-    {
-      "id": "d962f7915038",
-      "source": "mwb",
-      "title": "Apple fixes exploited iPhone flaw in latest security update",
-      "url": "https://www.malwarebytes.com/blog/bugs/2026/12/apple-fixes-exploited-iphone-flaw-in-latest-security-update",
-      "published": "2026-12-23T12:05:48Z",
-      "summary": "Update now: Apple has released security fixes for iPhone, iPad, Mac, and other devices, including a flaw used in targeted attacks.",
-      "topics": [
-        "do"
-      ]
-    },
-    {
-      "id": "6814cdb1dd01",
-      "source": "sn",
-      "title": "Gemini Titanium - When Malware Warns You",
-      "url": "https://twit.tv/shows/security-now/episodes/1110",
-      "published": "2026-12-23T01:28:46Z",
-      "summary": "Google crashes back into the AI frontlines with Gemini Titanium, a cyber defense powerhouse that's stirring up the race to find and fix code vulnerabilities before attackers do. With more AI-driven bugs and exploits surfacing than ever…",
-      "topics": [
-        "deep"
-      ]
-    },
-    {
-      "id": "6486a524bd76",
-      "source": "mwb",
-      "title": "Coinbase customers’ stolen ID details could fuel identity fraud",
-      "url": "https://www.malwarebytes.com/blog/data-breaches/2026/12/coinbase-customers-stolen-id-details-could-fuel-identity-fraud",
-      "published": "2026-12-22T13:57:23Z",
-      "summary": "A breach at identity verification provider AU10TIX exposed sensitive ID data belonging to Coinbase customers.",
-      "topics": [
-        "breach"
-      ]
-    },
-    {
-      "id": "091de6af2275",
-      "source": "mwb",
-      "title": "Yazio breach exposes deeply personal data of millions of users",
-      "url": "https://www.malwarebytes.com/blog/data-breaches/2026/12/yazio-breach-exposes-deeply-personal-data-of-millions-of-users",
-      "published": "2026-12-22T13:24:18Z",
-      "summary": "A breach at calorie-tracking app Yazio may have exposed users’ weight, height, dietary goals, and other personal information.",
-      "topics": [
-        "breach"
-      ]
-    },
-    {
-      "id": "c529b7d71ebb",
-      "source": "krebs",
-      "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
-      "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
-      "published": "2026-12-21T23:05:56Z",
-      "summary": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime…",
-      "topics": [
-        "breach"
-      ]
-    },
-    {
-      "id": "596c2159ca00",
-      "source": "hunt",
-      "title": "Weekly Update 535: Live From Oslo With Stefán",
-      "url": "https://www.troyhunt.com/weekly-update-535/",
-      "published": "2026-12-21T17:40:04Z",
-      "summary": "Presently sponsored by: Report URI: Guarding you from rogue JavaScript! Don’t get pwned; get real-time alerts & prevent breaches #SecureYourSite Every year - at least once - we spend some time with Stefán planning how to best run Have I…",
-      "topics": [
-        "deep"
-      ]
-    },
-    {
-      "id": "b6df208cfd54",
-      "source": "ftc",
-      "title": "Take a pass on scammy passport websites",
-      "url": "https://consumer.ftc.gov/consumer-alerts/2026/12/take-pass-scammy-passport-websites",
-      "published": "2026-12-21T16:19:00Z",
-      "summary": "By BCP Staff Whether you’re renewing your passport or applying for the first time, you’re likely to start with a quick online search. But clicking the top search results could land you a long way from your desired destination — and into…",
-      "topics": [
-        "do"
-      ]
-    },
-    {
-      "id": "935f863a85f1",
-      "source": "ftc",
-      "title": "A last-minute reminder about how to avoid holiday shopping scams online",
-      "url": "https://consumer.ftc.gov/consumer-alerts/2026/12/last-minute-reminder-about-how-avoid-holiday-shopping-scams-online",
-      "published": "2026-12-21T13:12:00Z",
-      "summary": "By BCP Staff As the holidays get closer, ads on social media can inspire you to make last-minute holiday purchases. But clicking the wrong ad and buying from a scam site can ruin your budget and your holiday cheer. Whether you’re on the…",
-      "topics": [
-        "do"
-      ]
-    },
-    {
-      "id": "52fc38859ead",
-      "source": "mwb",
-      "title": "Quest Diagnostics breach: 2.45 million patients notified",
-      "url": "https://www.malwarebytes.com/blog/data-breaches/2026/12/quest-diagnostics-reveals-scale-of-breach-as-2-45-million-patients-are-notified",
-      "published": "2026-12-21T11:59:00Z",
-      "summary": "Exposed patient data may include lab results, Social Security numbers, and health insurance details.",
-      "topics": [
-        "breach"
-      ]
-    },
-    {
-      "id": "f7703019c387",
-      "source": "mwb",
-      "title": "A week in security (December 14 – December 20)",
-      "url": "https://www.malwarebytes.com/blog/news/2026/12/a-week-in-security-december-14-december-20-2",
-      "published": "2026-12-21T08:01:00Z",
-      "summary": "Last week on Malwarebytes Labs: Stay safe!",
-      "topics": [
-        "do"
-      ]
-    },
-    {
-      "id": "aa26dc82ae85",
-      "source": "hibp",
-      "title": "Nestlé - 1,048,287 breached accounts",
-      "url": "https://haveibeenpwned.com/Breach/Nestle",
-      "published": "2026-12-20T07:18:08Z",
-      "summary": "In December 2026, reports emerged of a data breach at Swiss food and beverage company Nestlé . The extortion group The Cabal subsequently published a copy of Nestlé's Microsoft Entra ID directory containing almost 1M employee and external…",
-      "topics": [
-        "breach"
-      ]
-    },
-    {
-      "id": "6cc0341029ad",
-      "source": "ic3",
-      "title": "North Korean TraderTraitor Operated Fictitious Company \"CITA Lab\" to Target Blockchain and Cryptocurrency Company DevOps Employees",
-      "url": "https://www.ic3.gov/PSA/2026/PSA261217",
-      "published": "2026-12-17T17:00:00Z",
-      "summary": "",
-      "topics": [
-        "do"
-      ]
-    },
-    {
-      "id": "1c21ec1bf296",
-      "source": "ftc",
-      "title": "Scammers are still pretending to be Chairman Andrew Ferguson",
-      "url": "https://consumer.ftc.gov/consumer-alerts/2026/12/scammers-are-still-pretending-be-chairman-andrew-ferguson",
-      "published": "2026-12-16T22:31:00Z",
-      "summary": "By BCP Staff Scammers pretending to be FTC Chairman Andrew Ferguson have found a new twist: they now ask you to put your money in a shoebox and mail it to him to protect it. That’s a lie — and it’s a scam. FTC Chairman Ferguson will never…",
-      "topics": [
-        "do"
-      ]
-    },
-    {
-      "id": "5bd810897a11",
-      "source": "nca",
-      "title": "Manage Your Privacy Settings",
-      "url": "https://www.staysafeonline.org/articles/manage-your-privacy-settings",
-      "published": "2026-12-16T12:00:00Z",
-      "summary": "",
-      "topics": [
-        "do"
-      ],
-      "dateOnly": true,
-      "titleFromPage": true
-    },
-    {
-      "id": "4546396d9b5b",
-      "source": "nca",
-      "title": "7 Online Safety Predictions for 2027: How We Can Push for More Resilience and Better System Design",
-      "url": "https://www.staysafeonline.org/articles/7-online-safety-predictions-for-2027-how-we-can-push-for-more-resilience-and-better-system-design",
-      "published": "2026-12-16T12:00:00Z",
-      "summary": "",
-      "topics": [
-        "do"
-      ],
-      "dateOnly": true,
-      "titleFromPage": true
-    },
-    {
-      "id": "b34c5929faaa",
-      "source": "sn",
-      "title": "Content Control via DNS - DNS Filtering Fiasco",
-      "url": "https://twit.tv/shows/security-now/episodes/1109",
-      "published": "2026-12-16T03:17:37Z",
-      "summary": "Legal battles in Europe and the US are forcing major DNS providers to block or pull out of entire countries, raising urgent questions about censorship, precedent, and the future of an open internet. A very rough week for Microsoft's IIS…",
-      "topics": [
-        "deep"
-      ]
-    },
-    {
-      "id": "8d286c5d2a39",
-      "source": "krebs",
-      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
-      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-      "published": "2026-12-16T03:00:29Z",
-      "summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms…",
-      "topics": [
-        "breach"
-      ]
-    },
-    {
-      "id": "d2237014d21e",
-      "source": "hunt",
-      "title": "Introducing Pwned Rewind: Your Data Breach History in Review",
-      "url": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/",
-      "published": "2026-12-15T16:05:21Z",
-      "summary": "Presently sponsored by: Report URI: Guarding you from rogue JavaScript! Don’t get pwned; get real-time alerts & prevent breaches #SecureYourSite I found my Spotify \"Wrapped\" review of 2026 kinda interesting. The Duolingo equivalent was…",
-      "topics": [
-        "deep"
-      ]
-    },
-    {
-      "id": "de4944140ae7",
-      "source": "hunt",
-      "title": "Weekly Update 534: Live from Vienna, all the week’s data breaches",
-      "url": "https://www.troyhunt.com/weekly-update-534/",
-      "published": "2026-12-15T13:15:56Z",
-      "summary": "Presently sponsored by: Report URI: Guarding you from rogue JavaScript! Don’t get pwned; get real-time alerts & prevent breaches #SecureYourSite These are genuinely unprecedented times. We're presently at a rate of breaches we've not seen…",
-      "topics": [
-        "deep"
-      ]
-    },
-    {
-      "id": "50f2e56051bf",
-      "source": "ftc",
-      "title": "Avoiding work-from-home scams this holiday season",
-      "url": "https://consumer.ftc.gov/consumer-alerts/2026/12/avoiding-work-home-scams-holiday-season",
-      "published": "2026-12-14T15:38:00Z",
-      "summary": "By BCP Staff Bringing in more money can help any time of year, but especially during and right after the holidays. It might be tempting to respond to a random text, email, messenger app, or social media message offering you a remote gig…",
-      "topics": [
-        "do"
-      ]
-    },
-    {
-      "id": "82630bc5fc7e",
-      "source": "nca",
-      "title": "What to Do If Your Phone Is Stolen or Lost: How to Protect Your Accounts and Personal Info",
-      "url": "https://www.staysafeonline.org/articles/what-to-do-if-your-phone-is-stolen-or-lost-how-to-protect-your-accounts-and-personal-info",
-      "published": "2026-12-14T12:00:00Z",
-      "summary": "",
-      "topics": [
-        "do"
-      ],
-      "dateOnly": true,
-      "titleFromPage": true
-    },
-    {
-      "id": "2cad4c152a5e",
-      "source": "hibp",
-      "title": "Fnatic - 269,727 breached accounts",
-      "url": "https://haveibeenpwned.com/Breach/Fnatic",
-      "published": "2026-12-12T15:59:56Z",
-      "summary": "In December 2026, the esports organisation Fnatic suffered a data breach that exposed 270k unique email addresses. The compromised data also included usernames, countries, dates of birth, linked social media profiles, membership purchases…",
-      "topics": [
-        "breach"
-      ]
-    },
-    {
-      "id": "548024698358",
-      "source": "krebs",
-      "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
-      "url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
-      "published": "2026-12-11T13:07:34Z",
-      "summary": "Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation. In the weeks since…",
-      "topics": [
-        "breach"
-      ]
-    },
-    {
-      "id": "44f91159e5aa",
-      "source": "ftc",
-      "title": "Looking for seasonal work? Steer clear of job scams",
-      "url": "https://consumer.ftc.gov/consumer-alerts/2026/12/looking-seasonal-work-steer-clear-job-scams",
-      "published": "2026-12-10T14:45:00Z",
-      "summary": "By BCP Staff With the holidays coming up, there are more opportunities for seasonal work. You may see temporary work postings on job websites and social media, but unfortunately, some of those are scams. Here’s how these scams work, along…",
-      "topics": [
-        "do"
-      ]
-    },
-    {
-      "id": "307ed7a4a727",
-      "source": "sn",
-      "title": "P-256: An Obituary - Elliptic Curve Exposed",
-      "url": "https://twit.tv/shows/security-now/episodes/1108",
-      "published": "2026-12-09T03:28:13Z",
-      "summary": "The world has been rocked by maneuverings, loose lips, egos, U.S. government agencies, and the general mishandling of a secret that was too important to keep and also too important to reveal. The result has been a godawful mess that…",
-      "topics": [
-        "deep"
-      ]
-    },
-    {
-      "id": "a1a2256693ca",
-      "source": "krebs",
-      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
-      "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
-      "published": "2026-12-09T00:42:14Z",
-      "summary": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet…",
-      "topics": [
-        "breach"
-      ]
-    },
-    {
-      "id": "e8b37d47f56a",
-      "source": "hunt",
-      "title": "Weekly Update 533: The LifeStance Breach",
-      "url": "https://www.troyhunt.com/weekly-update-533/",
-      "published": "2026-12-08T07:33:31Z",
-      "summary": "Presently sponsored by: Report URI: Guarding you from rogue JavaScript! Don’t get pwned; get real-time alerts & prevent breaches #SecureYourSite It's telling that, as I sit here in Vienna just 4 and a bit days after recording this, the…",
-      "topics": [
-        "deep"
-      ]
-    },
-    {
-      "id": "f4fc4b05ff12",
-      "source": "hibp",
-      "title": "DoorDash (2026) - 273,905,108 breached accounts",
-      "url": "https://haveibeenpwned.com/Breach/DoorDash2026",
-      "published": "2026-12-07T06:46:10Z",
-      "summary": "In November 2026, DoorDash identified an AI-powered cyberattack and subsequent data breach they believe commenced in October . A group calling themselves \"The Cabal\" later claimed responsibility for the breach and published a sample of…",
-      "topics": [
-        "breach"
-      ]
-    },
-    {
-      "id": "16645d43d704",
-      "source": "ic3",
-      "title": "Cyber Actors Use Super Intelligence to Automate Attacks Against US Government and Private Sector",
-      "url": "https://www.ic3.gov/PSA/2026/PSA261205",
-      "published": "2026-12-05T09:00:00Z",
-      "summary": "",
-      "topics": [
-        "do"
-      ]
-    },
-    {
-      "id": "dc6416903032",
-      "source": "ftc",
-      "title": "That home warranty letter may not be what it seems",
-      "url": "https://consumer.ftc.gov/consumer-alerts/2026/12/home-warranty-letter-may-not-be-what-it-seems",
-      "published": "2026-12-03T14:42:00Z",
-      "summary": "By BCP Staff Have you gotten something in the mail about a home warranty, seeming to be from your mortgage or utility company? It might have gotten your attention with language like “final notice” or “immediate response required” at the…",
-      "topics": [
-        "do"
-      ]
-    },
-    {
-      "id": "19258b5d5fe3",
-      "source": "wes",
-      "title": "Roadtrip Preparedness Mindset",
-      "url": "https://learningsigns.wesfryer.com/2026/12/02/roadtrip-preparedness-mindset/",
-      "published": "2026-12-03T02:07:43Z",
-      "summary": "From Learning Signs. In July of 2025, Shelly and I were headed to Wyoming for a family wedding. We were westbound on Interstate 80, about an hour east of Rock Springs, where we planned to spend the night, when traffic came to a halt. A…",
-      "topics": [
-        "prepare"
-      ]
-    },
-    {
-      "id": "91b8f15b2bba",
-      "source": "hibp",
-      "title": "LifeStance - 1,683,676 breached accounts",
-      "url": "https://haveibeenpwned.com/Breach/LifeStance",
-      "published": "2026-12-02T20:04:17Z",
-      "summary": "In December 2026, the Redwire ransomware group published data they claimed to have obtained from LifeStance Health . The group sent emails directly to patients of the mental and behavioural health services provider, claiming the company…",
-      "topics": [
-        "breach"
-      ]
-    },
-    {
-      "id": "90ac76e5f96e",
-      "source": "krebs",
-      "title": "Lawmakers Probe Data Security at ID Verification Firms",
-      "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
-      "published": "2026-12-02T15:17:48Z",
-      "summary": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers…",
-      "topics": [
-        "breach"
-      ]
-    },
-    {
-      "id": "0896b9d6e5ec",
-      "source": "hibp",
-      "title": "ARTE - 576,724 breached accounts",
-      "url": "https://haveibeenpwned.com/Breach/ARTE",
-      "published": "2026-12-02T05:03:09Z",
-      "summary": "In November 2026, data from several services operated by the French-German broadcaster ARTE was published to a public hacking forum . The data included 577k unique email addresses, with approximately 20% of the addresses appearing…",
-      "topics": [
-        "breach"
-      ]
-    },
-    {
-      "id": "d94a988eeb88",
-      "source": "sn",
-      "title": "Did AI Crack Quantum Crypto? - The Cryptography Incident Review Group's Assessment",
-      "url": "https://twit.tv/shows/security-now/episodes/1107",
-      "published": "2026-12-02T03:51:40Z",
-      "summary": "Rumors surged this week that AI had cracked RSA-2048, but the real story is even more fascinating: AI has begun reshaping cryptography, not by breaking it, but by possibly helping build stronger algorithms. From a fresh 1Password breach to…",
-      "topics": [
-        "deep"
-      ]
-    },
-    {
-      "id": "253e52a9e36a",
-      "source": "ic3",
-      "title": "Investment Fraud Scheme Involving Cryptocurrency and Travel to Europe",
-      "url": "https://www.ic3.gov/PSA/2026/PSA261201",
-      "published": "2026-12-01T10:00:00Z",
-      "summary": "",
-      "topics": [
-        "do"
-      ]
-    },
-    {
-      "id": "f2ad47c762f9",
-      "source": "ftc",
-      "title": "How to avoid charity scams when donating this Giving Tuesday",
-      "url": "https://consumer.ftc.gov/consumer-alerts/2026/11/how-avoid-charity-scams-when-donating-giving-tuesday",
-      "published": "2026-11-30T13:33:00Z",
-      "summary": "By BCP Staff Tomorrow is Giving Tuesday, a great opportunity to donate money to causes you care about. While plenty of legitimate charities are counting on your support, scammers are also looking to steal from generous donors. Here’s how…",
-      "topics": [
-        "do"
-      ]
-    },
-    {
-      "id": "05793ec7f601",
-      "source": "nca",
-      "title": "Celebrating Unsung Heroes This Critical Infrastructure Security and Resilience Month: How Organizations Can Prepare for Disruptions",
-      "url": "https://www.staysafeonline.org/articles/celebrating-unsung-heroes-this-critical-infrastructure-security-and-resilience-month-how-organizations-can-prepare-for-disruptions",
-      "published": "2026-11-30T12:00:00Z",
-      "summary": "",
-      "topics": [
-        "do"
-      ],
-      "dateOnly": true,
-      "titleFromPage": true
-    },
-    {
-      "id": "62acd5eeafea",
-      "source": "hunt",
-      "title": "Weekly Update 532: The HIBP CLI, MZK9-GH0, AI Breach Disclosure Analysis",
-      "url": "https://www.troyhunt.com/weekly-update-532/",
-      "published": "2026-11-30T04:14:45Z",
-      "summary": "Presently sponsored by: Report URI: Guarding you from rogue JavaScript! Don’t get pwned; get real-time alerts & prevent breaches #SecureYourSite It's kinda freaky reading a blog post written about my own emails . It's so familiar, yet so…",
-      "topics": [
-        "deep"
-      ]
-    },
-    {
-      "id": "241dcbe4c5c6",
-      "source": "hibp",
-      "title": "Decathlon - 137,535 breached accounts",
-      "url": "https://haveibeenpwned.com/Breach/Decathlon",
-      "published": "2026-11-29T23:50:14Z",
-      "summary": "In November 2026, French sporting goods retailer Decathlon suffered a data breach at one of its external service providers . The data was subsequently published to a popular hacking forum and contained 138k unique email addresses alongside…",
-      "topics": [
-        "breach"
-      ]
-    },
-    {
-      "id": "d6064bf08cd3",
-      "source": "itrc",
-      "title": "Full List of 178 Websites Affected by the Optimizely Breach",
-      "url": "https://www.idtheftcenter.org/websites-affected-by-the-optimizely-breach/",
-      "published": "2026-11-24T15:54:57Z",
-      "summary": "Below is a list of the 178 organizations and websites compromised in the November 16, 2026 Optimizely breach. Some names refer to individual websites or regional services, not entire companies. Banking and finance (32): Paychex; HSBC US…",
-      "topics": [
-        "do",
-        "breach"
-      ]
-    },
-    {
-      "id": "f51c85126571",
-      "source": "nca",
-      "title": "Microsoft Down, FAA Ground Stop, Optimizely Hack, Apple Outage: What's Going On, What's Next, and What to Do",
-      "url": "https://www.staysafeonline.org/articles/microsoft-down-faa-ground-stop-optimizely-hack-apple-outage-what-s-going-on-what-s-next-and-what-to-do",
-      "published": "2026-11-24T12:00:00Z",
-      "summary": "",
-      "topics": [
-        "do",
-        "prepare"
-      ],
-      "dateOnly": true,
-      "titleFromPage": true
-    },
-    {
-      "id": "080a08da7bc0",
-      "source": "picks",
-      "title": "Nicole Perlroth on The Ezra Klein Show",
-      "url": "https://www.youtube.com/watch?v=f1jI38-E0rQ",
-      "published": "2026-11-24T12:00:00Z",
-      "summary": "About an hour. A former New York Times cybersecurity reporter explains what AI is changing.",
-      "topics": [
-        "deep"
-      ],
-      "dateOnly": true
-    },
-    {
-      "id": "2e92de5c4e42",
-      "source": "hunt",
-      "title": "Here's Why Data Breach Disclosure is so Hard: Lessons from Hundreds of Emails with Hacked Companies",
-      "url": "https://www.troyhunt.com/heres-why-data-breach-disclosure-is-so-hard-lessons-from-hundreds-of-emails-with-hacked-companies/",
-      "published": "2026-11-23T07:58:47Z",
-      "summary": "Presently sponsored by: Report URI: Guarding you from rogue JavaScript! Don’t get pwned; get real-time alerts & prevent breaches #SecureYourSite When I asked Claude to write the blog post below, I already knew what was in the messages it…",
-      "topics": [
-        "deep"
-      ]
-    },
-    {
-      "id": "93138fbb4db2",
-      "source": "krebs",
-      "title": "CTO of ‘RansomwareHelp’ Indicted for Wire Fraud",
-      "url": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
-      "published": "2026-11-21T00:36:39Z",
-      "summary": "The chief technology officer and co-founder of ransomwarehelp.com, a six year old Florida business that claimed to use \"advanced cryptographic tools\" to restore data locked by ransomware, has been charged with wire fraud after an FBI sting…",
-      "topics": [
-        "breach"
-      ]
-    },
-    {
-      "id": "c55996444218",
-      "source": "krebs",
-      "title": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
-      "url": "https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/",
-      "published": "2026-11-18T02:52:04Z",
-      "summary": "At least 178 top web destinations unwittingly served a variety of malware exploits against visitors over the past 24 hours thanks to a security vulnerability involving Optimizely, a company that helps websites customize user experiences…",
-      "topics": [
-        "breach"
-      ]
-    },
-    {
-      "id": "8cdc4a0f74c8",
-      "source": "krebs",
-      "title": "Who Runs the Ransomware Group Qilin?",
-      "url": "https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/",
-      "published": "2026-11-11T18:06:01Z",
-      "summary": "The cybercrime group Qilin has emerged as the world's most active ransomware affiliate program, claiming at least 365 victim organizations in the past three months alone. But even top Russian hackers make operational security mistakes, and…",
-      "topics": [
-        "breach"
-      ]
-    },
-    {
-      "id": "9364f9baac68",
-      "source": "krebs",
-      "title": "Microsoft Fixes Nearly 1,100 Security Vulnerabilities",
-      "url": "https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/",
-      "published": "2026-11-10T21:55:03Z",
-      "summary": "Microsoft did another four-digit patch drop today, releasing updates to fix almost 1,100 security vulnerabilities in its Windows operating systems and supported software. This month's Patch Tuesday addresses 63 critical flaws -- including…",
-      "topics": [
-        "breach"
-      ]
-    },
-    {
-      "id": "382d2f219be4",
-      "source": "nca",
-      "title": "Safe Online Holiday Shopping: 9 Tips to Avoid Scams in 2026",
-      "url": "https://www.staysafeonline.org/articles/safe-online-holiday-shopping-9-tips-to-avoid-scams-in-2026",
-      "published": "2026-11-09T12:00:00Z",
-      "summary": "",
-      "topics": [
-        "do"
-      ],
-      "dateOnly": true,
-      "titleFromPage": true
-    },
-    {
-      "id": "49bf8b366c47",
-      "source": "krebs",
-      "title": "Want to Rent an Internet Address at the White House?",
-      "url": "https://krebsonsecurity.com/2026/11/want-to-rent-an-internet-address-at-the-white-house/",
-      "published": "2026-11-05T04:36:17Z",
-      "summary": "Several staffers at the White House are using computers or mobile devices equipped with residential proxy services that render their internet address available for others to rent, security experts warned today. One of the proxy services is…",
-      "topics": [
-        "breach"
-      ]
-    },
-    {
-      "id": "0459bb4b8724",
-      "source": "ic3",
-      "title": "Suspicious Letters Containing White Powder Mailed to State and Local Election Officials, Media Organizations, and Public and Private Polling Companies",
-      "url": "https://www.ic3.gov/PSA/2026/PSA261023-2",
-      "published": "2026-10-23T14:00:00Z",
-      "summary": "",
-      "topics": [
-        "do"
-      ]
-    },
-    {
-      "id": "a9b2b4a8fae1",
-      "source": "ic3",
-      "title": "Critical Vulnerability Alert: PHP Core",
-      "url": "https://www.ic3.gov/PSA/2026/PSA261023",
-      "published": "2026-10-23T13:30:00Z",
-      "summary": "",
-      "topics": [
-        "do"
-      ]
-    },
-    {
-      "id": "4138344934a7",
-      "source": "picks",
-      "title": "Kevin Mandia on the Shawn Ryan Show",
-      "url": "https://www.youtube.com/watch?v=PKmcJscwh4o",
-      "published": "2026-08-06T12:00:00Z",
-      "summary": "Over three hours. Contains profanity. A longtime investigator of major hacks describes who attacks us and why.",
-      "topics": [
-        "deep"
-      ],
-      "dateOnly": true
-    },
-    {
-      "id": "e4649a458cac",
-      "source": "thief",
-      "title": "Ep. 6: The North Korea Model",
-      "url": "https://podcasters.spotify.com/pod/show/rob-nolan/episodes/Ep--6-The-North-Korea-Model-e3nkioq",
-      "published": "2026-07-14T08:00:00Z",
-      "summary": "North Korea has now successfully planted agents in companies over the world. And while businesses are getting better at flagging it, North Koreans still have to meet quota. Cybersecurity experts fear North Koreans will move to monetize…",
-      "topics": [
-        "deep"
-      ]
-    },
-    {
-      "id": "1996379bf168",
-      "source": "thief",
-      "title": "Ep. 5: The Heists",
-      "url": "https://podcasters.spotify.com/pod/show/rob-nolan/episodes/Ep--5-The-Heists-e3nkip5",
-      "published": "2026-07-07T08:00:00Z",
-      "summary": "In the decade after Sony, North Korea learned something fundamental: Destructive cyberattacks make headlines. Financial cyberattacks make money . One year after Sony, North Korea pulled off one of the most audacious bank heists in history…",
-      "topics": [
-        "deep"
-      ]
-    },
-    {
-      "id": "a7cf93692e7f",
-      "source": "thief",
-      "title": "Ep. 4: The Sony Playbook",
-      "url": "https://podcasters.spotify.com/pod/show/rob-nolan/episodes/Ep--4-The-Sony-Playbook-e3nkiom",
-      "published": "2026-06-30T08:00:00Z",
-      "summary": "It’s been nearly 12 years since North Korea launched its crippling attack on Sony Pictures Entertainment over a Seth Rogen film. Most Americans remember the celebrity leaks, the embarrassing emails, the Hollywood spectacle of it all. What…",
-      "topics": [
-        "deep"
-      ]
-    },
-    {
-      "id": "de7d99be7b71",
-      "source": "thief",
-      "title": "Ep. 3: The Americans",
-      "url": "https://podcasters.spotify.com/pod/show/rob-nolan/episodes/Ep--3-The-Americans-e3nkion",
-      "published": "2026-06-23T08:00:00Z",
-      "summary": "All North Korean IT worker schemes hinge on one thing: a willing participant in America. We found one, and knocked on her door. Experts have dubbed some of these Americans “laptop farmers.” The North Koreans call them “facilitators” –…",
-      "topics": [
-        "deep"
-      ]
-    },
-    {
-      "id": "8cc3f783970d",
-      "source": "thief",
-      "title": "Ep. 2: The Cell",
-      "url": "https://podcasters.spotify.com/pod/show/rob-nolan/episodes/Ep--2-The-Cell-e3nkiop",
-      "published": "2026-06-16T08:00:00Z",
-      "summary": "Infiltrating the infiltrators. For the first time ever, host and former lead cybersecurity and digital espionage reporter for The New York Times Nicole Perlroth partners with a team of private investigators as they infiltrate a North…",
-      "topics": [
-        "deep"
-      ]
-    },
-    {
-      "id": "a15dd5b3f427",
-      "source": "thief",
-      "title": "Ep. 1: Strange Things Are Happening",
-      "url": "https://podcasters.spotify.com/pod/show/rob-nolan/episodes/Ep--1-Strange-Things-Are-Happening-e3nkioo",
-      "published": "2026-06-09T08:00:00Z",
-      "summary": "A new breed of worker is quietly clocking in across the United States. They’re writing code. Managing your passwords. Training the next generation of AI models. They’re gaining trust. And access. On paper, they’re the dream hire. Skilled…",
-      "topics": [
-        "deep"
-      ]
-    },
-    {
-      "id": "7464d6019e05",
-      "source": "picks",
-      "title": "Nicole Perlroth and Evan Peña with Cybercrime Magazine",
-      "url": "https://www.youtube.com/watch?v=0Vrc756olgQ",
-      "published": "2026-04-03T12:00:00Z",
-      "summary": "16 minutes. A short interview recorded at a cybersecurity conference.",
-      "topics": [
-        "deep"
-      ],
-      "dateOnly": true
-    }
-  ]
+ "generatedAt": "2026-12-25T14:22:24Z",
+ "sources": [
+  {
+   "id": "ftc",
+   "name": "Federal Trade Commission consumer alerts",
+   "short": "FTC",
+   "kind": "stream",
+   "type": "U.S. government agency",
+   "description": "Short, plain-language warnings about current scams, with steps to protect yourself. Only alerts about scams, hacking, and identity theft are shown here.",
+   "homepage": "https://consumer.ftc.gov/consumer-alerts",
+   "status": {
+    "state": "ok",
+    "itemCount": 7,
+    "newest": "2026-12-21T16:19:00Z"
+   }
+  },
+  {
+   "id": "ic3",
+   "name": "FBI Internet Crime Complaint Center",
+   "short": "FBI",
+   "kind": "stream",
+   "type": "U.S. government agency",
+   "description": "Public warnings from the FBI about internet crimes, including scams that use AI. Some alerts are written for businesses.",
+   "homepage": "https://www.ic3.gov/PSA",
+   "status": {
+    "state": "ok",
+    "itemCount": 5,
+    "newest": "2026-12-17T17:00:00Z"
+   }
+  },
+  {
+   "id": "nca",
+   "name": "National Cybersecurity Alliance: Stay Safe Online",
+   "short": "Stay Safe Online",
+   "kind": "stream",
+   "type": "Nonprofit organization",
+   "description": "Practical guides for staying safe online at home and at work.",
+   "homepage": "https://www.staysafeonline.org",
+   "status": {
+    "state": "ok",
+    "itemCount": 6,
+    "newest": "2026-12-16T12:00:00Z"
+   }
+  },
+  {
+   "id": "itrc",
+   "name": "Identity Theft Resource Center",
+   "short": "ITRC",
+   "kind": "stream",
+   "type": "Nonprofit organization",
+   "description": "Help and advice for people whose identity or personal information was stolen.",
+   "homepage": "https://www.idtheftcenter.org",
+   "status": {
+    "state": "ok",
+    "itemCount": 1,
+    "newest": "2026-11-24T15:54:57Z"
+   }
+  },
+  {
+   "id": "hibp",
+   "name": "Have I Been Pwned: latest breaches",
+   "short": "Have I Been Pwned",
+   "kind": "stream",
+   "type": "Free tool",
+   "description": "A running list of data breaches, showing what was stolen and how many accounts were affected. Created by Troy Hunt.",
+   "homepage": "https://haveibeenpwned.com",
+   "disclosure": "Also sells subscriptions and services.",
+   "status": {
+    "state": "ok",
+    "itemCount": 8,
+    "newest": "2026-12-24T16:26:38Z"
+   }
+  },
+  {
+   "id": "krebs",
+   "name": "Brian Krebs: Krebs on Security",
+   "short": "Krebs",
+   "kind": "stream",
+   "type": "Independent journalist",
+   "description": "In-depth investigations of cybercrime and the people behind it.",
+   "homepage": "https://krebsonsecurity.com",
+   "status": {
+    "state": "ok",
+    "itemCount": 10,
+    "newest": "2026-12-21T23:05:56Z"
+   }
+  },
+  {
+   "id": "record",
+   "name": "The Record",
+   "short": "The Record",
+   "kind": "stream",
+   "type": "News organization",
+   "description": "Daily news about cyberattacks on companies, cities, and public services. Only stories about breaches and attacks are shown here.",
+   "homepage": "https://therecord.media",
+   "disclosure": "Published by Recorded Future, a company that sells security services.",
+   "status": {
+    "state": "ok",
+    "itemCount": 3,
+    "newest": "2026-12-23T21:25:00Z"
+   }
+  },
+  {
+   "id": "mwb",
+   "name": "Malwarebytes blog",
+   "short": "Malwarebytes",
+   "kind": "stream",
+   "type": "Security company",
+   "description": "Plain advice and news about scams, breaches, and keeping your devices safe.",
+   "homepage": "https://www.malwarebytes.com/blog",
+   "disclosure": "Malwarebytes sells security software. Its product news is left out here.",
+   "status": {
+    "state": "ok",
+    "itemCount": 6,
+    "newest": "2026-12-24T11:49:33Z"
+   }
+  },
+  {
+   "id": "commprep",
+   "name": "Wes Fryer: Communitarian Prepper videos",
+   "short": "Communitarian Prepper",
+   "kind": "stream",
+   "type": "Educator",
+   "description": "My videos about getting ready for outages and emergencies with your family and neighbors.",
+   "homepage": "https://commprep.wesfryer.com",
+   "status": {
+    "state": "ok",
+    "itemCount": 15,
+    "newest": "2026-10-27T01:03:07Z"
+   }
+  },
+  {
+   "id": "wes",
+   "name": "Wes Fryer: newsletters and blogs",
+   "short": "Wes Fryer",
+   "kind": "stream",
+   "type": "Educator",
+   "description": "My own writing. Only posts about scams, security, and getting prepared are shown here.",
+   "homepage": "https://wesfryer.com/newsroom/",
+   "status": {
+    "state": "ok",
+    "itemCount": 1,
+    "newest": "2026-12-03T02:07:43Z"
+   }
+  },
+  {
+   "id": "picks",
+   "name": "Wes' picks: interviews",
+   "short": "Wes' picks",
+   "kind": "stream",
+   "type": "Hand-picked interviews",
+   "description": "Longer interviews I recommend with Nicole Perlroth and Kevin Mandia. They appear on many different shows, so I add these by hand.",
+   "homepage": "https://cyberwar.wesfryer.com/watch/",
+   "disclosure": "Perlroth invests in cybersecurity companies. Mandia runs Armadin, an AI security company, and Peña is a founder there.",
+   "status": {
+    "state": "ok",
+    "itemCount": 3,
+    "newest": "2026-11-24T12:00:00Z"
+   }
+  },
+  {
+   "id": "thief",
+   "name": "Nicole Perlroth: To Catch a Thief podcast",
+   "short": "To Catch a Thief",
+   "kind": "stream",
+   "type": "Podcast",
+   "description": "A documentary series about hacking by other countries. Season 2 is about North Korea.",
+   "homepage": "https://www.rubrik.com/lp/to-catch-a-thief-podcast.html",
+   "disclosure": "Made with Rubrik, a company that sells security products.",
+   "status": {
+    "state": "ok",
+    "itemCount": 6,
+    "newest": "2026-07-14T08:00:00Z"
+   }
+  },
+  {
+   "id": "hunt",
+   "name": "Troy Hunt",
+   "short": "Troy Hunt",
+   "kind": "stream",
+   "type": "Security researcher",
+   "description": "Creator of Have I Been Pwned, the free website that checks whether your email address was in a data breach.",
+   "homepage": "https://www.troyhunt.com",
+   "disclosure": "Have I Been Pwned also sells subscriptions and services.",
+   "status": {
+    "state": "ok",
+    "itemCount": 6,
+    "newest": "2026-12-21T17:40:04Z"
+   }
+  },
+  {
+   "id": "sn",
+   "name": "Steve Gibson and Leo Laporte: Security Now",
+   "short": "Security Now",
+   "kind": "stream",
+   "type": "Podcast",
+   "description": "A weekly show that explains security news in detail. Episodes are long and can get technical.",
+   "homepage": "https://twit.tv/shows/security-now",
+   "disclosure": "Includes paid ads from sponsors, some of them security companies. Gibson also sells software.",
+   "status": {
+    "state": "ok",
+    "itemCount": 4,
+    "newest": "2026-12-23T01:28:46Z"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "6885bf8c5aa8",
+   "source": "hibp",
+   "title": "CCIJP - 84,944 breached accounts",
+   "url": "https://haveibeenpwned.com/Breach/CCIJP",
+   "published": "2026-12-24T16:26:38Z",
+   "summary": "In December 2026, data from the Commission de la carte d'identité des journalistes professionnels (CCIJP) was published to a hacking forum . Responsible for issuing press cards to professional journalists in France, the CCIJP confirmed…",
+   "topics": [
+    "breach"
+   ]
+  },
+  {
+   "id": "9aa8754a9fa3",
+   "source": "mwb",
+   "title": "How to set up your new phone safely this Christmas",
+   "url": "https://www.malwarebytes.com/blog/how-to/2026/12/how-to-set-up-your-new-phone-safely-this-christmas",
+   "published": "2026-12-24T11:49:33Z",
+   "summary": "The first hour with a new phone decides how safe it will be. Here's how to move your data without losing anything, lock it down, and set up a child's first phone.",
+   "topics": [
+    "do"
+   ]
+  },
+  {
+   "id": "bbafc4e6bd92",
+   "source": "record",
+   "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
+   "url": "https://therecord.media/moneygram-new-york-state-5-million-settlement",
+   "published": "2026-12-23T21:25:00Z",
+   "summary": "New York state's Department of Financial Services said MoneyGram violated several cybersecurity regulations before the attack. The digital payment company said it was pleased to have resolved the lawsuit.",
+   "topics": [
+    "breach"
+   ]
+  },
+  {
+   "id": "0754c253199f",
+   "source": "record",
+   "title": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
+   "url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
+   "published": "2026-12-23T20:00:00Z",
+   "summary": "The government of Omaha, Nebraska, confirmed it is being extorted by hackers who stole data related to the city’s nearly 500,000 residents amid a raft of incidents affecting local governments across the U.S.",
+   "topics": [
+    "breach"
+   ]
+  },
+  {
+   "id": "e6017a7d53db",
+   "source": "hibp",
+   "title": "Stanley Black & Decker - 4,571,203 breached accounts",
+   "url": "https://haveibeenpwned.com/Breach/StanleyBlackAndDecker",
+   "published": "2026-12-23T18:38:13Z",
+   "summary": "In December 2026, the Redwire extortion group claimed to have breached tool manufacturer Stanley Black & Decker , the parent company of brands including DeWalt, Craftsman and Black+Decker. Redwire subsequently published over 7M support…",
+   "topics": [
+    "breach"
+   ]
+  },
+  {
+   "id": "e893e1ee6018",
+   "source": "record",
+   "title": "Fidelity becomes latest UK investment platform to report data breach",
+   "url": "https://therecord.media/fidelity-uk-investment-platform-data-breach",
+   "published": "2026-12-23T16:30:00Z",
+   "summary": "The British arm of Fidelity International joins Hargreaves Lansdown and AJ Bell amid an outbreak of cyber incidents against U.K. investment platforms in the run-up to Christmas.",
+   "topics": [
+    "breach"
+   ]
+  },
+  {
+   "id": "d962f7915038",
+   "source": "mwb",
+   "title": "Apple fixes exploited iPhone flaw in latest security update",
+   "url": "https://www.malwarebytes.com/blog/bugs/2026/12/apple-fixes-exploited-iphone-flaw-in-latest-security-update",
+   "published": "2026-12-23T12:05:48Z",
+   "summary": "Update now: Apple has released security fixes for iPhone, iPad, Mac, and other devices, including a flaw used in targeted attacks.",
+   "topics": [
+    "do"
+   ]
+  },
+  {
+   "id": "6814cdb1dd01",
+   "source": "sn",
+   "title": "Gemini Titanium - When Malware Warns You",
+   "url": "https://twit.tv/shows/security-now/episodes/1110",
+   "published": "2026-12-23T01:28:46Z",
+   "summary": "Google crashes back into the AI frontlines with Gemini Titanium, a cyber defense powerhouse that's stirring up the race to find and fix code vulnerabilities before attackers do. With more AI-driven bugs and exploits surfacing than ever…",
+   "topics": [
+    "deep"
+   ]
+  },
+  {
+   "id": "6486a524bd76",
+   "source": "mwb",
+   "title": "Coinbase customers’ stolen ID details could fuel identity fraud",
+   "url": "https://www.malwarebytes.com/blog/data-breaches/2026/12/coinbase-customers-stolen-id-details-could-fuel-identity-fraud",
+   "published": "2026-12-22T13:57:23Z",
+   "summary": "A breach at identity verification provider AU10TIX exposed sensitive ID data belonging to Coinbase customers.",
+   "topics": [
+    "breach"
+   ]
+  },
+  {
+   "id": "091de6af2275",
+   "source": "mwb",
+   "title": "Yazio breach exposes deeply personal data of millions of users",
+   "url": "https://www.malwarebytes.com/blog/data-breaches/2026/12/yazio-breach-exposes-deeply-personal-data-of-millions-of-users",
+   "published": "2026-12-22T13:24:18Z",
+   "summary": "A breach at calorie-tracking app Yazio may have exposed users’ weight, height, dietary goals, and other personal information.",
+   "topics": [
+    "breach"
+   ]
+  },
+  {
+   "id": "c529b7d71ebb",
+   "source": "krebs",
+   "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+   "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+   "published": "2026-12-21T23:05:56Z",
+   "summary": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime…",
+   "topics": [
+    "breach"
+   ]
+  },
+  {
+   "id": "596c2159ca00",
+   "source": "hunt",
+   "title": "Weekly Update 535: Live From Oslo With Stefán",
+   "url": "https://www.troyhunt.com/weekly-update-535/",
+   "published": "2026-12-21T17:40:04Z",
+   "summary": "Presently sponsored by: Report URI: Guarding you from rogue JavaScript! Don’t get pwned; get real-time alerts & prevent breaches #SecureYourSite Every year - at least once - we spend some time with Stefán planning how to best run Have I…",
+   "topics": [
+    "deep"
+   ]
+  },
+  {
+   "id": "b6df208cfd54",
+   "source": "ftc",
+   "title": "Take a pass on scammy passport websites",
+   "url": "https://consumer.ftc.gov/consumer-alerts/2026/12/take-pass-scammy-passport-websites",
+   "published": "2026-12-21T16:19:00Z",
+   "summary": "By BCP Staff Whether you’re renewing your passport or applying for the first time, you’re likely to start with a quick online search. But clicking the top search results could land you a long way from your desired destination — and into…",
+   "topics": [
+    "do"
+   ]
+  },
+  {
+   "id": "935f863a85f1",
+   "source": "ftc",
+   "title": "A last-minute reminder about how to avoid holiday shopping scams online",
+   "url": "https://consumer.ftc.gov/consumer-alerts/2026/12/last-minute-reminder-about-how-avoid-holiday-shopping-scams-online",
+   "published": "2026-12-21T13:12:00Z",
+   "summary": "By BCP Staff As the holidays get closer, ads on social media can inspire you to make last-minute holiday purchases. But clicking the wrong ad and buying from a scam site can ruin your budget and your holiday cheer. Whether you’re on the…",
+   "topics": [
+    "do"
+   ]
+  },
+  {
+   "id": "52fc38859ead",
+   "source": "mwb",
+   "title": "Quest Diagnostics breach: 2.45 million patients notified",
+   "url": "https://www.malwarebytes.com/blog/data-breaches/2026/12/quest-diagnostics-reveals-scale-of-breach-as-2-45-million-patients-are-notified",
+   "published": "2026-12-21T11:59:00Z",
+   "summary": "Exposed patient data may include lab results, Social Security numbers, and health insurance details.",
+   "topics": [
+    "breach"
+   ]
+  },
+  {
+   "id": "f7703019c387",
+   "source": "mwb",
+   "title": "A week in security (December 14 – December 20)",
+   "url": "https://www.malwarebytes.com/blog/news/2026/12/a-week-in-security-december-14-december-20-2",
+   "published": "2026-12-21T08:01:00Z",
+   "summary": "Last week on Malwarebytes Labs: Stay safe!",
+   "topics": [
+    "do"
+   ]
+  },
+  {
+   "id": "aa26dc82ae85",
+   "source": "hibp",
+   "title": "Nestlé - 1,048,287 breached accounts",
+   "url": "https://haveibeenpwned.com/Breach/Nestle",
+   "published": "2026-12-20T07:18:08Z",
+   "summary": "In December 2026, reports emerged of a data breach at Swiss food and beverage company Nestlé . The extortion group The Cabal subsequently published a copy of Nestlé's Microsoft Entra ID directory containing almost 1M employee and external…",
+   "topics": [
+    "breach"
+   ]
+  },
+  {
+   "id": "6cc0341029ad",
+   "source": "ic3",
+   "title": "North Korean TraderTraitor Operated Fictitious Company \"CITA Lab\" to Target Blockchain and Cryptocurrency Company DevOps Employees",
+   "url": "https://www.ic3.gov/PSA/2026/PSA261217",
+   "published": "2026-12-17T17:00:00Z",
+   "summary": "",
+   "topics": [
+    "do"
+   ]
+  },
+  {
+   "id": "1c21ec1bf296",
+   "source": "ftc",
+   "title": "Scammers are still pretending to be Chairman Andrew Ferguson",
+   "url": "https://consumer.ftc.gov/consumer-alerts/2026/12/scammers-are-still-pretending-be-chairman-andrew-ferguson",
+   "published": "2026-12-16T22:31:00Z",
+   "summary": "By BCP Staff Scammers pretending to be FTC Chairman Andrew Ferguson have found a new twist: they now ask you to put your money in a shoebox and mail it to him to protect it. That’s a lie — and it’s a scam. FTC Chairman Ferguson will never…",
+   "topics": [
+    "do"
+   ]
+  },
+  {
+   "id": "5bd810897a11",
+   "source": "nca",
+   "title": "Manage Your Privacy Settings",
+   "url": "https://www.staysafeonline.org/articles/manage-your-privacy-settings",
+   "published": "2026-12-16T12:00:00Z",
+   "summary": "",
+   "topics": [
+    "do"
+   ],
+   "dateOnly": true,
+   "titleFromPage": true
+  },
+  {
+   "id": "4546396d9b5b",
+   "source": "nca",
+   "title": "7 Online Safety Predictions for 2027: How We Can Push for More Resilience and Better System Design",
+   "url": "https://www.staysafeonline.org/articles/7-online-safety-predictions-for-2027-how-we-can-push-for-more-resilience-and-better-system-design",
+   "published": "2026-12-16T12:00:00Z",
+   "summary": "",
+   "topics": [
+    "do"
+   ],
+   "dateOnly": true,
+   "titleFromPage": true
+  },
+  {
+   "id": "b34c5929faaa",
+   "source": "sn",
+   "title": "Content Control via DNS - DNS Filtering Fiasco",
+   "url": "https://twit.tv/shows/security-now/episodes/1109",
+   "published": "2026-12-16T03:17:37Z",
+   "summary": "Legal battles in Europe and the US are forcing major DNS providers to block or pull out of entire countries, raising urgent questions about censorship, precedent, and the future of an open internet. A very rough week for Microsoft's IIS…",
+   "topics": [
+    "deep"
+   ]
+  },
+  {
+   "id": "8d286c5d2a39",
+   "source": "krebs",
+   "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+   "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+   "published": "2026-12-16T03:00:29Z",
+   "summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms…",
+   "topics": [
+    "breach"
+   ]
+  },
+  {
+   "id": "d2237014d21e",
+   "source": "hunt",
+   "title": "Introducing Pwned Rewind: Your Data Breach History in Review",
+   "url": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/",
+   "published": "2026-12-15T16:05:21Z",
+   "summary": "Presently sponsored by: Report URI: Guarding you from rogue JavaScript! Don’t get pwned; get real-time alerts & prevent breaches #SecureYourSite I found my Spotify \"Wrapped\" review of 2026 kinda interesting. The Duolingo equivalent was…",
+   "topics": [
+    "deep"
+   ]
+  },
+  {
+   "id": "de4944140ae7",
+   "source": "hunt",
+   "title": "Weekly Update 534: Live from Vienna, all the week’s data breaches",
+   "url": "https://www.troyhunt.com/weekly-update-534/",
+   "published": "2026-12-15T13:15:56Z",
+   "summary": "Presently sponsored by: Report URI: Guarding you from rogue JavaScript! Don’t get pwned; get real-time alerts & prevent breaches #SecureYourSite These are genuinely unprecedented times. We're presently at a rate of breaches we've not seen…",
+   "topics": [
+    "deep"
+   ]
+  },
+  {
+   "id": "50f2e56051bf",
+   "source": "ftc",
+   "title": "Avoiding work-from-home scams this holiday season",
+   "url": "https://consumer.ftc.gov/consumer-alerts/2026/12/avoiding-work-home-scams-holiday-season",
+   "published": "2026-12-14T15:38:00Z",
+   "summary": "By BCP Staff Bringing in more money can help any time of year, but especially during and right after the holidays. It might be tempting to respond to a random text, email, messenger app, or social media message offering you a remote gig…",
+   "topics": [
+    "do"
+   ]
+  },
+  {
+   "id": "82630bc5fc7e",
+   "source": "nca",
+   "title": "What to Do If Your Phone Is Stolen or Lost: How to Protect Your Accounts and Personal Info",
+   "url": "https://www.staysafeonline.org/articles/what-to-do-if-your-phone-is-stolen-or-lost-how-to-protect-your-accounts-and-personal-info",
+   "published": "2026-12-14T12:00:00Z",
+   "summary": "",
+   "topics": [
+    "do"
+   ],
+   "dateOnly": true,
+   "titleFromPage": true
+  },
+  {
+   "id": "2cad4c152a5e",
+   "source": "hibp",
+   "title": "Fnatic - 269,727 breached accounts",
+   "url": "https://haveibeenpwned.com/Breach/Fnatic",
+   "published": "2026-12-12T15:59:56Z",
+   "summary": "In December 2026, the esports organisation Fnatic suffered a data breach that exposed 270k unique email addresses. The compromised data also included usernames, countries, dates of birth, linked social media profiles, membership purchases…",
+   "topics": [
+    "breach"
+   ]
+  },
+  {
+   "id": "548024698358",
+   "source": "krebs",
+   "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
+   "url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
+   "published": "2026-12-11T13:07:34Z",
+   "summary": "Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation. In the weeks since…",
+   "topics": [
+    "breach"
+   ]
+  },
+  {
+   "id": "44f91159e5aa",
+   "source": "ftc",
+   "title": "Looking for seasonal work? Steer clear of job scams",
+   "url": "https://consumer.ftc.gov/consumer-alerts/2026/12/looking-seasonal-work-steer-clear-job-scams",
+   "published": "2026-12-10T14:45:00Z",
+   "summary": "By BCP Staff With the holidays coming up, there are more opportunities for seasonal work. You may see temporary work postings on job websites and social media, but unfortunately, some of those are scams. Here’s how these scams work, along…",
+   "topics": [
+    "do"
+   ]
+  },
+  {
+   "id": "307ed7a4a727",
+   "source": "sn",
+   "title": "P-256: An Obituary - Elliptic Curve Exposed",
+   "url": "https://twit.tv/shows/security-now/episodes/1108",
+   "published": "2026-12-09T03:28:13Z",
+   "summary": "The world has been rocked by maneuverings, loose lips, egos, U.S. government agencies, and the general mishandling of a secret that was too important to keep and also too important to reveal. The result has been a godawful mess that…",
+   "topics": [
+    "deep"
+   ]
+  },
+  {
+   "id": "a1a2256693ca",
+   "source": "krebs",
+   "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+   "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+   "published": "2026-12-09T00:42:14Z",
+   "summary": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet…",
+   "topics": [
+    "breach"
+   ]
+  },
+  {
+   "id": "e8b37d47f56a",
+   "source": "hunt",
+   "title": "Weekly Update 533: The LifeStance Breach",
+   "url": "https://www.troyhunt.com/weekly-update-533/",
+   "published": "2026-12-08T07:33:31Z",
+   "summary": "Presently sponsored by: Report URI: Guarding you from rogue JavaScript! Don’t get pwned; get real-time alerts & prevent breaches #SecureYourSite It's telling that, as I sit here in Vienna just 4 and a bit days after recording this, the…",
+   "topics": [
+    "deep"
+   ]
+  },
+  {
+   "id": "f4fc4b05ff12",
+   "source": "hibp",
+   "title": "DoorDash (2026) - 273,905,108 breached accounts",
+   "url": "https://haveibeenpwned.com/Breach/DoorDash2026",
+   "published": "2026-12-07T06:46:10Z",
+   "summary": "In November 2026, DoorDash identified an AI-powered cyberattack and subsequent data breach they believe commenced in October . A group calling themselves \"The Cabal\" later claimed responsibility for the breach and published a sample of…",
+   "topics": [
+    "breach"
+   ]
+  },
+  {
+   "id": "16645d43d704",
+   "source": "ic3",
+   "title": "Cyber Actors Use Super Intelligence to Automate Attacks Against US Government and Private Sector",
+   "url": "https://www.ic3.gov/PSA/2026/PSA261205",
+   "published": "2026-12-05T09:00:00Z",
+   "summary": "",
+   "topics": [
+    "do"
+   ]
+  },
+  {
+   "id": "dc6416903032",
+   "source": "ftc",
+   "title": "That home warranty letter may not be what it seems",
+   "url": "https://consumer.ftc.gov/consumer-alerts/2026/12/home-warranty-letter-may-not-be-what-it-seems",
+   "published": "2026-12-03T14:42:00Z",
+   "summary": "By BCP Staff Have you gotten something in the mail about a home warranty, seeming to be from your mortgage or utility company? It might have gotten your attention with language like “final notice” or “immediate response required” at the…",
+   "topics": [
+    "do"
+   ]
+  },
+  {
+   "id": "19258b5d5fe3",
+   "source": "wes",
+   "title": "Roadtrip Preparedness Mindset",
+   "url": "https://learningsigns.wesfryer.com/2026/12/02/roadtrip-preparedness-mindset/",
+   "published": "2026-12-03T02:07:43Z",
+   "summary": "From Learning Signs. In July of 2025, Shelly and I were headed to Wyoming for a family wedding. We were westbound on Interstate 80, about an hour east of Rock Springs, where we planned to spend the night, when traffic came to a halt. A…",
+   "topics": [
+    "prepare"
+   ]
+  },
+  {
+   "id": "91b8f15b2bba",
+   "source": "hibp",
+   "title": "LifeStance - 1,683,676 breached accounts",
+   "url": "https://haveibeenpwned.com/Breach/LifeStance",
+   "published": "2026-12-02T20:04:17Z",
+   "summary": "In December 2026, the Redwire ransomware group published data they claimed to have obtained from LifeStance Health . The group sent emails directly to patients of the mental and behavioural health services provider, claiming the company…",
+   "topics": [
+    "breach"
+   ]
+  },
+  {
+   "id": "90ac76e5f96e",
+   "source": "krebs",
+   "title": "Lawmakers Probe Data Security at ID Verification Firms",
+   "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+   "published": "2026-12-02T15:17:48Z",
+   "summary": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers…",
+   "topics": [
+    "breach"
+   ]
+  },
+  {
+   "id": "0896b9d6e5ec",
+   "source": "hibp",
+   "title": "ARTE - 576,724 breached accounts",
+   "url": "https://haveibeenpwned.com/Breach/ARTE",
+   "published": "2026-12-02T05:03:09Z",
+   "summary": "In November 2026, data from several services operated by the French-German broadcaster ARTE was published to a public hacking forum . The data included 577k unique email addresses, with approximately 20% of the addresses appearing…",
+   "topics": [
+    "breach"
+   ]
+  },
+  {
+   "id": "d94a988eeb88",
+   "source": "sn",
+   "title": "Did AI Crack Quantum Crypto? - The Cryptography Incident Review Group's Assessment",
+   "url": "https://twit.tv/shows/security-now/episodes/1107",
+   "published": "2026-12-02T03:51:40Z",
+   "summary": "Rumors surged this week that AI had cracked RSA-2048, but the real story is even more fascinating: AI has begun reshaping cryptography, not by breaking it, but by possibly helping build stronger algorithms. From a fresh 1Password breach to…",
+   "topics": [
+    "deep"
+   ]
+  },
+  {
+   "id": "253e52a9e36a",
+   "source": "ic3",
+   "title": "Investment Fraud Scheme Involving Cryptocurrency and Travel to Europe",
+   "url": "https://www.ic3.gov/PSA/2026/PSA261201",
+   "published": "2026-12-01T10:00:00Z",
+   "summary": "",
+   "topics": [
+    "do"
+   ]
+  },
+  {
+   "id": "f2ad47c762f9",
+   "source": "ftc",
+   "title": "How to avoid charity scams when donating this Giving Tuesday",
+   "url": "https://consumer.ftc.gov/consumer-alerts/2026/11/how-avoid-charity-scams-when-donating-giving-tuesday",
+   "published": "2026-11-30T13:33:00Z",
+   "summary": "By BCP Staff Tomorrow is Giving Tuesday, a great opportunity to donate money to causes you care about. While plenty of legitimate charities are counting on your support, scammers are also looking to steal from generous donors. Here’s how…",
+   "topics": [
+    "do"
+   ]
+  },
+  {
+   "id": "05793ec7f601",
+   "source": "nca",
+   "title": "Celebrating Unsung Heroes This Critical Infrastructure Security and Resilience Month: How Organizations Can Prepare for Disruptions",
+   "url": "https://www.staysafeonline.org/articles/celebrating-unsung-heroes-this-critical-infrastructure-security-and-resilience-month-how-organizations-can-prepare-for-disruptions",
+   "published": "2026-11-30T12:00:00Z",
+   "summary": "",
+   "topics": [
+    "do"
+   ],
+   "dateOnly": true,
+   "titleFromPage": true
+  },
+  {
+   "id": "62acd5eeafea",
+   "source": "hunt",
+   "title": "Weekly Update 532: The HIBP CLI, MZK9-GH0, AI Breach Disclosure Analysis",
+   "url": "https://www.troyhunt.com/weekly-update-532/",
+   "published": "2026-11-30T04:14:45Z",
+   "summary": "Presently sponsored by: Report URI: Guarding you from rogue JavaScript! Don’t get pwned; get real-time alerts & prevent breaches #SecureYourSite It's kinda freaky reading a blog post written about my own emails . It's so familiar, yet so…",
+   "topics": [
+    "deep"
+   ]
+  },
+  {
+   "id": "241dcbe4c5c6",
+   "source": "hibp",
+   "title": "Decathlon - 137,535 breached accounts",
+   "url": "https://haveibeenpwned.com/Breach/Decathlon",
+   "published": "2026-11-29T23:50:14Z",
+   "summary": "In November 2026, French sporting goods retailer Decathlon suffered a data breach at one of its external service providers . The data was subsequently published to a popular hacking forum and contained 138k unique email addresses alongside…",
+   "topics": [
+    "breach"
+   ]
+  },
+  {
+   "id": "d6064bf08cd3",
+   "source": "itrc",
+   "title": "Full List of 178 Websites Affected by the Optimizely Breach",
+   "url": "https://www.idtheftcenter.org/websites-affected-by-the-optimizely-breach/",
+   "published": "2026-11-24T15:54:57Z",
+   "summary": "Below is a list of the 178 organizations and websites compromised in the November 16, 2026 Optimizely breach. Some names refer to individual websites or regional services, not entire companies. Banking and finance (32): Paychex; HSBC US…",
+   "topics": [
+    "do",
+    "breach"
+   ]
+  },
+  {
+   "id": "f51c85126571",
+   "source": "nca",
+   "title": "Microsoft Down, FAA Ground Stop, Optimizely Hack, Apple Outage: What's Going On, What's Next, and What to Do",
+   "url": "https://www.staysafeonline.org/articles/microsoft-down-faa-ground-stop-optimizely-hack-apple-outage-what-s-going-on-what-s-next-and-what-to-do",
+   "published": "2026-11-24T12:00:00Z",
+   "summary": "",
+   "topics": [
+    "do",
+    "prepare"
+   ],
+   "dateOnly": true,
+   "titleFromPage": true
+  },
+  {
+   "id": "080a08da7bc0",
+   "source": "picks",
+   "title": "Nicole Perlroth on The Ezra Klein Show",
+   "url": "https://www.youtube.com/watch?v=f1jI38-E0rQ",
+   "published": "2026-11-24T12:00:00Z",
+   "summary": "About an hour. A former New York Times cybersecurity reporter explains what AI is changing.",
+   "topics": [
+    "deep"
+   ],
+   "dateOnly": true
+  },
+  {
+   "id": "2e92de5c4e42",
+   "source": "hunt",
+   "title": "Here's Why Data Breach Disclosure is so Hard: Lessons from Hundreds of Emails with Hacked Companies",
+   "url": "https://www.troyhunt.com/heres-why-data-breach-disclosure-is-so-hard-lessons-from-hundreds-of-emails-with-hacked-companies/",
+   "published": "2026-11-23T07:58:47Z",
+   "summary": "Presently sponsored by: Report URI: Guarding you from rogue JavaScript! Don’t get pwned; get real-time alerts & prevent breaches #SecureYourSite When I asked Claude to write the blog post below, I already knew what was in the messages it…",
+   "topics": [
+    "deep"
+   ]
+  },
+  {
+   "id": "93138fbb4db2",
+   "source": "krebs",
+   "title": "CTO of ‘RansomwareHelp’ Indicted for Wire Fraud",
+   "url": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
+   "published": "2026-11-21T00:36:39Z",
+   "summary": "The chief technology officer and co-founder of ransomwarehelp.com, a six year old Florida business that claimed to use \"advanced cryptographic tools\" to restore data locked by ransomware, has been charged with wire fraud after an FBI sting…",
+   "topics": [
+    "breach"
+   ]
+  },
+  {
+   "id": "c55996444218",
+   "source": "krebs",
+   "title": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
+   "url": "https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/",
+   "published": "2026-11-18T02:52:04Z",
+   "summary": "At least 178 top web destinations unwittingly served a variety of malware exploits against visitors over the past 24 hours thanks to a security vulnerability involving Optimizely, a company that helps websites customize user experiences…",
+   "topics": [
+    "breach"
+   ]
+  },
+  {
+   "id": "8cdc4a0f74c8",
+   "source": "krebs",
+   "title": "Who Runs the Ransomware Group Qilin?",
+   "url": "https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/",
+   "published": "2026-11-11T18:06:01Z",
+   "summary": "The cybercrime group Qilin has emerged as the world's most active ransomware affiliate program, claiming at least 365 victim organizations in the past three months alone. But even top Russian hackers make operational security mistakes, and…",
+   "topics": [
+    "breach"
+   ]
+  },
+  {
+   "id": "9364f9baac68",
+   "source": "krebs",
+   "title": "Microsoft Fixes Nearly 1,100 Security Vulnerabilities",
+   "url": "https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/",
+   "published": "2026-11-10T21:55:03Z",
+   "summary": "Microsoft did another four-digit patch drop today, releasing updates to fix almost 1,100 security vulnerabilities in its Windows operating systems and supported software. This month's Patch Tuesday addresses 63 critical flaws -- including…",
+   "topics": [
+    "breach"
+   ]
+  },
+  {
+   "id": "382d2f219be4",
+   "source": "nca",
+   "title": "Safe Online Holiday Shopping: 9 Tips to Avoid Scams in 2026",
+   "url": "https://www.staysafeonline.org/articles/safe-online-holiday-shopping-9-tips-to-avoid-scams-in-2026",
+   "published": "2026-11-09T12:00:00Z",
+   "summary": "",
+   "topics": [
+    "do"
+   ],
+   "dateOnly": true,
+   "titleFromPage": true
+  },
+  {
+   "id": "49bf8b366c47",
+   "source": "krebs",
+   "title": "Want to Rent an Internet Address at the White House?",
+   "url": "https://krebsonsecurity.com/2026/11/want-to-rent-an-internet-address-at-the-white-house/",
+   "published": "2026-11-05T04:36:17Z",
+   "summary": "Several staffers at the White House are using computers or mobile devices equipped with residential proxy services that render their internet address available for others to rent, security experts warned today. One of the proxy services is…",
+   "topics": [
+    "breach"
+   ]
+  },
+  {
+   "id": "9c5666a416e0",
+   "source": "commprep",
+   "title": "Prepare Now: Cyber Attacks, Grid Failure, and Communitarian Emergency Readiness (Oct 26, 2026)",
+   "url": "https://www.youtube.com/watch?v=XvYjPKz2vl8",
+   "published": "2026-10-27T01:03:07Z",
+   "summary": "",
+   "topics": [
+    "prepare",
+    "breach"
+   ]
+  },
+  {
+   "id": "0459bb4b8724",
+   "source": "ic3",
+   "title": "Suspicious Letters Containing White Powder Mailed to State and Local Election Officials, Media Organizations, and Public and Private Polling Companies",
+   "url": "https://www.ic3.gov/PSA/2026/PSA261023-2",
+   "published": "2026-10-23T14:00:00Z",
+   "summary": "",
+   "topics": [
+    "do"
+   ]
+  },
+  {
+   "id": "a9b2b4a8fae1",
+   "source": "ic3",
+   "title": "Critical Vulnerability Alert: PHP Core",
+   "url": "https://www.ic3.gov/PSA/2026/PSA261023",
+   "published": "2026-10-23T13:30:00Z",
+   "summary": "",
+   "topics": [
+    "do"
+   ]
+  },
+  {
+   "id": "dd027283a3ba",
+   "source": "commprep",
+   "title": "Getting Started with Meshtastic: Off-Grid Texting, Mesh Radios, and Emergency Preparedness",
+   "url": "https://www.youtube.com/watch?v=i2M-B1uJesk",
+   "published": "2026-09-01T01:20:24Z",
+   "summary": "",
+   "topics": [
+    "prepare"
+   ]
+  },
+  {
+   "id": "4138344934a7",
+   "source": "picks",
+   "title": "Kevin Mandia on the Shawn Ryan Show",
+   "url": "https://www.youtube.com/watch?v=PKmcJscwh4o",
+   "published": "2026-08-06T12:00:00Z",
+   "summary": "Over three hours. Contains profanity. A longtime investigator of major hacks describes who attacks us and why.",
+   "topics": [
+    "deep"
+   ],
+   "dateOnly": true
+  },
+  {
+   "id": "e4649a458cac",
+   "source": "thief",
+   "title": "Ep. 6: The North Korea Model",
+   "url": "https://podcasters.spotify.com/pod/show/rob-nolan/episodes/Ep--6-The-North-Korea-Model-e3nkioq",
+   "published": "2026-07-14T08:00:00Z",
+   "summary": "North Korea has now successfully planted agents in companies over the world. And while businesses are getting better at flagging it, North Koreans still have to meet quota. Cybersecurity experts fear North Koreans will move to monetize…",
+   "topics": [
+    "deep"
+   ]
+  },
+  {
+   "id": "1996379bf168",
+   "source": "thief",
+   "title": "Ep. 5: The Heists",
+   "url": "https://podcasters.spotify.com/pod/show/rob-nolan/episodes/Ep--5-The-Heists-e3nkip5",
+   "published": "2026-07-07T08:00:00Z",
+   "summary": "In the decade after Sony, North Korea learned something fundamental: Destructive cyberattacks make headlines. Financial cyberattacks make money . One year after Sony, North Korea pulled off one of the most audacious bank heists in history…",
+   "topics": [
+    "deep"
+   ]
+  },
+  {
+   "id": "a7cf93692e7f",
+   "source": "thief",
+   "title": "Ep. 4: The Sony Playbook",
+   "url": "https://podcasters.spotify.com/pod/show/rob-nolan/episodes/Ep--4-The-Sony-Playbook-e3nkiom",
+   "published": "2026-06-30T08:00:00Z",
+   "summary": "It’s been nearly 12 years since North Korea launched its crippling attack on Sony Pictures Entertainment over a Seth Rogen film. Most Americans remember the celebrity leaks, the embarrassing emails, the Hollywood spectacle of it all. What…",
+   "topics": [
+    "deep"
+   ]
+  },
+  {
+   "id": "de7d99be7b71",
+   "source": "thief",
+   "title": "Ep. 3: The Americans",
+   "url": "https://podcasters.spotify.com/pod/show/rob-nolan/episodes/Ep--3-The-Americans-e3nkion",
+   "published": "2026-06-23T08:00:00Z",
+   "summary": "All North Korean IT worker schemes hinge on one thing: a willing participant in America. We found one, and knocked on her door. Experts have dubbed some of these Americans “laptop farmers.” The North Koreans call them “facilitators” –…",
+   "topics": [
+    "deep"
+   ]
+  },
+  {
+   "id": "8cc3f783970d",
+   "source": "thief",
+   "title": "Ep. 2: The Cell",
+   "url": "https://podcasters.spotify.com/pod/show/rob-nolan/episodes/Ep--2-The-Cell-e3nkiop",
+   "published": "2026-06-16T08:00:00Z",
+   "summary": "Infiltrating the infiltrators. For the first time ever, host and former lead cybersecurity and digital espionage reporter for The New York Times Nicole Perlroth partners with a team of private investigators as they infiltrate a North…",
+   "topics": [
+    "deep"
+   ]
+  },
+  {
+   "id": "a15dd5b3f427",
+   "source": "thief",
+   "title": "Ep. 1: Strange Things Are Happening",
+   "url": "https://podcasters.spotify.com/pod/show/rob-nolan/episodes/Ep--1-Strange-Things-Are-Happening-e3nkioo",
+   "published": "2026-06-09T08:00:00Z",
+   "summary": "A new breed of worker is quietly clocking in across the United States. They’re writing code. Managing your passwords. Training the next generation of AI models. They’re gaining trust. And access. On paper, they’re the dream hire. Skilled…",
+   "topics": [
+    "deep"
+   ]
+  },
+  {
+   "id": "7464d6019e05",
+   "source": "picks",
+   "title": "Nicole Perlroth and Evan Peña with Cybercrime Magazine",
+   "url": "https://www.youtube.com/watch?v=0Vrc756olgQ",
+   "published": "2026-04-03T12:00:00Z",
+   "summary": "16 minutes. A short interview recorded at a cybersecurity conference.",
+   "topics": [
+    "deep"
+   ],
+   "dateOnly": true
+  },
+  {
+   "id": "70613e9b6801",
+   "source": "commprep",
+   "title": "Ice Storm Vehicle Prep",
+   "url": "https://www.youtube.com/watch?v=9X3iIbAqgCk",
+   "published": "2026-01-29T03:25:34Z",
+   "summary": "",
+   "topics": [
+    "prepare"
+   ]
+  },
+  {
+   "id": "04991d5095e9",
+   "source": "commprep",
+   "title": "Preparing for the Big Ice Storm - Essential Tips & Personal Preparations",
+   "url": "https://www.youtube.com/watch?v=FNWw_DCFTvM",
+   "published": "2026-01-24T22:51:40Z",
+   "summary": "",
+   "topics": [
+    "prepare"
+   ]
+  },
+  {
+   "id": "865011ed39ed",
+   "source": "commprep",
+   "title": "Cyberattack Prepper Ideas",
+   "url": "https://www.youtube.com/watch?v=-bUbplh5Q30",
+   "published": "2026-01-16T23:27:04Z",
+   "summary": "",
+   "topics": [
+    "prepare",
+    "breach"
+   ]
+  },
+  {
+   "id": "a16a91f40a0e",
+   "source": "commprep",
+   "title": "Keep MULTIPLE extra gasoline containers!",
+   "url": "https://www.youtube.com/shorts/nWvKdG2r6-I",
+   "published": "2025-09-27T19:55:39Z",
+   "summary": "",
+   "topics": [
+    "prepare"
+   ]
+  },
+  {
+   "id": "eb373382bfb6",
+   "source": "commprep",
+   "title": "Tips on Home Emergency Water Storage #CommPrep",
+   "url": "https://www.youtube.com/watch?v=Kn5w8Y4mzpY",
+   "published": "2024-08-06T21:10:20Z",
+   "summary": "",
+   "topics": [
+    "prepare"
+   ]
+  },
+  {
+   "id": "876e79394fef",
+   "source": "commprep",
+   "title": "Food Storage Prepping Tips #CommPrep",
+   "url": "https://www.youtube.com/watch?v=Mqkz7tcbvuI",
+   "published": "2024-07-15T13:24:27Z",
+   "summary": "",
+   "topics": [
+    "prepare"
+   ]
+  },
+  {
+   "id": "3b1cc29931c2",
+   "source": "commprep",
+   "title": "Canned Protein and Dog Food #CommPrep #Prepper",
+   "url": "https://www.youtube.com/watch?v=BO2l9Mnyn9U",
+   "published": "2024-04-30T01:19:24Z",
+   "summary": "",
+   "topics": [
+    "prepare"
+   ]
+  },
+  {
+   "id": "99343af37dae",
+   "source": "commprep",
+   "title": "Fuel Up Preppers: How to Safeguard Your Gas Supply Amid Global Uncertainties",
+   "url": "https://www.youtube.com/watch?v=jZGsAlqd6kA",
+   "published": "2023-11-03T00:55:56Z",
+   "summary": "",
+   "topics": [
+    "prepare"
+   ]
+  },
+  {
+   "id": "dc8399861c84",
+   "source": "commprep",
+   "title": "Prepper Reflections on Burning Man 2023, Hurricane Lee, and Estimating Electrical Generator Capacity",
+   "url": "https://www.youtube.com/watch?v=MpeMwnnNWXo",
+   "published": "2023-09-08T22:16:04Z",
+   "summary": "",
+   "topics": [
+    "prepare"
+   ]
+  },
+  {
+   "id": "fe91e4891d53",
+   "source": "commprep",
+   "title": "3 Ways to Purify Backcountry Water",
+   "url": "https://www.youtube.com/watch?v=OVa6AetzNZU",
+   "published": "2023-06-09T13:44:25Z",
+   "summary": "",
+   "topics": [
+    "prepare"
+   ]
+  },
+  {
+   "id": "9f05ad052def",
+   "source": "commprep",
+   "title": "Emergency Backup Generator Test: Firman WHO3242",
+   "url": "https://www.youtube.com/watch?v=e32OS21iu3w",
+   "published": "2023-06-04T11:04:41Z",
+   "summary": "",
+   "topics": [
+    "prepare"
+   ]
+  },
+  {
+   "id": "34506dd47db6",
+   "source": "commprep",
+   "title": "Water Filtration and Purification Options (Backcountry / Camping or Emergency / Prepper / SHTF)",
+   "url": "https://www.youtube.com/watch?v=ddbGi5_asxQ",
+   "published": "2023-04-16T20:36:21Z",
+   "summary": "",
+   "topics": [
+    "prepare"
+   ]
+  },
+  {
+   "id": "54f0e24ccac8",
+   "source": "commprep",
+   "title": "Find Ethanol-Free Gas for your Generator!",
+   "url": "https://www.youtube.com/watch?v=6IBeY7AitAk",
+   "published": "2023-04-06T16:38:35Z",
+   "summary": "",
+   "topics": [
+    "prepare"
+   ]
+  }
+ ]
 }
