@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T12:31:33Z",
+ "generatedAt": "2026-12-25T13:42:13Z",
  "sources": [
   {
    "id": "ftc",
@@ -27,6 +27,20 @@
     "state": "ok",
     "itemCount": 5,
     "newest": "2026-12-17T17:00:00Z"
+   }
+  },
+  {
+   "id": "nca",
+   "name": "National Cybersecurity Alliance: Stay Safe Online",
+   "short": "Stay Safe Online",
+   "kind": "stream",
+   "type": "Nonprofit organization",
+   "description": "Practical guides for staying safe online at home and at work.",
+   "homepage": "https://www.staysafeonline.org",
+   "status": {
+    "state": "ok",
+    "itemCount": 6,
+    "newest": "2026-12-25T13:42:13Z"
    }
   },
   {
@@ -70,6 +84,36 @@
     "state": "ok",
     "itemCount": 10,
     "newest": "2026-12-21T23:05:56Z"
+   }
+  },
+  {
+   "id": "record",
+   "name": "The Record",
+   "short": "The Record",
+   "kind": "stream",
+   "type": "News organization",
+   "description": "Daily news about cyberattacks on companies, cities, and public services. Only stories about breaches and attacks are shown here.",
+   "homepage": "https://therecord.media",
+   "disclosure": "Published by Recorded Future, a company that sells security services.",
+   "status": {
+    "state": "ok",
+    "itemCount": 3,
+    "newest": "2026-12-23T21:25:00Z"
+   }
+  },
+  {
+   "id": "mwb",
+   "name": "Malwarebytes blog",
+   "short": "Malwarebytes",
+   "kind": "stream",
+   "type": "Security company",
+   "description": "Plain advice and news about scams, breaches, and keeping your devices safe.",
+   "homepage": "https://www.malwarebytes.com/blog",
+   "disclosure": "Malwarebytes sells security software. Its product news is left out here.",
+   "status": {
+    "state": "ok",
+    "itemCount": 6,
+    "newest": "2026-12-24T11:49:33Z"
    }
   },
   {
@@ -163,12 +207,117 @@
  ],
  "items": [
   {
+   "id": "f51c85126571",
+   "source": "nca",
+   "title": "ReadRead",
+   "url": "https://www.staysafeonline.org/articles/microsoft-down-faa-ground-stop-optimizely-hack-apple-outage-what-s-going-on-what-s-next-and-what-to-do",
+   "published": "2026-12-25T13:42:13Z",
+   "summary": "",
+   "topics": [
+    "do"
+   ],
+   "dateApprox": true
+  },
+  {
+   "id": "ba33f814f254",
+   "source": "nca",
+   "title": "ReadRead",
+   "url": "https://www.staysafeonline.org/articles/what-is-a-biso-and-why-does-your-organization-need-one",
+   "published": "2026-12-25T13:42:13Z",
+   "summary": "",
+   "topics": [
+    "do"
+   ],
+   "dateApprox": true
+  },
+  {
+   "id": "82630bc5fc7e",
+   "source": "nca",
+   "title": "ReadRead",
+   "url": "https://www.staysafeonline.org/articles/what-to-do-if-your-phone-is-stolen-or-lost-how-to-protect-your-accounts-and-personal-info",
+   "published": "2026-12-25T13:42:13Z",
+   "summary": "",
+   "topics": [
+    "do"
+   ],
+   "dateApprox": true
+  },
+  {
+   "id": "5bd810897a11",
+   "source": "nca",
+   "title": "ReadRead",
+   "url": "https://www.staysafeonline.org/articles/manage-your-privacy-settings",
+   "published": "2026-12-25T13:42:13Z",
+   "summary": "",
+   "topics": [
+    "do"
+   ],
+   "dateApprox": true
+  },
+  {
+   "id": "57e77c694882",
+   "source": "nca",
+   "title": "ReadRead",
+   "url": "https://www.staysafeonline.org/articles/how-to-write-the-ultimate-biso-bso-job-description-(with-template-)",
+   "published": "2026-12-25T13:42:13Z",
+   "summary": "",
+   "topics": [
+    "do"
+   ],
+   "dateApprox": true
+  },
+  {
+   "id": "4546396d9b5b",
+   "source": "nca",
+   "title": "ReadRead",
+   "url": "https://www.staysafeonline.org/articles/7-online-safety-predictions-for-2027-how-we-can-push-for-more-resilience-and-better-system-design",
+   "published": "2026-12-25T13:42:13Z",
+   "summary": "",
+   "topics": [
+    "do"
+   ],
+   "dateApprox": true
+  },
+  {
    "id": "6885bf8c5aa8",
    "source": "hibp",
    "title": "CCIJP - 84,944 breached accounts",
    "url": "https://haveibeenpwned.com/Breach/CCIJP",
    "published": "2026-12-24T16:26:38Z",
    "summary": "In December 2026, data from the Commission de la carte d'identité des journalistes professionnels (CCIJP) was published to a hacking forum . Responsible for issuing press cards to professional journalists in France, the CCIJP confirmed…",
+   "topics": [
+    "breach"
+   ]
+  },
+  {
+   "id": "9aa8754a9fa3",
+   "source": "mwb",
+   "title": "How to set up your new phone safely this Christmas",
+   "url": "https://www.malwarebytes.com/blog/how-to/2026/12/how-to-set-up-your-new-phone-safely-this-christmas",
+   "published": "2026-12-24T11:49:33Z",
+   "summary": "The first hour with a new phone decides how safe it will be. Here's how to move your data without losing anything, lock it down, and set up a child's first phone.",
+   "topics": [
+    "do"
+   ]
+  },
+  {
+   "id": "bbafc4e6bd92",
+   "source": "record",
+   "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
+   "url": "https://therecord.media/moneygram-new-york-state-5-million-settlement",
+   "published": "2026-12-23T21:25:00Z",
+   "summary": "New York state's Department of Financial Services said MoneyGram violated several cybersecurity regulations before the attack. The digital payment company said it was pleased to have resolved the lawsuit.",
+   "topics": [
+    "breach"
+   ]
+  },
+  {
+   "id": "0754c253199f",
+   "source": "record",
+   "title": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
+   "url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
+   "published": "2026-12-23T20:00:00Z",
+   "summary": "The government of Omaha, Nebraska, confirmed it is being extorted by hackers who stole data related to the city’s nearly 500,000 residents amid a raft of incidents affecting local governments across the U.S.",
    "topics": [
     "breach"
    ]
@@ -185,6 +334,28 @@
    ]
   },
   {
+   "id": "e893e1ee6018",
+   "source": "record",
+   "title": "Fidelity becomes latest UK investment platform to report data breach",
+   "url": "https://therecord.media/fidelity-uk-investment-platform-data-breach",
+   "published": "2026-12-23T16:30:00Z",
+   "summary": "The British arm of Fidelity International joins Hargreaves Lansdown and AJ Bell amid an outbreak of cyber incidents against U.K. investment platforms in the run-up to Christmas.",
+   "topics": [
+    "breach"
+   ]
+  },
+  {
+   "id": "d962f7915038",
+   "source": "mwb",
+   "title": "Apple fixes exploited iPhone flaw in latest security update",
+   "url": "https://www.malwarebytes.com/blog/bugs/2026/12/apple-fixes-exploited-iphone-flaw-in-latest-security-update",
+   "published": "2026-12-23T12:05:48Z",
+   "summary": "Update now: Apple has released security fixes for iPhone, iPad, Mac, and other devices, including a flaw used in targeted attacks.",
+   "topics": [
+    "do"
+   ]
+  },
+  {
    "id": "6814cdb1dd01",
    "source": "sn",
    "title": "Gemini Titanium - When Malware Warns You",
@@ -193,6 +364,28 @@
    "summary": "Google crashes back into the AI frontlines with Gemini Titanium, a cyber defense powerhouse that's stirring up the race to find and fix code vulnerabilities before attackers do. With more AI-driven bugs and exploits surfacing than ever…",
    "topics": [
     "deep"
+   ]
+  },
+  {
+   "id": "6486a524bd76",
+   "source": "mwb",
+   "title": "Coinbase customers’ stolen ID details could fuel identity fraud",
+   "url": "https://www.malwarebytes.com/blog/data-breaches/2026/12/coinbase-customers-stolen-id-details-could-fuel-identity-fraud",
+   "published": "2026-12-22T13:57:23Z",
+   "summary": "A breach at identity verification provider AU10TIX exposed sensitive ID data belonging to Coinbase customers.",
+   "topics": [
+    "breach"
+   ]
+  },
+  {
+   "id": "091de6af2275",
+   "source": "mwb",
+   "title": "Yazio breach exposes deeply personal data of millions of users",
+   "url": "https://www.malwarebytes.com/blog/data-breaches/2026/12/yazio-breach-exposes-deeply-personal-data-of-millions-of-users",
+   "published": "2026-12-22T13:24:18Z",
+   "summary": "A breach at calorie-tracking app Yazio may have exposed users’ weight, height, dietary goals, and other personal information.",
+   "topics": [
+    "breach"
    ]
   },
   {
@@ -235,6 +428,28 @@
    "url": "https://consumer.ftc.gov/consumer-alerts/2026/12/last-minute-reminder-about-how-avoid-holiday-shopping-scams-online",
    "published": "2026-12-21T13:12:00Z",
    "summary": "By BCP Staff As the holidays get closer, ads on social media can inspire you to make last-minute holiday purchases. But clicking the wrong ad and buying from a scam site can ruin your budget and your holiday cheer. Whether you’re on the…",
+   "topics": [
+    "do"
+   ]
+  },
+  {
+   "id": "52fc38859ead",
+   "source": "mwb",
+   "title": "Quest Diagnostics breach: 2.45 million patients notified",
+   "url": "https://www.malwarebytes.com/blog/data-breaches/2026/12/quest-diagnostics-reveals-scale-of-breach-as-2-45-million-patients-are-notified",
+   "published": "2026-12-21T11:59:00Z",
+   "summary": "Exposed patient data may include lab results, Social Security numbers, and health insurance details.",
+   "topics": [
+    "breach"
+   ]
+  },
+  {
+   "id": "f7703019c387",
+   "source": "mwb",
+   "title": "A week in security (December 14 – December 20)",
+   "url": "https://www.malwarebytes.com/blog/news/2026/12/a-week-in-security-december-14-december-20-2",
+   "published": "2026-12-21T08:01:00Z",
+   "summary": "Last week on Malwarebytes Labs: Stay safe!",
    "topics": [
     "do"
    ]
