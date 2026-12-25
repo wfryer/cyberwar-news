@@ -215,6 +215,26 @@ class BuildTests(unittest.TestCase):
         self.assertEqual(len(calls), 2)
         self.assertEqual(feed["sources"][0]["status"]["state"], "ok")
 
+    def test_page_titles_replace_generic_link_text_and_are_remembered(self):
+        cfg = self.config(fetch=[{"type": "links", "url": "https://example.org/list",
+                                  "link_regex": "/articles/", "page_titles": True}])
+        calls = []
+
+        def fetcher(url):
+            calls.append(url)
+            if url.endswith("/list"):
+                return b'<a href="/articles/a"><b>Read</b><b>Read</b></a><a href="/articles/b">Read</a>'
+            if url.endswith("/b"):
+                raise RuntimeError("timeout")
+            return b"<title>x</title><h1><span>Lock Your Phone</span></h1><p>Oct 30, 2026</p>"
+        first = ff.build_feed(cfg, {}, fetcher, NOW)
+        self.assertEqual([i["title"] for i in first["items"]], ["Lock Your Phone"])
+        self.assertEqual(first["items"][0]["published"], "2026-10-30T12:00:00Z")
+        calls.clear()
+        second = ff.build_feed(cfg, first, fetcher, NOW)
+        self.assertEqual(calls, ["https://example.org/list", "https://example.org/articles/b"])
+        self.assertEqual(second["items"][0]["title"], "Lock Your Phone")
+
     def test_old_items_expire_and_future_dates_are_clamped(self):
         old = {"items": [{"id": "x", "source": "s", "title": "Old", "url": "https://example.org/old",
                           "published": "2026-08-01T00:00:00Z", "summary": ""}]}

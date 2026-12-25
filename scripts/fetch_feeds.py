@@ -8,7 +8,9 @@ entries:
   rss    parse an RSS 2.0, RSS 1.0 or Atom feed
   links  read an HTML page and collect links that match a regular expression
          (used when a site has no feed). If the link contains a date, such as
-         /2026/11/02/, that date is used. With "page_dates": true, each new
+         /2026/11/02/, that date is used. With "page_titles": true, each new
+         article is opened once to read its heading and date, and "max_links"
+         limits how many links are followed. With "page_dates": true, each new
          link's own page is read once for its publish time. Otherwise the first
          time we saw the link is used and the item is marked as approximate.
 
@@ -183,7 +185,7 @@ class _Anchors(HTMLParser):
             self._href = None
 
 
-def parse_links(html_text, base_url, link_regex, date_regex=None):
+def parse_links(html_text, base_url, link_regex, date_regex=None, any_text=False):
     """Collect matching links from an HTML page as entry dicts."""
     collector = _Anchors()
     collector.feed(html_text)
@@ -195,7 +197,7 @@ def parse_links(html_text, base_url, link_regex, date_regex=None):
         url = urljoin(base_url, href).split("#")[0]
         if not link_re.search(url):
             continue
-        if len(text) < 8 or text.lower() in GENERIC_TITLES:
+        if not any_text and (len(text) < 8 or text.lower() in GENERIC_TITLES):
             continue
         if url not in best:
             order.append(url)
@@ -236,6 +238,28 @@ def page_date(html_text):
     return None
 
 
+def page_heading(html_text):
+    """Return (title, shown date) from an article's main heading, or (None, None).
+
+    The date is the first one written like "Dec 16, 2026" soon after the heading.
+    """
+    m = re.search(r"<h1\b[^>]*>(.*?)</h1>", html_text, re.I | re.S)
+    title = strip_html(m.group(1)) if m else ""
+    if not title:
+        return None, None
+    after = strip_html(re.sub(r"<(script|style)\b.*?</\1>", " ",
+                              html_text[m.end():m.end() + 20000], flags=re.I | re.S))[:400]
+    d = re.search(r"\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.? "
+                  r"(\d{1,2}), (20\d\d)\b", after)
+    if not d:
+        return title, None
+    try:
+        return title, datetime.strptime(" ".join(d.groups()), "%b %d %Y").replace(
+            hour=12, tzinfo=timezone.utc)
+    except ValueError:
+        return title, None
+
+
 # ----------------------------------------------------------------- building
 
 def iso(dt):
@@ -273,7 +297,8 @@ def run_source(src, fetcher, now, old, summary_chars=280, topics=None):
                 entries = parse_feed(raw)
             elif strat["type"] == "links":
                 entries = parse_links(raw.decode("utf-8", "replace"), strat["url"],
-                                      strat["link_regex"], strat.get("date_regex"))
+                                      strat["link_regex"], strat.get("date_regex"),
+                                      any_text=bool(strat.get("page_titles")))[:strat.get("max_links")]
             elif strat["type"] == "picks":
                 entries = [{"title": i["title"], "url": i["url"],
                             "published": parse_date(i["date"] + "T12:00:00Z"),
@@ -289,8 +314,25 @@ def run_source(src, fetcher, now, old, summary_chars=280, topics=None):
             continue
         items = []
         # One failed page lookup stops the rest, so a slow site cannot stall the run.
-        page_lookups_ok = bool(strat.get("page_dates"))
+        page_lookups_ok = bool(strat.get("page_dates") or strat.get("page_titles"))
         for e in entries:
+            if strat.get("page_titles"):
+                # The list page has no usable titles, so read each new article once.
+                known = old.get(e["url"])
+                if known and known.get("titleFromPage"):
+                    e["title"], e["published"] = known["title"], parse_iso(known["published"])
+                    e["date_only"] = known.get("dateOnly", False)
+                    e["approx"] = known.get("dateApprox", False)
+                else:
+                    e["title"] = None
+                    if page_lookups_ok:
+                        try:
+                            page = fetcher(e["url"]).decode("utf-8", "replace")
+                            e["title"], shown = page_heading(page)
+                            e["published"] = page_date(page) or shown
+                            e["date_only"] = e["published"] is not None
+                        except Exception:
+                            page_lookups_ok = False
             url, title = e["url"], e["title"]
             if not title or not safe_http_url(url):
                 continue
@@ -306,11 +348,11 @@ def run_source(src, fetcher, now, old, summary_chars=280, topics=None):
             if topics and not item_topics:
                 continue
             published = e["published"]
-            approx = False
+            approx = e.get("approx", False)
             prior = old.get(url)
             if published is None and prior and not prior.get("dateApprox"):
                 published = parse_iso(prior["published"])
-            elif published is None and page_lookups_ok:
+            elif published is None and page_lookups_ok and not strat.get("page_titles"):
                 try:
                     published = page_date(fetcher(url).decode("utf-8", "replace"))
                 except Exception:
@@ -334,6 +376,8 @@ def run_source(src, fetcher, now, old, summary_chars=280, topics=None):
                 item["dateOnly"] = True
             if approx:
                 item["dateApprox"] = True
+            if strat.get("page_titles"):
+                item["titleFromPage"] = True
             items.append(item)
         return items, None
     return [], "; ".join(errors)
@@ -361,6 +405,8 @@ def build_feed(config, previous, fetcher, now, no_fetch=False):
         if src.get("url_regex"):
             url_re = re.compile(src["url_regex"])
             old = {u: i for u, i in old.items() if url_re.search(u or "")}
+        if any(f.get("page_titles") for f in src["fetch"]):
+            old = {u: i for u, i in old.items() if i.get("titleFromPage")}
         fresh, error = ([], None)
         if not no_fetch or any(s["type"] == "picks" for s in src["fetch"]):
             fresh, error = run_source(src, fetcher, now, old, summary_chars,

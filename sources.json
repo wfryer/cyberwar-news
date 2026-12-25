@@ -64,8 +64,9 @@
         {
           "type": "links",
           "url": "https://www.staysafeonline.org/articles",
-          "link_regex": "staysafeonline\\.org/articles/[^/?#]+$",
-          "page_dates": true
+          "link_regex": "staysafeonline\\.org/articles/(?!.*-(biso|bso)-)[^/?#]+$",
+          "page_titles": true,
+          "max_links": 8
         }
       ],
       "topics": [
@@ -73,7 +74,8 @@
       ],
       "exclude_regex": "\\bBISO\\b|job description|webinar",
       "maxAgeDays": 120,
-      "maxPerSource": 6
+      "maxPerSource": 8,
+      "url_regex": "/articles/(?!.*-(biso|bso)-)"
     },
     {
       "id": "itrc",
