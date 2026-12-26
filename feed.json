@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T14:22:24Z",
+ "generatedAt": "2026-12-26T20:44:19Z",
  "sources": [
   {
    "id": "ftc",
@@ -145,6 +145,20 @@
    }
   },
   {
+   "id": "huffpost",
+   "name": "HuffPost: articles picked by Wes",
+   "short": "HuffPost",
+   "kind": "stream",
+   "type": "News organization",
+   "description": "Only single articles that I choose by hand appear here, not everything HuffPost publishes.",
+   "homepage": "https://www.huffpost.com/",
+   "status": {
+    "state": "ok",
+    "itemCount": 1,
+    "newest": "2026-12-26T12:00:00Z"
+   }
+  },
+  {
    "id": "picks",
    "name": "Wes' picks: interviews",
    "short": "Wes' picks",
@@ -206,6 +220,18 @@
   }
  ],
  "items": [
+  {
+   "id": "e560c82c4c5f",
+   "source": "huffpost",
+   "title": "Experts Warn The Internet Will Go Down In A Big Way, And You'd Better Be Ready",
+   "url": "https://www.huffpost.com/entry/experts-warn-the-internet-will-go-down-in-a-big-way-and-youd-better-be-ready-ggg_l_6b2183ace4b06df78a8220b7",
+   "published": "2026-12-26T12:00:00Z",
+   "summary": "Why experts expect a major internet outage, and why it helps to get ready now.",
+   "topics": [
+    "prepare"
+   ],
+   "dateOnly": true
+  },
   {
    "id": "6885bf8c5aa8",
    "source": "hibp",
