@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T14:17:42Z",
+ "generatedAt": "2026-12-27T14:30:33Z",
  "sources": [
   {
    "id": "ftc",
@@ -23,10 +23,9 @@
    "type": "Nonprofit organizations",
    "description": "Stay Safe Online, from the National Cybersecurity Alliance, has practical guides for staying safe at home and at work. The Identity Theft Resource Center helps people whose identity or personal information was stolen.",
    "status": {
-    "state": "error",
+    "state": "ok",
     "itemCount": 7,
-    "newest": "2026-12-16T12:00:00Z",
-    "error": "itrc: https://www.idtheftcenter.org/feed/: HTTPError: HTTP Error 403: Forbidden"
+    "newest": "2026-12-16T12:00:00Z"
    }
   },
   {
@@ -862,9 +861,9 @@
     "do",
     "breach"
    ],
-   "image": "https://www.idtheftcenter.org/wp-content/uploads/2026/11/shutterstock_736538956-scaled.jpg",
    "from": "itrc",
-   "site": "Identity Theft Resource Center"
+   "site": "Identity Theft Resource Center",
+   "image": "https://www.idtheftcenter.org/wp-content/uploads/2026/11/shutterstock_736538956-scaled.jpg"
   },
   {
    "id": "f51c85126571",
