@@ -29,6 +29,7 @@ had last time.
 """
 import argparse
 import hashlib
+import html
 import json
 import re
 import sys
@@ -127,6 +128,68 @@ def parse_date(value):
     return dt.astimezone(timezone.utc)
 
 
+def image_url(value, base=None):
+    """A picture's address, ready to use on a secure page, or an empty string."""
+    url = html.unescape((value or "").strip())
+    if url.startswith("//"):
+        url = "https:" + url
+    elif base and url:
+        url = urljoin(base, url)
+    url = re.sub(r"^http://", "https://", url)
+    return url if re.match(r"https://[^\s\"'<>]+$", url) else ""
+
+
+def feed_image(entry):
+    """The picture a feed gives for one entry, or an empty string."""
+    for el in entry.iter():
+        name, kind = _local(el.tag), el.get("type") or ""
+        url = el.get("url") or el.get("href")
+        if not url:
+            continue
+        if (name == "thumbnail" or (name == "image" and el.get("href"))
+                or (name in ("content", "enclosure")
+                    and (kind.startswith("image/") or el.get("medium") == "image"))):
+            return image_url(url)
+    return ""
+
+
+def page_image(page, base):
+    """The preview picture an article's page offers for sharing, or an empty string."""
+    for tag in re.findall(r"<meta\b[^>]*>", page, re.I):
+        if re.search(r"""(?:property|name)=["']?(?:og:image(?::secure_url|:url)?|twitter:image(?::src)?)["'\s]""", tag, re.I):
+            m = re.search(r"""content=(?:"([^"]*)"|'([^']*)')""", tag, re.I)
+            found = image_url(m.group(1) or m.group(2), base) if m else ""
+            if found:
+                return found
+    return ""
+
+
+def add_images(feed, previous, fetcher, max_pages=40, max_seconds=100):
+    """Give each story a picture: YouTube's, the feed's own, or the article page's.
+
+    Each page is opened once. An empty "image" means we looked and found none.
+    """
+    known = {i["url"]: i["image"] for i in previous.get("items", []) if "image" in i}
+    started, pages = time.monotonic(), 0
+    for item in feed["items"]:
+        url = item["url"]
+        key = article_key(url)
+        if key.startswith("youtube:"):
+            item["image"] = f"https://i.ytimg.com/vi/{key[8:]}/mqdefault.jpg"
+        elif known.get(url):
+            item["image"] = known[url]
+        elif item.get("image"):
+            pass
+        elif url in known:
+            item["image"] = ""
+        elif pages < max_pages and time.monotonic() - started < max_seconds:
+            pages += 1
+            try:
+                item["image"] = page_image(fetcher(url).decode("utf-8", "replace"), url)
+            except Exception:
+                item["image"] = ""
+
+
 def parse_feed(data):
     """Parse RSS or Atom bytes into a list of entry dicts."""
     if b"<!ENTITY" in data:
@@ -137,7 +200,7 @@ def parse_feed(data):
         if _local(el.tag) not in ("item", "entry"):
             continue
         entry = {"title": "", "url": "", "published": None, "summary": "",
-                 "categories": []}
+                 "categories": [], "image": feed_image(el)}
         guid = ""
         for child in el:
             name = _local(child.tag)
@@ -469,6 +532,8 @@ def run_source(src, fetcher, now, old, summary_chars=280, topics=None, seen=froz
                 "published": iso(published),
                 "summary": truncate(e["summary"], summary_chars),
             }
+            if e.get("image"):
+                item["image"] = e["image"]
             if item_topics:
                 item["topics"] = item_topics
             if e.get("date_only"):
@@ -610,6 +675,9 @@ def main(argv=None):
 
     now = datetime.now(timezone.utc).replace(microsecond=0)
     feed = build_feed(config, previous, fetch_url, now, no_fetch=args.no_fetch)
+
+    if not args.no_fetch:
+        add_images(feed, previous, lambda u: fetch_url(u, timeout=10, retries=0))
 
     if previous and comparable(previous) == comparable(feed):
         print("No changes; feed.json left as is.")

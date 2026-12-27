@@ -297,6 +297,29 @@ class BuildTests(unittest.TestCase):
         self.assertEqual(first["items"], second["items"])
         self.assertEqual(second["sources"][1]["status"]["state"], "error")
 
+    def test_images_come_from_video_feed_or_page_and_pages_are_read_once(self):
+        rss = (b'<rss xmlns:media="http://search.yahoo.com/mrss/"><channel><item><title>Has one</title>'
+               b'<link>https://a.example/1</link><media:thumbnail url="http://a.example/t.jpg?a=1&amp;b=2"/>'
+               b'</item></channel></rss>')
+        self.assertEqual(ff.parse_feed(rss)[0]["image"], "https://a.example/t.jpg?a=1&b=2")
+        page = b'<meta content="/pic.png" property="og:image">'
+        calls = []
+        def fetcher(url):
+            calls.append(url)
+            if "bad" in url:
+                raise RuntimeError("no")
+            return page
+        def feed():
+            return {"items": [{"url": u} for u in ("https://youtu.be/abc12345678", "https://a.example/x",
+                                                   "https://bad.example/x")]}
+        first, second = feed(), feed()
+        ff.add_images(first, {}, fetcher)
+        ff.add_images(second, first, fetcher)
+        self.assertEqual([i["image"] for i in first["items"]],
+                         ["https://i.ytimg.com/vi/abc12345678/mqdefault.jpg", "https://a.example/pic.png", ""])
+        self.assertEqual(first, second)
+        self.assertEqual(len(calls), 2)
+
     def test_article_key_matches_variants_but_not_other_articles(self):
         k = ff.article_key
         self.assertEqual(k("https://www.x.org/a/?utm_medium=e"), k("http://x.org/a#top"))
