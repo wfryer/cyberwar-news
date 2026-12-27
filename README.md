@@ -35,6 +35,8 @@ Edit `sources.json`. Useful settings for a source:
 
 ## Add an interview by hand
 
+To show several sources as one button on the News page, list them under `groups` in `sources.json`. Each story still shows the name given for its own source.
+
 Find the source called `picks` in `sources.json` and add an entry with `title`, `url`, `date` (YYYY-MM-DD), and `summary`.
 
 ## Test

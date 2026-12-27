@@ -1,32 +1,18 @@
 {
- "generatedAt": "2026-12-27T13:54:56Z",
+ "generatedAt": "2026-12-27T14:01:22Z",
  "sources": [
   {
    "id": "ftc",
-   "name": "Federal Trade Commission consumer alerts",
-   "short": "FTC",
+   "name": "Federal Trade Commission and FBI",
+   "short": "FTC / FBI",
    "kind": "stream",
-   "type": "U.S. government agency",
-   "description": "Short, plain-language warnings about current scams, with steps to protect yourself. Only alerts about scams, hacking, and identity theft are shown here.",
+   "type": "U.S. government agencies",
+   "description": "Short, plain-language warnings from the FTC about current scams, and public warnings from the FBI's Internet Crime Complaint Center. Some FBI alerts are written for businesses.",
    "homepage": "https://consumer.ftc.gov/consumer-alerts",
    "status": {
     "state": "ok",
-    "itemCount": 7,
+    "itemCount": 12,
     "newest": "2026-12-21T16:19:00Z"
-   }
-  },
-  {
-   "id": "ic3",
-   "name": "FBI Internet Crime Complaint Center",
-   "short": "FBI",
-   "kind": "stream",
-   "type": "U.S. government agency",
-   "description": "Public warnings from the FBI about internet crimes, including scams that use AI. Some alerts are written for businesses.",
-   "homepage": "https://www.ic3.gov/PSA",
-   "status": {
-    "state": "ok",
-    "itemCount": 5,
-    "newest": "2026-12-17T17:00:00Z"
    }
   },
   {
@@ -55,21 +41,6 @@
     "state": "ok",
     "itemCount": 1,
     "newest": "2026-11-24T15:54:57Z"
-   }
-  },
-  {
-   "id": "hibp",
-   "name": "Have I Been Pwned: latest breaches",
-   "short": "Have I Been Pwned",
-   "kind": "stream",
-   "type": "Free tool",
-   "description": "A running list of data breaches, showing what was stolen and how many accounts were affected. Created by Troy Hunt.",
-   "homepage": "https://haveibeenpwned.com",
-   "disclosure": "Also sells subscriptions and services.",
-   "status": {
-    "state": "ok",
-    "itemCount": 8,
-    "newest": "2026-12-24T16:26:38Z"
    }
   },
   {
@@ -131,49 +102,6 @@
    }
   },
   {
-   "id": "wes",
-   "name": "Wes Fryer: newsletters and blogs",
-   "short": "Wes Fryer",
-   "kind": "stream",
-   "type": "Educator",
-   "description": "My own writing. Only posts about scams, security, and getting prepared are shown here.",
-   "homepage": "https://wesfryer.com/newsroom/",
-   "status": {
-    "state": "ok",
-    "itemCount": 2,
-    "newest": "2026-12-25T17:27:50Z"
-   }
-  },
-  {
-   "id": "huffpost",
-   "name": "HuffPost: articles picked by Wes",
-   "short": "HuffPost",
-   "kind": "stream",
-   "type": "News organization",
-   "description": "Only single articles that I choose by hand appear here, not everything HuffPost publishes.",
-   "homepage": "https://www.huffpost.com/",
-   "status": {
-    "state": "ok",
-    "itemCount": 1,
-    "newest": "2026-12-26T12:00:00Z"
-   }
-  },
-  {
-   "id": "picks",
-   "name": "Wes' picks: interviews",
-   "short": "Wes' picks",
-   "kind": "stream",
-   "type": "Hand-picked interviews",
-   "description": "Longer interviews I recommend with Nicole Perlroth and Kevin Mandia. They appear on many different shows, so I add these by hand.",
-   "homepage": "https://cyberwar.wesfryer.com/watch/",
-   "disclosure": "Perlroth invests in cybersecurity companies. Mandia runs Armadin, an AI security company, and Peña is a founder there.",
-   "status": {
-    "state": "ok",
-    "itemCount": 3,
-    "newest": "2026-11-24T12:00:00Z"
-   }
-  },
-  {
    "id": "thief",
    "name": "Nicole Perlroth: To Catch a Thief podcast",
    "short": "To Catch a Thief",
@@ -189,18 +117,18 @@
    }
   },
   {
-   "id": "hunt",
-   "name": "Troy Hunt",
+   "id": "hibp",
+   "name": "Troy Hunt and Have I Been Pwned",
    "short": "Troy Hunt",
    "kind": "stream",
    "type": "Security researcher",
-   "description": "Creator of Have I Been Pwned, the free website that checks whether your email address was in a data breach.",
-   "homepage": "https://www.troyhunt.com",
+   "description": "Posts by Troy Hunt, plus the newest data breaches from Have I Been Pwned, the free website he created. It checks whether your email address was in a data breach.",
+   "homepage": "https://haveibeenpwned.com",
    "disclosure": "Have I Been Pwned also sells subscriptions and services.",
    "status": {
     "state": "ok",
-    "itemCount": 6,
-    "newest": "2026-12-21T17:40:04Z"
+    "itemCount": 14,
+    "newest": "2026-12-24T16:26:38Z"
    }
   },
   {
@@ -221,14 +149,15 @@
   {
    "id": "flipboard",
    "name": "Wes Fryer: AI Cyberwar and You magazine",
-   "short": "Flipboard",
+   "short": "Wes' Flipboard",
    "kind": "stream",
-   "type": "Articles picked by hand",
-   "description": "Articles I choose from many different websites and save in my Flipboard magazine. If another source on this page already has an article, it is shown only once.",
+   "type": "Picked by hand",
+   "description": "Articles and interviews I choose from many different websites, including those in my Flipboard magazine, plus my own posts about scams, security, and getting prepared. If another source on this page already has an article, it is shown only once.",
    "homepage": "https://flipboard.com/@wfryer/ai-cyberwar-and-you-meu6h79iz",
+   "disclosure": "In the interviews, Nicole Perlroth invests in cybersecurity companies. Kevin Mandia runs Armadin, an AI security company, and Evan Peña is a founder there.",
    "status": {
     "state": "ok",
-    "itemCount": 5,
+    "itemCount": 11,
     "newest": "2026-12-27T13:49:39Z"
    }
   }
@@ -245,7 +174,8 @@
     "breach"
    ],
    "dateShared": true,
-   "site": "cybernews.com"
+   "site": "Cybernews",
+   "from": "flipboard"
   },
   {
    "id": "359716a9666a",
@@ -258,11 +188,12 @@
     "deep"
    ],
    "dateShared": true,
-   "site": "WIRED"
+   "site": "WIRED",
+   "from": "flipboard"
   },
   {
    "id": "e560c82c4c5f",
-   "source": "huffpost",
+   "source": "flipboard",
    "title": "Experts Warn The Internet Will Go Down In A Big Way, And You'd Better Be Ready",
    "url": "https://www.huffpost.com/entry/experts-warn-the-internet-will-go-down-in-a-big-way-and-youd-better-be-ready-ggg_l_6b2183ace4b06df78a8220b7",
    "published": "2026-12-26T12:00:00Z",
@@ -270,7 +201,9 @@
    "topics": [
     "prepare"
    ],
-   "dateOnly": true
+   "dateOnly": true,
+   "from": "huffpost",
+   "site": "HuffPost"
   },
   {
    "id": "2094d80bd73c",
@@ -282,18 +215,21 @@
    "topics": [
     "breach"
    ],
-   "site": "wesh.com"
+   "site": "WESH 2 News",
+   "from": "flipboard"
   },
   {
    "id": "dd5cc26d4d65",
-   "source": "wes",
+   "source": "flipboard",
    "title": "My Christmas Gift to You",
    "url": "https://wfryer.substack.com/p/my-christmas-gift-to-you",
    "published": "2026-12-25T17:27:50Z",
    "summary": "From Media Literacy with Wes. A free website to help you stay safer",
    "topics": [
     "do"
-   ]
+   ],
+   "from": "wes",
+   "site": "Wes Fryer"
   },
   {
    "id": "6885bf8c5aa8",
@@ -304,7 +240,9 @@
    "summary": "In December 2026, data from the Commission de la carte d'identité des journalistes professionnels (CCIJP) was published to a hacking forum . Responsible for issuing press cards to professional journalists in France, the CCIJP confirmed…",
    "topics": [
     "breach"
-   ]
+   ],
+   "from": "hibp",
+   "site": "Have I Been Pwned"
   },
   {
    "id": "9aa8754a9fa3",
@@ -327,7 +265,8 @@
    "topics": [
     "breach"
    ],
-   "site": "The Independent"
+   "site": "The Independent",
+   "from": "flipboard"
   },
   {
    "id": "6e6d2ee5b509",
@@ -339,7 +278,8 @@
    "topics": [
     "breach"
    ],
-   "site": "cnbc.com"
+   "site": "CNBC",
+   "from": "flipboard"
   },
   {
    "id": "bbafc4e6bd92",
@@ -372,7 +312,9 @@
    "summary": "In December 2026, the Redwire extortion group claimed to have breached tool manufacturer Stanley Black & Decker , the parent company of brands including DeWalt, Craftsman and Black+Decker. Redwire subsequently published over 7M support…",
    "topics": [
     "breach"
-   ]
+   ],
+   "from": "hibp",
+   "site": "Have I Been Pwned"
   },
   {
    "id": "e893e1ee6018",
@@ -442,14 +384,15 @@
   },
   {
    "id": "596c2159ca00",
-   "source": "hunt",
+   "source": "hibp",
    "title": "Weekly Update 535: Live From Oslo With Stefán",
    "url": "https://www.troyhunt.com/weekly-update-535/",
    "published": "2026-12-21T17:40:04Z",
    "summary": "Presently sponsored by: Report URI: Guarding you from rogue JavaScript! Don’t get pwned; get real-time alerts & prevent breaches #SecureYourSite Every year - at least once - we spend some time with Stefán planning how to best run Have I…",
    "topics": [
     "deep"
-   ]
+   ],
+   "from": "hunt"
   },
   {
    "id": "b6df208cfd54",
@@ -460,7 +403,9 @@
    "summary": "By BCP Staff Whether you’re renewing your passport or applying for the first time, you’re likely to start with a quick online search. But clicking the top search results could land you a long way from your desired destination — and into…",
    "topics": [
     "do"
-   ]
+   ],
+   "from": "ftc",
+   "site": "FTC"
   },
   {
    "id": "cd4512236531",
@@ -482,7 +427,9 @@
    "summary": "By BCP Staff As the holidays get closer, ads on social media can inspire you to make last-minute holiday purchases. But clicking the wrong ad and buying from a scam site can ruin your budget and your holiday cheer. Whether you’re on the…",
    "topics": [
     "do"
-   ]
+   ],
+   "from": "ftc",
+   "site": "FTC"
   },
   {
    "id": "52fc38859ead",
@@ -504,18 +451,22 @@
    "summary": "In December 2026, reports emerged of a data breach at Swiss food and beverage company Nestlé . The extortion group The Cabal subsequently published a copy of Nestlé's Microsoft Entra ID directory containing almost 1M employee and external…",
    "topics": [
     "breach"
-   ]
+   ],
+   "from": "hibp",
+   "site": "Have I Been Pwned"
   },
   {
    "id": "6cc0341029ad",
-   "source": "ic3",
+   "source": "ftc",
    "title": "North Korean TraderTraitor Operated Fictitious Company \"CITA Lab\" to Target Blockchain and Cryptocurrency Company DevOps Employees",
    "url": "https://www.ic3.gov/PSA/2026/PSA261217",
    "published": "2026-12-17T17:00:00Z",
    "summary": "",
    "topics": [
     "do"
-   ]
+   ],
+   "from": "ic3",
+   "site": "FBI"
   },
   {
    "id": "1c21ec1bf296",
@@ -526,7 +477,9 @@
    "summary": "By BCP Staff Scammers pretending to be FTC Chairman Andrew Ferguson have found a new twist: they now ask you to put your money in a shoebox and mail it to him to protect it. That’s a lie — and it’s a scam. FTC Chairman Ferguson will never…",
    "topics": [
     "do"
-   ]
+   ],
+   "from": "ftc",
+   "site": "FTC"
   },
   {
    "id": "5bd810897a11",
@@ -578,25 +531,27 @@
   },
   {
    "id": "d2237014d21e",
-   "source": "hunt",
+   "source": "hibp",
    "title": "Introducing Pwned Rewind: Your Data Breach History in Review",
    "url": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/",
    "published": "2026-12-15T16:05:21Z",
    "summary": "Presently sponsored by: Report URI: Guarding you from rogue JavaScript! Don’t get pwned; get real-time alerts & prevent breaches #SecureYourSite I found my Spotify \"Wrapped\" review of 2026 kinda interesting. The Duolingo equivalent was…",
    "topics": [
     "deep"
-   ]
+   ],
+   "from": "hunt"
   },
   {
    "id": "de4944140ae7",
-   "source": "hunt",
+   "source": "hibp",
    "title": "Weekly Update 534: Live from Vienna, all the week’s data breaches",
    "url": "https://www.troyhunt.com/weekly-update-534/",
    "published": "2026-12-15T13:15:56Z",
    "summary": "Presently sponsored by: Report URI: Guarding you from rogue JavaScript! Don’t get pwned; get real-time alerts & prevent breaches #SecureYourSite These are genuinely unprecedented times. We're presently at a rate of breaches we've not seen…",
    "topics": [
     "deep"
-   ]
+   ],
+   "from": "hunt"
   },
   {
    "id": "50f2e56051bf",
@@ -607,7 +562,9 @@
    "summary": "By BCP Staff Bringing in more money can help any time of year, but especially during and right after the holidays. It might be tempting to respond to a random text, email, messenger app, or social media message offering you a remote gig…",
    "topics": [
     "do"
-   ]
+   ],
+   "from": "ftc",
+   "site": "FTC"
   },
   {
    "id": "82630bc5fc7e",
@@ -631,7 +588,9 @@
    "summary": "In December 2026, the esports organisation Fnatic suffered a data breach that exposed 270k unique email addresses. The compromised data also included usernames, countries, dates of birth, linked social media profiles, membership purchases…",
    "topics": [
     "breach"
-   ]
+   ],
+   "from": "hibp",
+   "site": "Have I Been Pwned"
   },
   {
    "id": "548024698358",
@@ -653,7 +612,9 @@
    "summary": "By BCP Staff With the holidays coming up, there are more opportunities for seasonal work. You may see temporary work postings on job websites and social media, but unfortunately, some of those are scams. Here’s how these scams work, along…",
    "topics": [
     "do"
-   ]
+   ],
+   "from": "ftc",
+   "site": "FTC"
   },
   {
    "id": "307ed7a4a727",
@@ -679,14 +640,15 @@
   },
   {
    "id": "e8b37d47f56a",
-   "source": "hunt",
+   "source": "hibp",
    "title": "Weekly Update 533: The LifeStance Breach",
    "url": "https://www.troyhunt.com/weekly-update-533/",
    "published": "2026-12-08T07:33:31Z",
    "summary": "Presently sponsored by: Report URI: Guarding you from rogue JavaScript! Don’t get pwned; get real-time alerts & prevent breaches #SecureYourSite It's telling that, as I sit here in Vienna just 4 and a bit days after recording this, the…",
    "topics": [
     "deep"
-   ]
+   ],
+   "from": "hunt"
   },
   {
    "id": "f4fc4b05ff12",
@@ -697,18 +659,22 @@
    "summary": "In November 2026, DoorDash identified an AI-powered cyberattack and subsequent data breach they believe commenced in October . A group calling themselves \"The Cabal\" later claimed responsibility for the breach and published a sample of…",
    "topics": [
     "breach"
-   ]
+   ],
+   "from": "hibp",
+   "site": "Have I Been Pwned"
   },
   {
    "id": "16645d43d704",
-   "source": "ic3",
+   "source": "ftc",
    "title": "Cyber Actors Use Super Intelligence to Automate Attacks Against US Government and Private Sector",
    "url": "https://www.ic3.gov/PSA/2026/PSA261205",
    "published": "2026-12-05T09:00:00Z",
    "summary": "",
    "topics": [
     "do"
-   ]
+   ],
+   "from": "ic3",
+   "site": "FBI"
   },
   {
    "id": "dc6416903032",
@@ -719,18 +685,22 @@
    "summary": "By BCP Staff Have you gotten something in the mail about a home warranty, seeming to be from your mortgage or utility company? It might have gotten your attention with language like “final notice” or “immediate response required” at the…",
    "topics": [
     "do"
-   ]
+   ],
+   "from": "ftc",
+   "site": "FTC"
   },
   {
    "id": "19258b5d5fe3",
-   "source": "wes",
+   "source": "flipboard",
    "title": "Roadtrip Preparedness Mindset",
    "url": "https://learningsigns.wesfryer.com/2026/12/02/roadtrip-preparedness-mindset/",
    "published": "2026-12-03T02:07:43Z",
    "summary": "From Learning Signs. In July of 2025, Shelly and I were headed to Wyoming for a family wedding. We were westbound on Interstate 80, about an hour east of Rock Springs, where we planned to spend the night, when traffic came to a halt. A…",
    "topics": [
     "prepare"
-   ]
+   ],
+   "from": "wes",
+   "site": "Wes Fryer"
   },
   {
    "id": "91b8f15b2bba",
@@ -741,7 +711,9 @@
    "summary": "In December 2026, the Redwire ransomware group published data they claimed to have obtained from LifeStance Health . The group sent emails directly to patients of the mental and behavioural health services provider, claiming the company…",
    "topics": [
     "breach"
-   ]
+   ],
+   "from": "hibp",
+   "site": "Have I Been Pwned"
   },
   {
    "id": "90ac76e5f96e",
@@ -763,7 +735,9 @@
    "summary": "In November 2026, data from several services operated by the French-German broadcaster ARTE was published to a public hacking forum . The data included 577k unique email addresses, with approximately 20% of the addresses appearing…",
    "topics": [
     "breach"
-   ]
+   ],
+   "from": "hibp",
+   "site": "Have I Been Pwned"
   },
   {
    "id": "d94a988eeb88",
@@ -778,14 +752,16 @@
   },
   {
    "id": "253e52a9e36a",
-   "source": "ic3",
+   "source": "ftc",
    "title": "Investment Fraud Scheme Involving Cryptocurrency and Travel to Europe",
    "url": "https://www.ic3.gov/PSA/2026/PSA261201",
    "published": "2026-12-01T10:00:00Z",
    "summary": "",
    "topics": [
     "do"
-   ]
+   ],
+   "from": "ic3",
+   "site": "FBI"
   },
   {
    "id": "f2ad47c762f9",
@@ -796,7 +772,9 @@
    "summary": "By BCP Staff Tomorrow is Giving Tuesday, a great opportunity to donate money to causes you care about. While plenty of legitimate charities are counting on your support, scammers are also looking to steal from generous donors. Here’s how…",
    "topics": [
     "do"
-   ]
+   ],
+   "from": "ftc",
+   "site": "FTC"
   },
   {
    "id": "05793ec7f601",
@@ -813,14 +791,15 @@
   },
   {
    "id": "62acd5eeafea",
-   "source": "hunt",
+   "source": "hibp",
    "title": "Weekly Update 532: The HIBP CLI, MZK9-GH0, AI Breach Disclosure Analysis",
    "url": "https://www.troyhunt.com/weekly-update-532/",
    "published": "2026-11-30T04:14:45Z",
    "summary": "Presently sponsored by: Report URI: Guarding you from rogue JavaScript! Don’t get pwned; get real-time alerts & prevent breaches #SecureYourSite It's kinda freaky reading a blog post written about my own emails . It's so familiar, yet so…",
    "topics": [
     "deep"
-   ]
+   ],
+   "from": "hunt"
   },
   {
    "id": "241dcbe4c5c6",
@@ -831,7 +810,9 @@
    "summary": "In November 2026, French sporting goods retailer Decathlon suffered a data breach at one of its external service providers . The data was subsequently published to a popular hacking forum and contained 138k unique email addresses alongside…",
    "topics": [
     "breach"
-   ]
+   ],
+   "from": "hibp",
+   "site": "Have I Been Pwned"
   },
   {
    "id": "d6064bf08cd3",
@@ -861,7 +842,7 @@
   },
   {
    "id": "080a08da7bc0",
-   "source": "picks",
+   "source": "flipboard",
    "title": "Nicole Perlroth on The Ezra Klein Show",
    "url": "https://www.youtube.com/watch?v=f1jI38-E0rQ",
    "published": "2026-11-24T12:00:00Z",
@@ -869,18 +850,21 @@
    "topics": [
     "deep"
    ],
-   "dateOnly": true
+   "dateOnly": true,
+   "from": "picks",
+   "site": "YouTube"
   },
   {
    "id": "2e92de5c4e42",
-   "source": "hunt",
+   "source": "hibp",
    "title": "Here's Why Data Breach Disclosure is so Hard: Lessons from Hundreds of Emails with Hacked Companies",
    "url": "https://www.troyhunt.com/heres-why-data-breach-disclosure-is-so-hard-lessons-from-hundreds-of-emails-with-hacked-companies/",
    "published": "2026-11-23T07:58:47Z",
    "summary": "Presently sponsored by: Report URI: Guarding you from rogue JavaScript! Don’t get pwned; get real-time alerts & prevent breaches #SecureYourSite When I asked Claude to write the blog post below, I already knew what was in the messages it…",
    "topics": [
     "deep"
-   ]
+   ],
+   "from": "hunt"
   },
   {
    "id": "93138fbb4db2",
@@ -964,25 +948,29 @@
   },
   {
    "id": "0459bb4b8724",
-   "source": "ic3",
+   "source": "ftc",
    "title": "Suspicious Letters Containing White Powder Mailed to State and Local Election Officials, Media Organizations, and Public and Private Polling Companies",
    "url": "https://www.ic3.gov/PSA/2026/PSA261023-2",
    "published": "2026-10-23T14:00:00Z",
    "summary": "",
    "topics": [
     "do"
-   ]
+   ],
+   "from": "ic3",
+   "site": "FBI"
   },
   {
    "id": "a9b2b4a8fae1",
-   "source": "ic3",
+   "source": "ftc",
    "title": "Critical Vulnerability Alert: PHP Core",
    "url": "https://www.ic3.gov/PSA/2026/PSA261023",
    "published": "2026-10-23T13:30:00Z",
    "summary": "",
    "topics": [
     "do"
-   ]
+   ],
+   "from": "ic3",
+   "site": "FBI"
   },
   {
    "id": "dd027283a3ba",
@@ -997,7 +985,7 @@
   },
   {
    "id": "4138344934a7",
-   "source": "picks",
+   "source": "flipboard",
    "title": "Kevin Mandia on the Shawn Ryan Show",
    "url": "https://www.youtube.com/watch?v=PKmcJscwh4o",
    "published": "2026-08-06T12:00:00Z",
@@ -1005,7 +993,9 @@
    "topics": [
     "deep"
    ],
-   "dateOnly": true
+   "dateOnly": true,
+   "from": "picks",
+   "site": "YouTube"
   },
   {
    "id": "e4649a458cac",
@@ -1075,7 +1065,7 @@
   },
   {
    "id": "7464d6019e05",
-   "source": "picks",
+   "source": "flipboard",
    "title": "Nicole Perlroth and Evan Peña with Cybercrime Magazine",
    "url": "https://www.youtube.com/watch?v=0Vrc756olgQ",
    "published": "2026-04-03T12:00:00Z",
@@ -1083,7 +1073,9 @@
    "topics": [
     "deep"
    ],
-   "dateOnly": true
+   "dateOnly": true,
+   "from": "picks",
+   "site": "YouTube"
   },
   {
    "id": "70613e9b6801",

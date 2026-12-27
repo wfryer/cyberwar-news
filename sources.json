@@ -9,6 +9,51 @@
     "breach": "\\b(?:breach\\w*|hack(?:ed|ers?|ing|s)|ransomware|malware|cyber ?attack\\w*|data leaks?|stolen data|extort\\w*|botnets?)\\b",
     "prepare": "\\b(?:prepper|preparedness|be prepared|outages?|blackouts?|off-?grid|backups?|emergency (?:kit|plan|readiness))\\b"
   },
+  "groups": [
+    {
+      "id": "ftc",
+      "name": "Federal Trade Commission and FBI",
+      "short": "FTC / FBI",
+      "kind": "stream",
+      "type": "U.S. government agencies",
+      "description": "Short, plain-language warnings from the FTC about current scams, and public warnings from the FBI's Internet Crime Complaint Center. Some FBI alerts are written for businesses.",
+      "homepage": "https://consumer.ftc.gov/consumer-alerts",
+      "members": {
+        "ftc": "FTC",
+        "ic3": "FBI"
+      }
+    },
+    {
+      "id": "hibp",
+      "name": "Troy Hunt and Have I Been Pwned",
+      "short": "Troy Hunt",
+      "kind": "stream",
+      "type": "Security researcher",
+      "description": "Posts by Troy Hunt, plus the newest data breaches from Have I Been Pwned, the free website he created. It checks whether your email address was in a data breach.",
+      "homepage": "https://haveibeenpwned.com",
+      "disclosure": "Have I Been Pwned also sells subscriptions and services.",
+      "members": {
+        "hibp": "Have I Been Pwned",
+        "hunt": null
+      }
+    },
+    {
+      "id": "flipboard",
+      "name": "Wes Fryer: AI Cyberwar and You magazine",
+      "short": "Wes' Flipboard",
+      "kind": "stream",
+      "type": "Picked by hand",
+      "description": "Articles and interviews I choose from many different websites, including those in my Flipboard magazine, plus my own posts about scams, security, and getting prepared. If another source on this page already has an article, it is shown only once.",
+      "homepage": "https://flipboard.com/@wfryer/ai-cyberwar-and-you-meu6h79iz",
+      "disclosure": "In the interviews, Nicole Perlroth invests in cybersecurity companies. Kevin Mandia runs Armadin, an AI security company, and Evan Peña is a founder there.",
+      "members": {
+        "wes": "Wes Fryer",
+        "huffpost": "HuffPost",
+        "picks": "YouTube",
+        "flipboard": null
+      }
+    }
+  ],
   "sources": [
     {
       "id": "ftc",
@@ -346,7 +391,7 @@
     {
       "id": "flipboard",
       "name": "Wes Fryer: AI Cyberwar and You magazine",
-      "short": "Flipboard",
+      "short": "Wes' Flipboard",
       "kind": "stream",
       "type": "Articles picked by hand",
       "description": "Articles I choose from many different websites and save in my Flipboard magazine. If another source on this page already has an article, it is shown only once.",
@@ -362,6 +407,9 @@
       "showSite": true,
       "siteNames": {
         "independent.co.uk": "The Independent",
+        "cnbc.com": "CNBC",
+        "cybernews.com": "Cybernews",
+        "wesh.com": "WESH 2 News",
         "nytimes.com": "The New York Times",
         "washingtonpost.com": "The Washington Post",
         "wsj.com": "The Wall Street Journal",

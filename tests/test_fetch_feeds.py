@@ -274,6 +274,29 @@ class BuildTests(unittest.TestCase):
             self.assertEqual(calls, ["https://f.org/feed"])
             self.assertEqual(second["items"], first["items"])
 
+    def test_groups_combine_sources_and_survive_a_second_run(self):
+        now = ff.datetime(2026, 12, 27, tzinfo=ff.timezone.utc)
+        def pick(n):
+            return {"type": "picks", "items": [{"title": f"Story number {n}", "date": "2026-12-20",
+                                                "url": f"https://{n}.example/a"}]}
+        rss = (b"<rss><channel><item><title>Saved story</title><link>https://c.example/x</link>"
+               b"<pubDate>Sun, 20 Dec 2026 12:00:00 GMT</pubDate></item></channel></rss>")
+        cfg = {"groups": [{"id": "g", "name": "Group", "short": "G", "members": {"a": "A site", "c": None}}],
+               "sources": [{"id": "a", "name": "A", "fetch": [pick("a")]},
+                           {"id": "b", "name": "B", "fetch": [pick("b")]},
+                           {"id": "c", "name": "C", "fetch": [{"type": "rss", "url": "https://c.example/f"}]}]}
+        first = ff.build_feed(cfg, {}, lambda u: rss, now)
+        self.assertEqual([s["id"] for s in first["sources"]], ["b", "g"])
+        self.assertEqual(first["sources"][1]["status"]["itemCount"], 2)
+        self.assertEqual({i["title"]: (i["source"], i.get("site")) for i in first["items"]},
+                         {"Story number a": ("g", "A site"), "Story number b": ("b", None),
+                          "Saved story": ("g", None)})
+        def down(url):
+            raise RuntimeError("down")
+        second = ff.build_feed(cfg, first, down, now)
+        self.assertEqual(first["items"], second["items"])
+        self.assertEqual(second["sources"][1]["status"]["state"], "error")
+
     def test_article_key_matches_variants_but_not_other_articles(self):
         k = ff.article_key
         self.assertEqual(k("https://www.x.org/a/?utm_medium=e"), k("http://x.org/a#top"))

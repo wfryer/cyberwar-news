@@ -487,6 +487,48 @@ def run_source(src, fetcher, now, old, summary_chars=280, topics=None, seen=froz
     return [], "; ".join(errors)
 
 
+def apply_groups(groups, sources, items):
+    """Show several sources as one. Each story keeps the name of where it came from.
+
+    A group takes the place of its last member. "from" remembers the real source,
+    so the next run can still match saved stories to it.
+    """
+    for group in groups:
+        members = group["members"]
+        found = [s for s in sources if s["id"] in members]
+        if not found:
+            continue
+        stats = [s["status"] for s in found if s.get("status")]
+        errors = [f"{s['id']}: {s['status']['error']}" for s in found
+                  if s.get("status") and s["status"].get("error")]
+        status = {"state": "error" if errors else
+                  "ok" if any(t["state"] == "ok" for t in stats) else "pending",
+                  "itemCount": sum(t["itemCount"] for t in stats),
+                  "newest": max((t["newest"] for t in stats if t["newest"]), default=None)}
+        if errors:
+            status["error"] = "; ".join(errors)[:400]
+        meta = {k: group[k] for k in META_KEYS if k in group}
+        spot = sources.index(found[-1])
+        sources[spot] = {**meta, "status": status}
+        sources[:] = [s for s in sources if s not in found]
+        for item in items:
+            if item["source"] in members and "from" not in item:
+                label = members[item["source"]]
+                item["from"] = item["source"]
+                item["source"] = group["id"]
+                if label and "site" not in item:
+                    item["site"] = label
+
+
+def ungroup(item):
+    """Undo apply_groups on a saved story."""
+    item = dict(item)
+    if "from" in item:
+        item["source"] = item.pop("from")
+        item.pop("site", None)
+    return item
+
+
 def build_feed(config, previous, fetcher, now, no_fetch=False):
     settings = config.get("settings", {})
     max_age = timedelta(days=settings.get("maxAgeDays", 45))
@@ -495,7 +537,7 @@ def build_feed(config, previous, fetcher, now, no_fetch=False):
 
     prev_by_source = {}
     for item in previous.get("items", []):
-        item = {**item, "url": clean_url(item.get("url"))}
+        item = {**ungroup(item), "url": clean_url(item.get("url"))}
         prev_by_source.setdefault(item.get("source"), {})[item.get("url")] = item
 
     all_items, sources, seen = [], [], set()
@@ -517,6 +559,9 @@ def build_feed(config, previous, fetcher, now, no_fetch=False):
             fresh, error = run_source(src, fetcher, now, old, summary_chars,
                                       config.get("topics"), seen)
         picks = any(s["type"] == "picks" for s in src["fetch"])
+        if src.get("showSite"):
+            for url, item in old.items():
+                item["site"] = src.get("siteNames", {}).get(site_of(url), site_of(url))
         merged = {} if picks else dict(old)
         for item in fresh:
             merged[item["url"]] = item
@@ -536,6 +581,7 @@ def build_feed(config, previous, fetcher, now, no_fetch=False):
         all_items.extend(kept)
 
     all_items.sort(key=lambda i: (i["published"], i["id"]), reverse=True)
+    apply_groups(config.get("groups", []), sources, all_items)
     return {"generatedAt": iso(now), "sources": sources, "items": all_items}
 
 
