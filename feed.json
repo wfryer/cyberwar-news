@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T14:01:22Z",
+ "generatedAt": "2026-12-27T14:04:29Z",
  "sources": [
   {
    "id": "ftc",
@@ -17,73 +17,28 @@
   },
   {
    "id": "nca",
-   "name": "National Cybersecurity Alliance: Stay Safe Online",
-   "short": "Stay Safe Online",
+   "name": "Safety nonprofits: Stay Safe Online and the Identity Theft Resource Center",
+   "short": "Safety Nonprofits",
    "kind": "stream",
-   "type": "Nonprofit organization",
-   "description": "Practical guides for staying safe online at home and at work.",
-   "homepage": "https://www.staysafeonline.org",
+   "type": "Nonprofit organizations",
+   "description": "Stay Safe Online, from the National Cybersecurity Alliance, has practical guides for staying safe at home and at work. The Identity Theft Resource Center helps people whose identity or personal information was stolen.",
    "status": {
     "state": "ok",
-    "itemCount": 6,
+    "itemCount": 7,
     "newest": "2026-12-16T12:00:00Z"
    }
   },
   {
-   "id": "itrc",
-   "name": "Identity Theft Resource Center",
-   "short": "ITRC",
-   "kind": "stream",
-   "type": "Nonprofit organization",
-   "description": "Help and advice for people whose identity or personal information was stolen.",
-   "homepage": "https://www.idtheftcenter.org",
-   "status": {
-    "state": "ok",
-    "itemCount": 1,
-    "newest": "2026-11-24T15:54:57Z"
-   }
-  },
-  {
    "id": "krebs",
-   "name": "Brian Krebs: Krebs on Security",
-   "short": "Krebs",
+   "name": "Security news: Krebs on Security, The Record, and Malwarebytes",
+   "short": "Security News",
    "kind": "stream",
-   "type": "Independent journalist",
-   "description": "In-depth investigations of cybercrime and the people behind it.",
-   "homepage": "https://krebsonsecurity.com",
+   "type": "An independent journalist, a news organization, and a security company",
+   "description": "Brian Krebs investigates cybercrime and the people behind it. The Record reports on cyberattacks against companies, cities, and public services. The Malwarebytes blog gives plain advice about scams, breaches, and keeping your devices safe.",
+   "disclosure": "Malwarebytes sells security software. Its product news is left out here. The Record is published by Recorded Future, a company that sells security services.",
    "status": {
     "state": "ok",
-    "itemCount": 10,
-    "newest": "2026-12-21T23:05:56Z"
-   }
-  },
-  {
-   "id": "record",
-   "name": "The Record",
-   "short": "The Record",
-   "kind": "stream",
-   "type": "News organization",
-   "description": "Daily news about cyberattacks on companies, cities, and public services. Only stories about breaches and attacks are shown here.",
-   "homepage": "https://therecord.media",
-   "disclosure": "Published by Recorded Future, a company that sells security services.",
-   "status": {
-    "state": "ok",
-    "itemCount": 3,
-    "newest": "2026-12-23T21:25:00Z"
-   }
-  },
-  {
-   "id": "mwb",
-   "name": "Malwarebytes blog",
-   "short": "Malwarebytes",
-   "kind": "stream",
-   "type": "Security company",
-   "description": "Plain advice and news about scams, breaches, and keeping your devices safe.",
-   "homepage": "https://www.malwarebytes.com/blog",
-   "disclosure": "Malwarebytes sells security software. Its product news is left out here.",
-   "status": {
-    "state": "ok",
-    "itemCount": 6,
+    "itemCount": 19,
     "newest": "2026-12-24T11:49:33Z"
    }
   },
@@ -99,21 +54,6 @@
     "state": "ok",
     "itemCount": 15,
     "newest": "2026-10-27T01:03:07Z"
-   }
-  },
-  {
-   "id": "thief",
-   "name": "Nicole Perlroth: To Catch a Thief podcast",
-   "short": "To Catch a Thief",
-   "kind": "stream",
-   "type": "Podcast",
-   "description": "A documentary series about hacking by other countries. Season 2 is about North Korea.",
-   "homepage": "https://www.rubrik.com/lp/to-catch-a-thief-podcast.html",
-   "disclosure": "Made with Rubrik, a company that sells security products.",
-   "status": {
-    "state": "ok",
-    "itemCount": 6,
-    "newest": "2026-07-14T08:00:00Z"
    }
   },
   {
@@ -133,16 +73,15 @@
   },
   {
    "id": "sn",
-   "name": "Steve Gibson and Leo Laporte: Security Now",
-   "short": "Security Now",
+   "name": "Podcasts: To Catch a Thief and Security Now",
+   "short": "Podcasts",
    "kind": "stream",
-   "type": "Podcast",
-   "description": "A weekly show that explains security news in detail. Episodes are long and can get technical.",
-   "homepage": "https://twit.tv/shows/security-now",
-   "disclosure": "Includes paid ads from sponsors, some of them security companies. Gibson also sells software.",
+   "type": "Podcasts",
+   "description": "To Catch a Thief, with Nicole Perlroth, is a documentary series about hacking by other countries. Security Now, with Steve Gibson and Leo Laporte, explains security news every week. Its episodes are long and can get technical.",
+   "disclosure": "To Catch a Thief is made with Rubrik, a company that sells security products. Security Now includes paid ads from sponsors, some of them security companies, and Gibson also sells software.",
    "status": {
     "state": "ok",
-    "itemCount": 4,
+    "itemCount": 10,
     "newest": "2026-12-23T01:28:46Z"
    }
   },
@@ -246,14 +185,16 @@
   },
   {
    "id": "9aa8754a9fa3",
-   "source": "mwb",
+   "source": "krebs",
    "title": "How to set up your new phone safely this Christmas",
    "url": "https://www.malwarebytes.com/blog/how-to/2026/12/how-to-set-up-your-new-phone-safely-this-christmas",
    "published": "2026-12-24T11:49:33Z",
    "summary": "The first hour with a new phone decides how safe it will be. Here's how to move your data without losing anything, lock it down, and set up a child's first phone.",
    "topics": [
     "do"
-   ]
+   ],
+   "from": "mwb",
+   "site": "Malwarebytes"
   },
   {
    "id": "f089ba185dd5",
@@ -283,25 +224,29 @@
   },
   {
    "id": "bbafc4e6bd92",
-   "source": "record",
+   "source": "krebs",
    "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
    "url": "https://therecord.media/moneygram-new-york-state-5-million-settlement",
    "published": "2026-12-23T21:25:00Z",
    "summary": "New York state's Department of Financial Services said MoneyGram violated several cybersecurity regulations before the attack. The digital payment company said it was pleased to have resolved the lawsuit.",
    "topics": [
     "breach"
-   ]
+   ],
+   "from": "record",
+   "site": "The Record"
   },
   {
    "id": "0754c253199f",
-   "source": "record",
+   "source": "krebs",
    "title": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
    "url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
    "published": "2026-12-23T20:00:00Z",
    "summary": "The government of Omaha, Nebraska, confirmed it is being extorted by hackers who stole data related to the city’s nearly 500,000 residents amid a raft of incidents affecting local governments across the U.S.",
    "topics": [
     "breach"
-   ]
+   ],
+   "from": "record",
+   "site": "The Record"
   },
   {
    "id": "e6017a7d53db",
@@ -318,25 +263,29 @@
   },
   {
    "id": "e893e1ee6018",
-   "source": "record",
+   "source": "krebs",
    "title": "Fidelity becomes latest UK investment platform to report data breach",
    "url": "https://therecord.media/fidelity-uk-investment-platform-data-breach",
    "published": "2026-12-23T16:30:00Z",
    "summary": "The British arm of Fidelity International joins Hargreaves Lansdown and AJ Bell amid an outbreak of cyber incidents against U.K. investment platforms in the run-up to Christmas.",
    "topics": [
     "breach"
-   ]
+   ],
+   "from": "record",
+   "site": "The Record"
   },
   {
    "id": "d962f7915038",
-   "source": "mwb",
+   "source": "krebs",
    "title": "Apple fixes exploited iPhone flaw in latest security update",
    "url": "https://www.malwarebytes.com/blog/bugs/2026/12/apple-fixes-exploited-iphone-flaw-in-latest-security-update",
    "published": "2026-12-23T12:05:48Z",
    "summary": "Update now: Apple has released security fixes for iPhone, iPad, Mac, and other devices, including a flaw used in targeted attacks.",
    "topics": [
     "do"
-   ]
+   ],
+   "from": "mwb",
+   "site": "Malwarebytes"
   },
   {
    "id": "6814cdb1dd01",
@@ -347,29 +296,35 @@
    "summary": "Google crashes back into the AI frontlines with Gemini Titanium, a cyber defense powerhouse that's stirring up the race to find and fix code vulnerabilities before attackers do. With more AI-driven bugs and exploits surfacing than ever…",
    "topics": [
     "deep"
-   ]
+   ],
+   "from": "sn",
+   "site": "Security Now"
   },
   {
    "id": "6486a524bd76",
-   "source": "mwb",
+   "source": "krebs",
    "title": "Coinbase customers’ stolen ID details could fuel identity fraud",
    "url": "https://www.malwarebytes.com/blog/data-breaches/2026/12/coinbase-customers-stolen-id-details-could-fuel-identity-fraud",
    "published": "2026-12-22T13:57:23Z",
    "summary": "A breach at identity verification provider AU10TIX exposed sensitive ID data belonging to Coinbase customers.",
    "topics": [
     "breach"
-   ]
+   ],
+   "from": "mwb",
+   "site": "Malwarebytes"
   },
   {
    "id": "091de6af2275",
-   "source": "mwb",
+   "source": "krebs",
    "title": "Yazio breach exposes deeply personal data of millions of users",
    "url": "https://www.malwarebytes.com/blog/data-breaches/2026/12/yazio-breach-exposes-deeply-personal-data-of-millions-of-users",
    "published": "2026-12-22T13:24:18Z",
    "summary": "A breach at calorie-tracking app Yazio may have exposed users’ weight, height, dietary goals, and other personal information.",
    "topics": [
     "breach"
-   ]
+   ],
+   "from": "mwb",
+   "site": "Malwarebytes"
   },
   {
    "id": "c529b7d71ebb",
@@ -380,7 +335,9 @@
    "summary": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime…",
    "topics": [
     "breach"
-   ]
+   ],
+   "from": "krebs",
+   "site": "Krebs on Security"
   },
   {
    "id": "596c2159ca00",
@@ -409,14 +366,16 @@
   },
   {
    "id": "cd4512236531",
-   "source": "mwb",
+   "source": "krebs",
    "title": "Fake Muse apps stole Facebook accounts, even with 2FA switched on",
    "url": "https://www.malwarebytes.com/blog/ai/2026/12/fake-muse-apps-stole-facebook-accounts-even-with-2fa-switched-on",
    "published": "2026-12-21T16:14:28Z",
    "summary": "Five fake Meta Muse apps made it onto Apple's App Store, allowing attackers to take over Facebook accounts.",
    "topics": [
     "do"
-   ]
+   ],
+   "from": "mwb",
+   "site": "Malwarebytes"
   },
   {
    "id": "935f863a85f1",
@@ -433,14 +392,16 @@
   },
   {
    "id": "52fc38859ead",
-   "source": "mwb",
+   "source": "krebs",
    "title": "Quest Diagnostics breach: 2.45 million patients notified",
    "url": "https://www.malwarebytes.com/blog/data-breaches/2026/12/quest-diagnostics-reveals-scale-of-breach-as-2-45-million-patients-are-notified",
    "published": "2026-12-21T11:59:00Z",
    "summary": "Exposed patient data may include lab results, Social Security numbers, and health insurance details.",
    "topics": [
     "breach"
-   ]
+   ],
+   "from": "mwb",
+   "site": "Malwarebytes"
   },
   {
    "id": "aa26dc82ae85",
@@ -492,7 +453,9 @@
     "do"
    ],
    "dateOnly": true,
-   "titleFromPage": true
+   "titleFromPage": true,
+   "from": "nca",
+   "site": "National Cybersecurity Alliance"
   },
   {
    "id": "4546396d9b5b",
@@ -505,7 +468,9 @@
     "do"
    ],
    "dateOnly": true,
-   "titleFromPage": true
+   "titleFromPage": true,
+   "from": "nca",
+   "site": "National Cybersecurity Alliance"
   },
   {
    "id": "b34c5929faaa",
@@ -516,7 +481,9 @@
    "summary": "Legal battles in Europe and the US are forcing major DNS providers to block or pull out of entire countries, raising urgent questions about censorship, precedent, and the future of an open internet. A very rough week for Microsoft's IIS…",
    "topics": [
     "deep"
-   ]
+   ],
+   "from": "sn",
+   "site": "Security Now"
   },
   {
    "id": "8d286c5d2a39",
@@ -527,7 +494,9 @@
    "summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms…",
    "topics": [
     "breach"
-   ]
+   ],
+   "from": "krebs",
+   "site": "Krebs on Security"
   },
   {
    "id": "d2237014d21e",
@@ -577,7 +546,9 @@
     "do"
    ],
    "dateOnly": true,
-   "titleFromPage": true
+   "titleFromPage": true,
+   "from": "nca",
+   "site": "National Cybersecurity Alliance"
   },
   {
    "id": "2cad4c152a5e",
@@ -601,7 +572,9 @@
    "summary": "Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation. In the weeks since…",
    "topics": [
     "breach"
-   ]
+   ],
+   "from": "krebs",
+   "site": "Krebs on Security"
   },
   {
    "id": "44f91159e5aa",
@@ -625,7 +598,9 @@
    "summary": "The world has been rocked by maneuverings, loose lips, egos, U.S. government agencies, and the general mishandling of a secret that was too important to keep and also too important to reveal. The result has been a godawful mess that…",
    "topics": [
     "deep"
-   ]
+   ],
+   "from": "sn",
+   "site": "Security Now"
   },
   {
    "id": "a1a2256693ca",
@@ -636,7 +611,9 @@
    "summary": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet…",
    "topics": [
     "breach"
-   ]
+   ],
+   "from": "krebs",
+   "site": "Krebs on Security"
   },
   {
    "id": "e8b37d47f56a",
@@ -724,7 +701,9 @@
    "summary": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers…",
    "topics": [
     "breach"
-   ]
+   ],
+   "from": "krebs",
+   "site": "Krebs on Security"
   },
   {
    "id": "0896b9d6e5ec",
@@ -748,7 +727,9 @@
    "summary": "Rumors surged this week that AI had cracked RSA-2048, but the real story is even more fascinating: AI has begun reshaping cryptography, not by breaking it, but by possibly helping build stronger algorithms. From a fresh 1Password breach to…",
    "topics": [
     "deep"
-   ]
+   ],
+   "from": "sn",
+   "site": "Security Now"
   },
   {
    "id": "253e52a9e36a",
@@ -787,7 +768,9 @@
     "do"
    ],
    "dateOnly": true,
-   "titleFromPage": true
+   "titleFromPage": true,
+   "from": "nca",
+   "site": "National Cybersecurity Alliance"
   },
   {
    "id": "62acd5eeafea",
@@ -816,7 +799,7 @@
   },
   {
    "id": "d6064bf08cd3",
-   "source": "itrc",
+   "source": "nca",
    "title": "Full List of 178 Websites Affected by the Optimizely Breach",
    "url": "https://www.idtheftcenter.org/websites-affected-by-the-optimizely-breach/",
    "published": "2026-11-24T15:54:57Z",
@@ -824,7 +807,9 @@
    "topics": [
     "do",
     "breach"
-   ]
+   ],
+   "from": "itrc",
+   "site": "Identity Theft Resource Center"
   },
   {
    "id": "f51c85126571",
@@ -838,7 +823,9 @@
     "prepare"
    ],
    "dateOnly": true,
-   "titleFromPage": true
+   "titleFromPage": true,
+   "from": "nca",
+   "site": "National Cybersecurity Alliance"
   },
   {
    "id": "080a08da7bc0",
@@ -875,7 +862,9 @@
    "summary": "The chief technology officer and co-founder of ransomwarehelp.com, a six year old Florida business that claimed to use \"advanced cryptographic tools\" to restore data locked by ransomware, has been charged with wire fraud after an FBI sting…",
    "topics": [
     "breach"
-   ]
+   ],
+   "from": "krebs",
+   "site": "Krebs on Security"
   },
   {
    "id": "c55996444218",
@@ -886,7 +875,9 @@
    "summary": "At least 178 top web destinations unwittingly served a variety of malware exploits against visitors over the past 24 hours thanks to a security vulnerability involving Optimizely, a company that helps websites customize user experiences…",
    "topics": [
     "breach"
-   ]
+   ],
+   "from": "krebs",
+   "site": "Krebs on Security"
   },
   {
    "id": "8cdc4a0f74c8",
@@ -897,7 +888,9 @@
    "summary": "The cybercrime group Qilin has emerged as the world's most active ransomware affiliate program, claiming at least 365 victim organizations in the past three months alone. But even top Russian hackers make operational security mistakes, and…",
    "topics": [
     "breach"
-   ]
+   ],
+   "from": "krebs",
+   "site": "Krebs on Security"
   },
   {
    "id": "9364f9baac68",
@@ -908,7 +901,9 @@
    "summary": "Microsoft did another four-digit patch drop today, releasing updates to fix almost 1,100 security vulnerabilities in its Windows operating systems and supported software. This month's Patch Tuesday addresses 63 critical flaws -- including…",
    "topics": [
     "breach"
-   ]
+   ],
+   "from": "krebs",
+   "site": "Krebs on Security"
   },
   {
    "id": "382d2f219be4",
@@ -921,7 +916,9 @@
     "do"
    ],
    "dateOnly": true,
-   "titleFromPage": true
+   "titleFromPage": true,
+   "from": "nca",
+   "site": "National Cybersecurity Alliance"
   },
   {
    "id": "49bf8b366c47",
@@ -932,7 +929,9 @@
    "summary": "Several staffers at the White House are using computers or mobile devices equipped with residential proxy services that render their internet address available for others to rent, security experts warned today. One of the proxy services is…",
    "topics": [
     "breach"
-   ]
+   ],
+   "from": "krebs",
+   "site": "Krebs on Security"
   },
   {
    "id": "9c5666a416e0",
@@ -999,69 +998,81 @@
   },
   {
    "id": "e4649a458cac",
-   "source": "thief",
+   "source": "sn",
    "title": "Ep. 6: The North Korea Model",
    "url": "https://podcasters.spotify.com/pod/show/rob-nolan/episodes/Ep--6-The-North-Korea-Model-e3nkioq",
    "published": "2026-07-14T08:00:00Z",
    "summary": "North Korea has now successfully planted agents in companies over the world. And while businesses are getting better at flagging it, North Koreans still have to meet quota. Cybersecurity experts fear North Koreans will move to monetize…",
    "topics": [
     "deep"
-   ]
+   ],
+   "from": "thief",
+   "site": "To Catch a Thief"
   },
   {
    "id": "1996379bf168",
-   "source": "thief",
+   "source": "sn",
    "title": "Ep. 5: The Heists",
    "url": "https://podcasters.spotify.com/pod/show/rob-nolan/episodes/Ep--5-The-Heists-e3nkip5",
    "published": "2026-07-07T08:00:00Z",
    "summary": "In the decade after Sony, North Korea learned something fundamental: Destructive cyberattacks make headlines. Financial cyberattacks make money . One year after Sony, North Korea pulled off one of the most audacious bank heists in history…",
    "topics": [
     "deep"
-   ]
+   ],
+   "from": "thief",
+   "site": "To Catch a Thief"
   },
   {
    "id": "a7cf93692e7f",
-   "source": "thief",
+   "source": "sn",
    "title": "Ep. 4: The Sony Playbook",
    "url": "https://podcasters.spotify.com/pod/show/rob-nolan/episodes/Ep--4-The-Sony-Playbook-e3nkiom",
    "published": "2026-06-30T08:00:00Z",
    "summary": "It’s been nearly 12 years since North Korea launched its crippling attack on Sony Pictures Entertainment over a Seth Rogen film. Most Americans remember the celebrity leaks, the embarrassing emails, the Hollywood spectacle of it all. What…",
    "topics": [
     "deep"
-   ]
+   ],
+   "from": "thief",
+   "site": "To Catch a Thief"
   },
   {
    "id": "de7d99be7b71",
-   "source": "thief",
+   "source": "sn",
    "title": "Ep. 3: The Americans",
    "url": "https://podcasters.spotify.com/pod/show/rob-nolan/episodes/Ep--3-The-Americans-e3nkion",
    "published": "2026-06-23T08:00:00Z",
    "summary": "All North Korean IT worker schemes hinge on one thing: a willing participant in America. We found one, and knocked on her door. Experts have dubbed some of these Americans “laptop farmers.” The North Koreans call them “facilitators” –…",
    "topics": [
     "deep"
-   ]
+   ],
+   "from": "thief",
+   "site": "To Catch a Thief"
   },
   {
    "id": "8cc3f783970d",
-   "source": "thief",
+   "source": "sn",
    "title": "Ep. 2: The Cell",
    "url": "https://podcasters.spotify.com/pod/show/rob-nolan/episodes/Ep--2-The-Cell-e3nkiop",
    "published": "2026-06-16T08:00:00Z",
    "summary": "Infiltrating the infiltrators. For the first time ever, host and former lead cybersecurity and digital espionage reporter for The New York Times Nicole Perlroth partners with a team of private investigators as they infiltrate a North…",
    "topics": [
     "deep"
-   ]
+   ],
+   "from": "thief",
+   "site": "To Catch a Thief"
   },
   {
    "id": "a15dd5b3f427",
-   "source": "thief",
+   "source": "sn",
    "title": "Ep. 1: Strange Things Are Happening",
    "url": "https://podcasters.spotify.com/pod/show/rob-nolan/episodes/Ep--1-Strange-Things-Are-Happening-e3nkioo",
    "published": "2026-06-09T08:00:00Z",
    "summary": "A new breed of worker is quietly clocking in across the United States. They’re writing code. Managing your passwords. Training the next generation of AI models. They’re gaining trust. And access. On paper, they’re the dream hire. Skilled…",
    "topics": [
     "deep"
-   ]
+   ],
+   "from": "thief",
+   "site": "To Catch a Thief"
   },
   {
    "id": "7464d6019e05",

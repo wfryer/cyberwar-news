@@ -24,6 +24,45 @@
       }
     },
     {
+      "id": "nca",
+      "name": "Safety nonprofits: Stay Safe Online and the Identity Theft Resource Center",
+      "short": "Safety Nonprofits",
+      "kind": "stream",
+      "type": "Nonprofit organizations",
+      "description": "Stay Safe Online, from the National Cybersecurity Alliance, has practical guides for staying safe at home and at work. The Identity Theft Resource Center helps people whose identity or personal information was stolen.",
+      "members": {
+        "nca": "National Cybersecurity Alliance",
+        "itrc": "Identity Theft Resource Center"
+      }
+    },
+    {
+      "id": "krebs",
+      "name": "Security news: Krebs on Security, The Record, and Malwarebytes",
+      "short": "Security News",
+      "kind": "stream",
+      "type": "An independent journalist, a news organization, and a security company",
+      "description": "Brian Krebs investigates cybercrime and the people behind it. The Record reports on cyberattacks against companies, cities, and public services. The Malwarebytes blog gives plain advice about scams, breaches, and keeping your devices safe.",
+      "disclosure": "Malwarebytes sells security software. Its product news is left out here. The Record is published by Recorded Future, a company that sells security services.",
+      "members": {
+        "krebs": "Krebs on Security",
+        "record": "The Record",
+        "mwb": "Malwarebytes"
+      }
+    },
+    {
+      "id": "sn",
+      "name": "Podcasts: To Catch a Thief and Security Now",
+      "short": "Podcasts",
+      "kind": "stream",
+      "type": "Podcasts",
+      "description": "To Catch a Thief, with Nicole Perlroth, is a documentary series about hacking by other countries. Security Now, with Steve Gibson and Leo Laporte, explains security news every week. Its episodes are long and can get technical.",
+      "disclosure": "To Catch a Thief is made with Rubrik, a company that sells security products. Security Now includes paid ads from sponsors, some of them security companies, and Gibson also sells software.",
+      "members": {
+        "thief": "To Catch a Thief",
+        "sn": "Security Now"
+      }
+    },
+    {
       "id": "hibp",
       "name": "Troy Hunt and Have I Been Pwned",
       "short": "Troy Hunt",
