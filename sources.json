@@ -342,6 +342,59 @@
       ],
       "maxPerSource": 4,
       "topicsOnly": true
+    },
+    {
+      "id": "flipboard",
+      "name": "Wes Fryer: AI Cyberwar and You magazine",
+      "short": "Wes' Flipboard",
+      "kind": "stream",
+      "type": "Articles picked by hand",
+      "description": "Articles I choose from many different websites and save in my Flipboard magazine. If another source on this page already has an article, it is shown only once.",
+      "homepage": "https://flipboard.com/@wfryer/ai-cyberwar-and-you-meu6h79iz",
+      "fetch": [
+        {
+          "type": "rss",
+          "url": "https://flipboard.com/@wfryer/ai-cyberwar-and-you-meu6h79iz.rss",
+          "shared_dates": true
+        }
+      ],
+      "fallbackTopic": "deep",
+      "showSite": true,
+      "siteNames": {
+        "independent.co.uk": "The Independent",
+        "nytimes.com": "The New York Times",
+        "washingtonpost.com": "The Washington Post",
+        "wsj.com": "The Wall Street Journal",
+        "theguardian.com": "The Guardian",
+        "bbc.com": "BBC",
+        "bbc.co.uk": "BBC",
+        "npr.org": "NPR",
+        "apnews.com": "AP News",
+        "reuters.com": "Reuters",
+        "cnn.com": "CNN",
+        "nbcnews.com": "NBC News",
+        "cbsnews.com": "CBS News",
+        "abcnews.go.com": "ABC News",
+        "pbs.org": "PBS",
+        "wired.com": "WIRED",
+        "arstechnica.com": "Ars Technica",
+        "theverge.com": "The Verge",
+        "techcrunch.com": "TechCrunch",
+        "404media.co": "404 Media",
+        "bleepingcomputer.com": "BleepingComputer",
+        "huffpost.com": "HuffPost",
+        "forbes.com": "Forbes",
+        "theatlantic.com": "The Atlantic",
+        "axios.com": "Axios",
+        "politico.com": "Politico",
+        "malwarebytes.com": "Malwarebytes",
+        "staysafeonline.org": "National Cybersecurity Alliance",
+        "therecord.media": "The Record",
+        "krebsonsecurity.com": "Krebs on Security",
+        "consumer.ftc.gov": "Federal Trade Commission",
+        "wfryer.substack.com": "Wes Fryer"
+      },
+      "maxPerSource": 20
     }
   ]
 }

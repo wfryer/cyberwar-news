@@ -14,8 +14,15 @@ entries:
          link's own page is read once for its publish time. Otherwise the first
          time we saw the link is used and the item is marked as approximate.
 
+         With "shared_dates": true, the feed's dates show when someone shared
+         an article, so the real date is read once from the article's page. If
+         it is not found, the item is marked as shared on the feed's date.
+
   picks  use the items typed into sources.json (hand-picked interviews and
          videos). Nothing is fetched and picks never expire.
+
+Each article is kept once. Links are compared after removing tracking codes, and
+the source listed first in sources.json keeps the article.
 
 One source failing never stops the others. A failed source keeps the items it
 had last time.
@@ -32,7 +39,7 @@ from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from html.parser import HTMLParser
 from pathlib import Path
-from urllib.parse import urljoin
+from urllib.parse import parse_qsl, urlencode, urljoin, urlsplit, urlunsplit
 from urllib.request import Request, urlopen
 
 USER_AGENT = "CyberwarNewsBot/1.0 (+https://cyberwar.wesfryer.com/news/)"
@@ -281,6 +288,66 @@ def safe_http_url(url):
     return bool(re.match(r"https?://[^\s]+$", url or "", re.I))
 
 
+TRACKING = re.compile(r"^(?:utm_\w+|fbclid|gclid|dclid|msclkid|igshid|mc_cid|mc_eid|"
+                      r"cmpid|ncid|guccounter|guce_\w+)$", re.I)
+
+
+def clean_url(url):
+    """The same link without tracking codes. A link that has none is not changed."""
+    try:
+        parts = urlsplit(url or "")
+        pairs = parse_qsl(parts.query, keep_blank_values=True)
+    except ValueError:
+        return url
+    kept = [(k, v) for k, v in pairs if not TRACKING.match(k)]
+    if len(kept) == len(pairs):
+        return url
+    return urlunsplit(parts._replace(query=urlencode(kept)))
+
+
+def site_of(url):
+    """The website an article is on, such as independent.co.uk."""
+    try:
+        host = (urlsplit(url).hostname or "").lower()
+    except ValueError:
+        return ""
+    return re.sub(r"^(?:www\d?|m|amp|mobile)\.", "", host)
+
+
+def article_key(url):
+    """A value that is equal for two links to the same article."""
+    url = clean_url(url)
+    host = site_of(url)
+    parts = urlsplit(url)
+    query = dict(parse_qsl(parts.query))
+    if host == "youtu.be":
+        return "youtube:" + parts.path.strip("/")
+    if host == "youtube.com":
+        m = re.match(r"/(?:shorts|live|embed)/([\w-]+)", parts.path)
+        if m or query.get("v"):
+            return "youtube:" + (m.group(1) if m else query["v"])
+    path = re.sub(r"/(?:amp|index\.html?)?/?$", "", parts.path)
+    return host + path + ("?" + urlencode(sorted(query.items())) if query else "")
+
+
+def title_key(item):
+    """Site plus headline, to catch one article posted at two addresses."""
+    words = re.sub(r"[^a-z0-9]+", " ", item["title"].lower()).strip()
+    return site_of(item["url"]) + "|" + words if len(words) > 20 else None
+
+
+def remove_duplicates(items, seen):
+    """Drop items whose article is already in `seen`, and add the rest to it."""
+    kept = []
+    for item in items:
+        keys = {article_key(item["url"]), title_key(item)} - {None}
+        if keys & seen:
+            continue
+        seen |= keys
+        kept.append(item)
+    return kept
+
+
 def find_topics(src, topics, text):
     """Topic ids for an item: the source's own defaults plus any that match."""
     found = list(src.get("topics", []))
@@ -289,11 +356,16 @@ def find_topics(src, topics, text):
     for name, pattern in topics.items():
         if name not in found and re.search(pattern, text, re.I):
             found.append(name)
+    if not found and src.get("fallbackTopic"):
+        found.append(src["fallbackTopic"])
     return found
 
 
-def run_source(src, fetcher, now, old, summary_chars=280, topics=None):
-    """Try each strategy for a source. Returns (items, error_or_None)."""
+def run_source(src, fetcher, now, old, summary_chars=280, topics=None, seen=frozenset()):
+    """Try each strategy for a source. Returns (items, error_or_None).
+
+    `seen` holds the keys of articles that earlier sources already have.
+    """
     keyword = re.compile(src["keyword_regex"], re.I) if src.get("keyword_regex") else None
     url_re = re.compile(src["url_regex"]) if src.get("url_regex") else None
     errors = []
@@ -322,7 +394,11 @@ def run_source(src, fetcher, now, old, summary_chars=280, topics=None):
         items = []
         # One failed page lookup stops the rest, so a slow site cannot stall the run.
         page_lookups_ok = bool(strat.get("page_dates") or strat.get("page_titles"))
+        started = time.monotonic()
         for e in entries:
+            e["url"] = clean_url(e["url"])
+            if strat.get("shared_dates") and article_key(e["url"]) in seen:
+                continue
             if strat.get("page_titles"):
                 # The list page has no usable titles, so read each new article once.
                 known = old.get(e["url"])
@@ -357,6 +433,22 @@ def run_source(src, fetcher, now, old, summary_chars=280, topics=None):
             published = e["published"]
             approx = e.get("approx", False)
             prior = old.get(url)
+            shared = False
+            if strat.get("shared_dates"):
+                # The feed's date is when the article was shared, so look for the
+                # real one on its page, once. Stop looking if the run gets slow.
+                if prior:
+                    published = parse_iso(prior["published"])
+                    shared = prior.get("dateShared", False)
+                else:
+                    found = None
+                    if time.monotonic() - started < 45:
+                        try:
+                            found = page_date(fetcher(url).decode("utf-8", "replace"))
+                        except Exception:
+                            pass
+                    shared = found is None
+                    published = found or published
             if published is None and prior and not prior.get("dateApprox"):
                 published = parse_iso(prior["published"])
             elif published is None and page_lookups_ok and not strat.get("page_titles"):
@@ -383,6 +475,11 @@ def run_source(src, fetcher, now, old, summary_chars=280, topics=None):
                 item["dateOnly"] = True
             if approx:
                 item["dateApprox"] = True
+            if shared:
+                item["dateShared"] = True
+            if src.get("showSite"):
+                site = site_of(url)
+                item["site"] = src.get("siteNames", {}).get(site, site)
             if strat.get("page_titles"):
                 item["titleFromPage"] = True
             items.append(item)
@@ -398,9 +495,10 @@ def build_feed(config, previous, fetcher, now, no_fetch=False):
 
     prev_by_source = {}
     for item in previous.get("items", []):
+        item = {**item, "url": clean_url(item.get("url"))}
         prev_by_source.setdefault(item.get("source"), {})[item.get("url")] = item
 
-    all_items, sources = [], []
+    all_items, sources, seen = [], [], set()
     for src in config["sources"]:
         meta = {k: src[k] for k in META_KEYS if k in src}
         if src.get("kind") == "tool" or not src.get("fetch"):
@@ -417,7 +515,7 @@ def build_feed(config, previous, fetcher, now, no_fetch=False):
         fresh, error = ([], None)
         if not no_fetch or any(s["type"] == "picks" for s in src["fetch"]):
             fresh, error = run_source(src, fetcher, now, old, summary_chars,
-                                      config.get("topics"))
+                                      config.get("topics"), seen)
         picks = any(s["type"] == "picks" for s in src["fetch"])
         merged = {} if picks else dict(old)
         for item in fresh:
@@ -425,7 +523,7 @@ def build_feed(config, previous, fetcher, now, no_fetch=False):
         age = timedelta(days=src["maxAgeDays"]) if "maxAgeDays" in src else max_age
         kept = [i for i in merged.values() if picks or parse_iso(i["published"]) >= now - age]
         kept.sort(key=lambda i: (i["published"], i["id"]), reverse=True)
-        kept = kept[:src.get("maxPerSource", per_source)]
+        kept = remove_duplicates(kept, seen)[:src.get("maxPerSource", per_source)]
         if no_fetch:
             state = "ok" if kept else "pending"
         else:

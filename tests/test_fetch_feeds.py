@@ -215,6 +215,73 @@ class BuildTests(unittest.TestCase):
         self.assertEqual(len(calls), 2)
         self.assertEqual(feed["sources"][0]["status"]["state"], "ok")
 
+    def test_same_article_is_kept_once_and_the_first_source_wins(self):
+        def rss(*items):
+            return ("<rss><channel>" + "".join(
+                f"<item><title>{t}</title><link>{u}</link>"
+                f"<pubDate>Fri, 06 Nov 2026 10:00:00 GMT</pubDate></item>"
+                for t, u in items) + "</channel></rss>").encode()
+        pages = {
+            "https://a.org/feed": rss(("Lock Your Phone Today Please", "https://www.a.org/lock/")),
+            "https://f.org/feed": rss(
+                ("Lock Your Phone Today Please - A", "https://a.org/lock?utm_source=flipboard&amp;utm_content=x%2Fy"),
+                ("New Story About Something Else", "https://www.b.org/new?id=7&amp;utm_source=flipboard"),
+                ("New Story About Something Else", "https://b.org/other-address")),
+        }
+        calls = []
+
+        def fetcher(url):
+            calls.append(url)
+            if url in pages:
+                return pages[url]
+            if url.startswith("https://www.b.org/new"):
+                return b'<script>{"datePublished": "2026-11-02T09:00:00Z"}</script>'
+            raise RuntimeError("blocked")
+        cfg = {"topics": {"do": "phone"}, "sources": [
+            {"id": "a", "name": "A", "fetch": [{"type": "rss", "url": "https://a.org/feed"}]},
+            {"id": "f", "name": "F", "fallbackTopic": "deep", "showSite": True,
+             "siteNames": {"b.org": "The B"},
+             "fetch": [{"type": "rss", "url": "https://f.org/feed", "shared_dates": True}]}]}
+        first = ff.build_feed(cfg, {}, fetcher, NOW)
+        by = {i["source"]: i for i in first["items"]}
+        self.assertEqual(len(first["items"]), 2)
+        self.assertEqual(by["a"]["url"], "https://www.a.org/lock/")
+        self.assertNotIn("https://a.org/lock", calls)
+        flip = [i for i in first["items"] if i["source"] == "f"][0]
+        self.assertEqual((flip["site"], flip["topics"]), ("The B", ["deep"]))
+        self.assertNotIn("utm_", flip["url"])
+        self.assertEqual(first["sources"][1]["status"]["itemCount"], 1)
+        second = ff.build_feed(cfg, first, fetcher, NOW)
+        self.assertEqual(len(second["items"]), 2)
+
+    def test_shared_date_is_replaced_by_the_article_date_once(self):
+        feed = (b"<rss><channel><item><title>Good story</title><link>https://b.org/x?utm_source=f</link>"
+                b"<pubDate>Sun, 01 Nov 2026 10:00:00 GMT</pubDate></item></channel></rss>")
+        for page, want, flag in ((b'"datePublished":"2026-10-30T09:00:00Z"', "2026-10-30T09:00:00Z", None),
+                                 (b"nothing here", "2026-11-01T10:00:00Z", True)):
+            calls = []
+
+            def fetcher(url):
+                calls.append(url)
+                return feed if url.endswith("feed") else page
+            cfg = self.config(fetch=[{"type": "rss", "url": "https://f.org/feed", "shared_dates": True}])
+            first = ff.build_feed(cfg, {}, fetcher, NOW)
+            item = first["items"][0]
+            self.assertEqual((item["published"], item.get("dateShared"), item["url"]),
+                             (want, flag, "https://b.org/x"))
+            calls.clear()
+            second = ff.build_feed(cfg, first, fetcher, NOW)
+            self.assertEqual(calls, ["https://f.org/feed"])
+            self.assertEqual(second["items"], first["items"])
+
+    def test_article_key_matches_variants_but_not_other_articles(self):
+        k = ff.article_key
+        self.assertEqual(k("https://www.x.org/a/?utm_medium=e"), k("http://x.org/a#top"))
+        self.assertEqual(k("https://youtu.be/abc?si=1"), k("https://www.youtube.com/watch?v=abc&list=PL1"))
+        self.assertNotEqual(k("https://x.org/?p=1"), k("https://x.org/?p=2"))
+        plain = "https://x.org/a?b=1&c=%2F"
+        self.assertEqual(ff.clean_url(plain), plain)
+
     def test_page_titles_replace_generic_link_text_and_are_remembered(self):
         cfg = self.config(fetch=[{"type": "links", "url": "https://example.org/list",
                                   "link_regex": "/articles/", "page_titles": True}])
