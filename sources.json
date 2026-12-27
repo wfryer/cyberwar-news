@@ -5,7 +5,7 @@
     "summaryChars": 240
   },
   "topics": {
-    "do": "\\b(?:scam\\w*|phish\\w*|imposters?|impersonat\\w*|pretend\\w* to be|protect (?:yourself|your)|how to (?:avoid|spot|protect|recover|secure)|passwords?|passkeys?|two-factor|multi-?factor|identity theft|freeze your credit|stay safe|safely|security update)\\b",
+    "do": "\\b(?:scam\\w*|phish\\w*|imposters?|impersonat\\w*|pretend\\w* to be|protect (?:yourself|your)|how to (?:avoid|spot|protect|recover|secure)|passwords?|passkeys?|two-factor|multi-?factor|identity theft|freeze your credit|stay safer?|fake (?:\\w+ ){0,2}(?:apps?|websites?|sites?|messages?|emails?|texts?|calls?|letters?)|safely|security update)\\b",
     "breach": "\\b(?:breach\\w*|hack(?:ed|ers?|ing|s)|ransomware|malware|cyber ?attack\\w*|data leaks?|stolen data|extort\\w*|botnets?)\\b",
     "prepare": "\\b(?:prepper|preparedness|be prepared|outages?|blackouts?|off-?grid|backups?|emergency (?:kit|plan|readiness))\\b"
   },

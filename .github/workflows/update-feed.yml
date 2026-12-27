@@ -2,8 +2,9 @@ name: Update cybersecurity news feed
 
 on:
   schedule:
-    # GitHub may delay scheduled runs by several minutes during busy periods.
-    - cron: "*/30 * * * *"
+    # GitHub often skips or delays scheduled runs, most of all on the hour and
+    # half hour, so ask at quieter minutes. A server timer is more reliable.
+    - cron: "7,27,47 * * * *"
   workflow_dispatch:
   # Also run right away when the source list or the script changes.
   push:
