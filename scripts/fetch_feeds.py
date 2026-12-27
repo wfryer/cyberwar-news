@@ -176,17 +176,19 @@ def page_image(page, base):
     return ""
 
 
-def add_images(feed, previous, fetcher, max_pages=40, max_seconds=100):
+def add_images(feed, previous, fetcher, chosen=None, max_pages=40, max_seconds=100):
     """Give each story a picture: YouTube's, the feed's own, or the article page's.
 
-    Each page is opened once. An empty "image" means we looked and found none.
+    `chosen` holds pictures picked by hand, by article address. Each page is opened once. An empty "image" means we looked and found none.
     """
     known = {i["url"]: i["image"] for i in previous.get("items", []) if "image" in i}
     started, pages = time.monotonic(), 0
     for item in feed["items"]:
         url = item["url"]
         key = article_key(url)
-        if key.startswith("youtube:"):
+        if url in (chosen or {}):
+            item["image"] = chosen[url]
+        elif key.startswith("youtube:"):
             item["image"] = f"https://i.ytimg.com/vi/{key[8:]}/mqdefault.jpg"
         elif known.get(url):
             item["image"] = known[url]
@@ -689,7 +691,8 @@ def main(argv=None):
     feed = build_feed(config, previous, fetch_url, now, no_fetch=args.no_fetch)
 
     if not args.no_fetch:
-        add_images(feed, previous, lambda u: fetch_url(u, timeout=10, retries=0))
+        add_images(feed, previous, lambda u: fetch_url(u, timeout=10, retries=0),
+                   config.get("images"))
 
     if previous and comparable(previous) == comparable(feed):
         print("No changes; feed.json left as is.")

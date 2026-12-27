@@ -45,3 +45,7 @@ Find the source called `picks` in `sources.json` and add an entry with `title`, 
 python3 -m unittest discover -s tests
 python3 scripts/fetch_feeds.py
 ```
+
+## Pictures
+
+Each story shows a small preview picture, linked from the publisher. It comes from YouTube, the feed, or the article's own sharing picture, in that order. To choose one by hand, add the article's address and the picture's address under `images` in `sources.json`. Parts of this were adapted from [news-with-wes](https://github.com/wfryer/news-with-wes).

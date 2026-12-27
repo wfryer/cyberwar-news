@@ -9,6 +9,9 @@
     "breach": "\\b(?:breach\\w*|hack(?:ed|ers?|ing|s)|ransomware|malware|cyber ?attack\\w*|data leaks?|stolen data|extort\\w*|botnets?)\\b",
     "prepare": "\\b(?:prepper|preparedness|be prepared|outages?|blackouts?|off-?grid|backups?|emergency (?:kit|plan|readiness))\\b"
   },
+  "images": {
+    "https://wfryer.substack.com/p/my-christmas-gift-to-you": "https://cyberwar.wesfryer.com/img/share.jpg"
+  },
   "groups": [
     {
       "id": "ftc",
