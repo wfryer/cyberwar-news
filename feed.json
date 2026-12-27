@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T08:00:16Z",
+ "generatedAt": "2026-12-27T12:08:36Z",
  "sources": [
   {
    "id": "ftc",
@@ -217,6 +217,20 @@
     "itemCount": 4,
     "newest": "2026-12-23T01:28:46Z"
    }
+  },
+  {
+   "id": "flipboard",
+   "name": "Wes Fryer: AI Cyberwar and You magazine",
+   "short": "Wes' Flipboard",
+   "kind": "stream",
+   "type": "Articles picked by hand",
+   "description": "Articles I choose from many different websites and save in my Flipboard magazine. If another source on this page already has an article, it is shown only once.",
+   "homepage": "https://flipboard.com/@wfryer/ai-cyberwar-and-you-meu6h79iz",
+   "status": {
+    "state": "ok",
+    "itemCount": 1,
+    "newest": "2026-12-24T08:58:51Z"
+   }
   }
  ],
  "items": [
@@ -264,6 +278,18 @@
    "topics": [
     "do"
    ]
+  },
+  {
+   "id": "f089ba185dd5",
+   "source": "flipboard",
+   "title": "All the major organisations hit by cyber attacks as hackers target Fidelity",
+   "url": "https://www.independent.co.uk/news/uk/home-news/fidelity-breach-customer-information-uk-cyber-attack-b3107714.html",
+   "published": "2026-12-24T08:58:51Z",
+   "summary": "Fidelity International, one of the UK’s largest investment firms, has become the latest business to be hit by a data breach. The incident is the most …",
+   "topics": [
+    "breach"
+   ],
+   "site": "The Independent"
   },
   {
    "id": "bbafc4e6bd92",
