@@ -140,7 +140,11 @@ def image_url(value, base=None):
 
 
 def feed_image(entry):
-    """The picture a feed gives for one entry, or an empty string."""
+    """The picture a feed gives for one entry, or an empty string.
+
+    Falls back to the first picture inside the post, an idea borrowed from
+    https://github.com/wfryer/news-with-wes
+    """
     for el in entry.iter():
         name, kind = _local(el.tag), el.get("type") or ""
         url = el.get("url") or el.get("href")
@@ -148,8 +152,16 @@ def feed_image(entry):
             continue
         if (name == "thumbnail" or (name == "image" and el.get("href"))
                 or (name in ("content", "enclosure")
-                    and (kind.startswith("image/") or el.get("medium") == "image"))):
+                    and (kind.startswith("image/") or el.get("medium") == "image"
+                         or not kind and re.search(r"\.(?:jpe?g|png|webp|gif)\b", url, re.I)))):
             return image_url(url)
+    for el in entry:
+        if _local(el.tag) in ("encoded", "description", "content", "summary"):
+            for tag in re.findall(r"<img\b[^>]*>", html.unescape(_text(el)) if "&lt;img" in _text(el) else _text(el), re.I):
+                m = re.search(r"""\bsrc=["']([^"']+)["']""", tag)
+                # Skip invisible counters, which are one pixel wide.
+                if m and not re.search(r"""\b(?:width|height)=["']?1\b|pixel|feedburner|/stats?""", tag, re.I):
+                    return image_url(m.group(1))
     return ""
 
 

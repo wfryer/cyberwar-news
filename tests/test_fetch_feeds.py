@@ -302,6 +302,10 @@ class BuildTests(unittest.TestCase):
                b'<link>https://a.example/1</link><media:thumbnail url="http://a.example/t.jpg?a=1&amp;b=2"/>'
                b'</item></channel></rss>')
         self.assertEqual(ff.parse_feed(rss)[0]["image"], "https://a.example/t.jpg?a=1&b=2")
+        post = (b"<rss><channel><item><title>T</title><link>https://a.example/2</link><description><![CDATA["
+                b'<img src="https://c.example/count.gif" width="1"/><p>Hi</p><img src="https://a.example/in.png">'
+                b"]]></description></item></channel></rss>")
+        self.assertEqual(ff.parse_feed(post)[0]["image"], "https://a.example/in.png")
         page = b'<meta content="/pic.png" property="og:image">'
         calls = []
         def fetcher(url):
