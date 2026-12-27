@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T15:15:14Z",
+ "generatedAt": "2026-12-27T15:30:14Z",
  "sources": [
   {
    "id": "ftc",
@@ -96,7 +96,7 @@
    "disclosure": "In the interviews, Nicole Perlroth invests in cybersecurity companies. Kevin Mandia runs Armadin, an AI security company, and Evan Peña is a founder there.",
    "status": {
     "state": "ok",
-    "itemCount": 11,
+    "itemCount": 12,
     "newest": "2026-12-27T13:49:39Z"
    }
   }
@@ -694,6 +694,20 @@
    "from": "ic3",
    "site": "FBI",
    "image": ""
+  },
+  {
+   "id": "fbea61ceecf0",
+   "source": "flipboard",
+   "title": "NIST Statement on Implications of Recent Research on Cryptographic Security",
+   "url": "https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security",
+   "published": "2026-12-03T22:33:00Z",
+   "summary": "December 3, 2026 Recent reports from Anthropic and the NSA have highlighted the critical need for organizations to ensure they are using the latest, …",
+   "image": "https://www.nist.gov/themes/custom/nist_www/img/homepage/nist_mark.png",
+   "topics": [
+    "deep"
+   ],
+   "site": "nist.gov",
+   "from": "flipboard"
   },
   {
    "id": "dc6416903032",
