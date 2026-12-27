@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T14:04:29Z",
+ "generatedAt": "2026-12-27T14:15:29Z",
  "sources": [
   {
    "id": "ftc",
@@ -114,7 +114,8 @@
    ],
    "dateShared": true,
    "site": "Cybernews",
-   "from": "flipboard"
+   "from": "flipboard",
+   "image": ""
   },
   {
    "id": "359716a9666a",
@@ -128,7 +129,8 @@
    ],
    "dateShared": true,
    "site": "WIRED",
-   "from": "flipboard"
+   "from": "flipboard",
+   "image": ""
   },
   {
    "id": "e560c82c4c5f",
@@ -142,7 +144,8 @@
    ],
    "dateOnly": true,
    "from": "huffpost",
-   "site": "HuffPost"
+   "site": "HuffPost",
+   "image": "https://img.huffingtonpost.com/asset/68a4adc61700008c9d63e84b.jpeg?ops=500_281%2Cscalefit_1200_630"
   },
   {
    "id": "2094d80bd73c",
@@ -151,6 +154,7 @@
    "url": "https://www.wesh.com/article/ai-driven-cyberattacks-rise-across-us-1797872350/74761573",
    "published": "2026-12-26T11:00:00Z",
    "summary": "AI-driven attacks have made headlines this year. The attacks involve several federal, state and local government agencies across the U.S., including …",
+   "image": "https://kubrick.htvapps.com/htv-prod/images/e0fcc79f-a37f-46ab-810c-3f8f5b6f8b8c.png?crop=0.998xw%3A1.00xh%3B0.00160xw%2C0&resize=1200%3A*",
    "topics": [
     "breach"
    ],
@@ -168,7 +172,8 @@
     "do"
    ],
    "from": "wes",
-   "site": "Wes Fryer"
+   "site": "Wes Fryer",
+   "image": ""
   },
   {
    "id": "6885bf8c5aa8",
@@ -181,7 +186,8 @@
     "breach"
    ],
    "from": "hibp",
-   "site": "Have I Been Pwned"
+   "site": "Have I Been Pwned",
+   "image": "https://haveibeenpwned.com/Images/OG/CCIJP"
   },
   {
    "id": "9aa8754a9fa3",
@@ -194,7 +200,8 @@
     "do"
    ],
    "from": "mwb",
-   "site": "Malwarebytes"
+   "site": "Malwarebytes",
+   "image": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2026/12/set-up-new-phone.jpg"
   },
   {
    "id": "f089ba185dd5",
@@ -203,6 +210,7 @@
    "url": "https://www.independent.co.uk/news/uk/home-news/fidelity-breach-customer-information-uk-cyber-attack-b3107714.html",
    "published": "2026-12-24T08:58:51Z",
    "summary": "Fidelity International, one of the UK’s largest investment firms, has become the latest business to be hit by a data breach. The incident is the most …",
+   "image": "https://ic-cdn.flipboard.com/independent.co.uk/cefe4058be92c7e4cd59371f01d0366b7b49ffea/_xlarge.jpeg",
    "topics": [
     "breach"
    ],
@@ -216,6 +224,7 @@
    "url": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html",
    "published": "2026-12-24T06:00:02Z",
    "summary": "It has been a landmark year for cyberattacks as artificial intelligence turbocharged cybercrime, sparking disruption across supply chains, critical …",
+   "image": "https://image.cnbcfm.com/api/v1/image/108572832-1797497898888-gettyimages-2303578991-dsc_3938.jpeg?v=1797497941&w=1920&h=1080",
    "topics": [
     "breach"
    ],
@@ -229,6 +238,7 @@
    "url": "https://therecord.media/moneygram-new-york-state-5-million-settlement",
    "published": "2026-12-23T21:25:00Z",
    "summary": "New York state's Department of Financial Services said MoneyGram violated several cybersecurity regulations before the attack. The digital payment company said it was pleased to have resolved the lawsuit.",
+   "image": "https://cms.therecord.media/uploads/Moneygram_envoi_dargent_96e6bf4288.jpg",
    "topics": [
     "breach"
    ],
@@ -242,6 +252,7 @@
    "url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
    "published": "2026-12-23T20:00:00Z",
    "summary": "The government of Omaha, Nebraska, confirmed it is being extorted by hackers who stole data related to the city’s nearly 500,000 residents amid a raft of incidents affecting local governments across the U.S.",
+   "image": "https://cms.therecord.media/uploads/Omaha_Neb_fce974a5cc.jpg",
    "topics": [
     "breach"
    ],
@@ -259,7 +270,8 @@
     "breach"
    ],
    "from": "hibp",
-   "site": "Have I Been Pwned"
+   "site": "Have I Been Pwned",
+   "image": "https://haveibeenpwned.com/Images/OG/StanleyBlackAndDecker"
   },
   {
    "id": "e893e1ee6018",
@@ -268,6 +280,7 @@
    "url": "https://therecord.media/fidelity-uk-investment-platform-data-breach",
    "published": "2026-12-23T16:30:00Z",
    "summary": "The British arm of Fidelity International joins Hargreaves Lansdown and AJ Bell amid an outbreak of cyber incidents against U.K. investment platforms in the run-up to Christmas.",
+   "image": "https://cms.therecord.media/uploads/fidelity_international_logo_50bcaf9a66.jpg",
    "topics": [
     "breach"
    ],
@@ -285,7 +298,8 @@
     "do"
    ],
    "from": "mwb",
-   "site": "Malwarebytes"
+   "site": "Malwarebytes",
+   "image": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2026/12/apple-update.jpg"
   },
   {
    "id": "6814cdb1dd01",
@@ -294,6 +308,7 @@
    "url": "https://twit.tv/shows/security-now/episodes/1110",
    "published": "2026-12-23T01:28:46Z",
    "summary": "Google crashes back into the AI frontlines with Gemini Titanium, a cyber defense powerhouse that's stirring up the race to find and fix code vulnerabilities before attackers do. With more AI-driven bugs and exploits surfacing than ever…",
+   "image": "https://elroy.twit.tv/sites/default/files/styles/twit_thumb_720x405/public/images/episodes/2026/12/864122/hero/SN1110_thumbnail.jpg",
    "topics": [
     "deep"
    ],
@@ -311,7 +326,8 @@
     "breach"
    ],
    "from": "mwb",
-   "site": "Malwarebytes"
+   "site": "Malwarebytes",
+   "image": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2026/12/coinbase_graphs.png"
   },
   {
    "id": "091de6af2275",
@@ -324,7 +340,8 @@
     "breach"
    ],
    "from": "mwb",
-   "site": "Malwarebytes"
+   "site": "Malwarebytes",
+   "image": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2026/12/yazio-app.jpg"
   },
   {
    "id": "c529b7d71ebb",
@@ -337,7 +354,8 @@
     "breach"
    ],
    "from": "krebs",
-   "site": "Krebs on Security"
+   "site": "Krebs on Security",
+   "image": ""
   },
   {
    "id": "596c2159ca00",
@@ -346,6 +364,7 @@
    "url": "https://www.troyhunt.com/weekly-update-535/",
    "published": "2026-12-21T17:40:04Z",
    "summary": "Presently sponsored by: Report URI: Guarding you from rogue JavaScript! Don’t get pwned; get real-time alerts & prevent breaches #SecureYourSite Every year - at least once - we spend some time with Stefán planning how to best run Have I…",
+   "image": "https://storage.ghost.io/c/fb/33/fb3391dc-723d-4e74-b95a-d641b5feb38e/content/images/2026/12/IMULim6OgaDds.png",
    "topics": [
     "deep"
    ],
@@ -362,7 +381,8 @@
     "do"
    ],
    "from": "ftc",
-   "site": "FTC"
+   "site": "FTC",
+   "image": "https://consumer.ftc.gov/system/files/styles/social_standard/private/consumer_ftc_gov/images/passport_scams_graphics_1200x630_en.png?h=ec041e41&itok=tIqhKbXx"
   },
   {
    "id": "cd4512236531",
@@ -375,7 +395,8 @@
     "do"
    ],
    "from": "mwb",
-   "site": "Malwarebytes"
+   "site": "Malwarebytes",
+   "image": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2026/09/Muse_logo_on_phone.png"
   },
   {
    "id": "935f863a85f1",
@@ -388,7 +409,8 @@
     "do"
    ],
    "from": "ftc",
-   "site": "FTC"
+   "site": "FTC",
+   "image": "https://consumer.ftc.gov/system/files/styles/social_standard/private/consumer_ftc_gov/images/generic_shopping_en_0.png?h=ec041e41&itok=p6kL71xh"
   },
   {
    "id": "52fc38859ead",
@@ -401,7 +423,8 @@
     "breach"
    ],
    "from": "mwb",
-   "site": "Malwarebytes"
+   "site": "Malwarebytes",
+   "image": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2025/07/Healthcare-Data-Searchbox.jpg"
   },
   {
    "id": "aa26dc82ae85",
@@ -414,7 +437,8 @@
     "breach"
    ],
    "from": "hibp",
-   "site": "Have I Been Pwned"
+   "site": "Have I Been Pwned",
+   "image": "https://haveibeenpwned.com/Images/OG/Nestle"
   },
   {
    "id": "6cc0341029ad",
@@ -427,7 +451,8 @@
     "do"
    ],
    "from": "ic3",
-   "site": "FBI"
+   "site": "FBI",
+   "image": ""
   },
   {
    "id": "1c21ec1bf296",
@@ -440,7 +465,8 @@
     "do"
    ],
    "from": "ftc",
-   "site": "FTC"
+   "site": "FTC",
+   "image": "https://consumer.ftc.gov/system/files/styles/social_standard/private/ftc_gov/images/generic_government_imposters_en.png?h=ec041e41&itok=xmFckDNO"
   },
   {
    "id": "5bd810897a11",
@@ -455,7 +481,8 @@
    "dateOnly": true,
    "titleFromPage": true,
    "from": "nca",
-   "site": "National Cybersecurity Alliance"
+   "site": "National Cybersecurity Alliance",
+   "image": "https://framerusercontent.com/images/AkpHdEfxuM1bIFhGCzl6UqfL6w.jpg?width=1024&height=576"
   },
   {
    "id": "4546396d9b5b",
@@ -470,7 +497,8 @@
    "dateOnly": true,
    "titleFromPage": true,
    "from": "nca",
-   "site": "National Cybersecurity Alliance"
+   "site": "National Cybersecurity Alliance",
+   "image": "https://framerusercontent.com/images/06CqIzvK4jqTH6rp6kzCLh9Vwiw.jpg?width=4828&height=3712"
   },
   {
    "id": "b34c5929faaa",
@@ -479,6 +507,7 @@
    "url": "https://twit.tv/shows/security-now/episodes/1109",
    "published": "2026-12-16T03:17:37Z",
    "summary": "Legal battles in Europe and the US are forcing major DNS providers to block or pull out of entire countries, raising urgent questions about censorship, precedent, and the future of an open internet. A very rough week for Microsoft's IIS…",
+   "image": "https://elroy.twit.tv/sites/default/files/styles/twit_thumb_720x405/public/images/episodes/2026/12/864038/hero/SN1109_thumbnail.jpg",
    "topics": [
     "deep"
    ],
@@ -496,7 +525,8 @@
     "breach"
    ],
    "from": "krebs",
-   "site": "Krebs on Security"
+   "site": "Krebs on Security",
+   "image": ""
   },
   {
    "id": "d2237014d21e",
@@ -505,6 +535,7 @@
    "url": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/",
    "published": "2026-12-15T16:05:21Z",
    "summary": "Presently sponsored by: Report URI: Guarding you from rogue JavaScript! Don’t get pwned; get real-time alerts & prevent breaches #SecureYourSite I found my Spotify \"Wrapped\" review of 2026 kinda interesting. The Duolingo equivalent was…",
+   "image": "https://storage.ghost.io/c/fb/33/fb3391dc-723d-4e74-b95a-d641b5feb38e/content/images/2026/12/2026-12-15_16-12-08.jpg",
    "topics": [
     "deep"
    ],
@@ -517,6 +548,7 @@
    "url": "https://www.troyhunt.com/weekly-update-534/",
    "published": "2026-12-15T13:15:56Z",
    "summary": "Presently sponsored by: Report URI: Guarding you from rogue JavaScript! Don’t get pwned; get real-time alerts & prevent breaches #SecureYourSite These are genuinely unprecedented times. We're presently at a rate of breaches we've not seen…",
+   "image": "https://storage.ghost.io/c/fb/33/fb3391dc-723d-4e74-b95a-d641b5feb38e/content/images/2026/12/maxresdefault--1--1.jpg",
    "topics": [
     "deep"
    ],
@@ -533,7 +565,8 @@
     "do"
    ],
    "from": "ftc",
-   "site": "FTC"
+   "site": "FTC",
+   "image": "https://consumer.ftc.gov/system/files/styles/social_standard/private/consumer_ftc_gov/images/articlegraphics_jobs_1200x630_en_1.png?h=ec041e41&itok=00fiJWZV"
   },
   {
    "id": "82630bc5fc7e",
@@ -548,7 +581,8 @@
    "dateOnly": true,
    "titleFromPage": true,
    "from": "nca",
-   "site": "National Cybersecurity Alliance"
+   "site": "National Cybersecurity Alliance",
+   "image": "https://framerusercontent.com/images/QAKh8WC8BRCx6J10FdJw6jjrzA.jpg?width=4828&height=3712"
   },
   {
    "id": "2cad4c152a5e",
@@ -561,7 +595,8 @@
     "breach"
    ],
    "from": "hibp",
-   "site": "Have I Been Pwned"
+   "site": "Have I Been Pwned",
+   "image": "https://haveibeenpwned.com/Images/OG/Fnatic"
   },
   {
    "id": "548024698358",
@@ -574,7 +609,8 @@
     "breach"
    ],
    "from": "krebs",
-   "site": "Krebs on Security"
+   "site": "Krebs on Security",
+   "image": ""
   },
   {
    "id": "44f91159e5aa",
@@ -587,7 +623,8 @@
     "do"
    ],
    "from": "ftc",
-   "site": "FTC"
+   "site": "FTC",
+   "image": "https://consumer.ftc.gov/system/files/styles/social_standard/private/consumer_ftc_gov/images/articlegraphics_jobs_1200x630_en_1.png?h=ec041e41&itok=00fiJWZV"
   },
   {
    "id": "307ed7a4a727",
@@ -596,6 +633,7 @@
    "url": "https://twit.tv/shows/security-now/episodes/1108",
    "published": "2026-12-09T03:28:13Z",
    "summary": "The world has been rocked by maneuverings, loose lips, egos, U.S. government agencies, and the general mishandling of a secret that was too important to keep and also too important to reveal. The result has been a godawful mess that…",
+   "image": "https://elroy.twit.tv/sites/default/files/styles/twit_thumb_720x405/public/images/episodes/2026/12/863970/hero/SN1108_thumbnail.jpg",
    "topics": [
     "deep"
    ],
@@ -613,7 +651,8 @@
     "breach"
    ],
    "from": "krebs",
-   "site": "Krebs on Security"
+   "site": "Krebs on Security",
+   "image": ""
   },
   {
    "id": "e8b37d47f56a",
@@ -622,6 +661,7 @@
    "url": "https://www.troyhunt.com/weekly-update-533/",
    "published": "2026-12-08T07:33:31Z",
    "summary": "Presently sponsored by: Report URI: Guarding you from rogue JavaScript! Don’t get pwned; get real-time alerts & prevent breaches #SecureYourSite It's telling that, as I sit here in Vienna just 4 and a bit days after recording this, the…",
+   "image": "https://storage.ghost.io/c/fb/33/fb3391dc-723d-4e74-b95a-d641b5feb38e/content/images/2026/12/maxresdefault--1-.jpg",
    "topics": [
     "deep"
    ],
@@ -638,7 +678,8 @@
     "breach"
    ],
    "from": "hibp",
-   "site": "Have I Been Pwned"
+   "site": "Have I Been Pwned",
+   "image": "https://haveibeenpwned.com/Images/OG/DoorDash2026"
   },
   {
    "id": "16645d43d704",
@@ -651,7 +692,8 @@
     "do"
    ],
    "from": "ic3",
-   "site": "FBI"
+   "site": "FBI",
+   "image": ""
   },
   {
    "id": "dc6416903032",
@@ -664,7 +706,8 @@
     "do"
    ],
    "from": "ftc",
-   "site": "FTC"
+   "site": "FTC",
+   "image": "https://consumer.ftc.gov/themes/custom/cfg_uswds/img/ftc_social_share_default_en.jpg"
   },
   {
    "id": "19258b5d5fe3",
@@ -677,7 +720,8 @@
     "prepare"
    ],
    "from": "wes",
-   "site": "Wes Fryer"
+   "site": "Wes Fryer",
+   "image": "https://img.youtube.com/vi/XvYjPKz2vl8/0.jpg"
   },
   {
    "id": "91b8f15b2bba",
@@ -690,7 +734,8 @@
     "breach"
    ],
    "from": "hibp",
-   "site": "Have I Been Pwned"
+   "site": "Have I Been Pwned",
+   "image": "https://haveibeenpwned.com/Images/OG/LifeStance"
   },
   {
    "id": "90ac76e5f96e",
@@ -703,7 +748,8 @@
     "breach"
    ],
    "from": "krebs",
-   "site": "Krebs on Security"
+   "site": "Krebs on Security",
+   "image": ""
   },
   {
    "id": "0896b9d6e5ec",
@@ -716,7 +762,8 @@
     "breach"
    ],
    "from": "hibp",
-   "site": "Have I Been Pwned"
+   "site": "Have I Been Pwned",
+   "image": "https://haveibeenpwned.com/Images/OG/ARTE"
   },
   {
    "id": "d94a988eeb88",
@@ -725,6 +772,7 @@
    "url": "https://twit.tv/shows/security-now/episodes/1107",
    "published": "2026-12-02T03:51:40Z",
    "summary": "Rumors surged this week that AI had cracked RSA-2048, but the real story is even more fascinating: AI has begun reshaping cryptography, not by breaking it, but by possibly helping build stronger algorithms. From a fresh 1Password breach to…",
+   "image": "https://elroy.twit.tv/sites/default/files/styles/twit_thumb_720x405/public/images/episodes/2026/12/863893/hero/SN1107_thumbnail.jpg",
    "topics": [
     "deep"
    ],
@@ -742,7 +790,8 @@
     "do"
    ],
    "from": "ic3",
-   "site": "FBI"
+   "site": "FBI",
+   "image": ""
   },
   {
    "id": "f2ad47c762f9",
@@ -755,7 +804,8 @@
     "do"
    ],
    "from": "ftc",
-   "site": "FTC"
+   "site": "FTC",
+   "image": "https://consumer.ftc.gov/system/files/styles/social_standard/private/consumer_ftc_gov/images/ArticleGraphics_Donating-to-Charity_1200x630_EN.png?h=ec041e41&itok=dVpkCoJh"
   },
   {
    "id": "05793ec7f601",
@@ -770,7 +820,8 @@
    "dateOnly": true,
    "titleFromPage": true,
    "from": "nca",
-   "site": "National Cybersecurity Alliance"
+   "site": "National Cybersecurity Alliance",
+   "image": "https://framerusercontent.com/images/6ePozUhvlpFoWITnuBMmbb5frjg.jpg?width=4828&height=3712"
   },
   {
    "id": "62acd5eeafea",
@@ -779,6 +830,7 @@
    "url": "https://www.troyhunt.com/weekly-update-532/",
    "published": "2026-11-30T04:14:45Z",
    "summary": "Presently sponsored by: Report URI: Guarding you from rogue JavaScript! Don’t get pwned; get real-time alerts & prevent breaches #SecureYourSite It's kinda freaky reading a blog post written about my own emails . It's so familiar, yet so…",
+   "image": "https://storage.ghost.io/c/fb/33/fb3391dc-723d-4e74-b95a-d641b5feb38e/content/images/2026/11/maxresdefault--1-.jpg",
    "topics": [
     "deep"
    ],
@@ -795,7 +847,8 @@
     "breach"
    ],
    "from": "hibp",
-   "site": "Have I Been Pwned"
+   "site": "Have I Been Pwned",
+   "image": "https://haveibeenpwned.com/Images/OG/Decathlon"
   },
   {
    "id": "d6064bf08cd3",
@@ -809,7 +862,8 @@
     "breach"
    ],
    "from": "itrc",
-   "site": "Identity Theft Resource Center"
+   "site": "Identity Theft Resource Center",
+   "image": "https://www.idtheftcenter.org/wp-content/uploads/2026/11/shutterstock_736538956-scaled.jpg"
   },
   {
    "id": "f51c85126571",
@@ -825,7 +879,8 @@
    "dateOnly": true,
    "titleFromPage": true,
    "from": "nca",
-   "site": "National Cybersecurity Alliance"
+   "site": "National Cybersecurity Alliance",
+   "image": "https://framerusercontent.com/images/nIA4io4j5OrJ3BggJ3Phv9FRcfI.jpg?width=4828&height=3712"
   },
   {
    "id": "080a08da7bc0",
@@ -839,7 +894,8 @@
    ],
    "dateOnly": true,
    "from": "picks",
-   "site": "YouTube"
+   "site": "YouTube",
+   "image": "https://i.ytimg.com/vi/f1jI38-E0rQ/mqdefault.jpg"
   },
   {
    "id": "2e92de5c4e42",
@@ -848,6 +904,7 @@
    "url": "https://www.troyhunt.com/heres-why-data-breach-disclosure-is-so-hard-lessons-from-hundreds-of-emails-with-hacked-companies/",
    "published": "2026-11-23T07:58:47Z",
    "summary": "Presently sponsored by: Report URI: Guarding you from rogue JavaScript! Don’t get pwned; get real-time alerts & prevent breaches #SecureYourSite When I asked Claude to write the blog post below, I already knew what was in the messages it…",
+   "image": "https://storage.ghost.io/c/fb/33/fb3391dc-723d-4e74-b95a-d641b5feb38e/content/images/2026/11/4----Marked-up-close-up@2x.png",
    "topics": [
     "deep"
    ],
@@ -940,6 +997,7 @@
    "url": "https://www.youtube.com/watch?v=XvYjPKz2vl8",
    "published": "2026-10-27T01:03:07Z",
    "summary": "",
+   "image": "https://i.ytimg.com/vi/XvYjPKz2vl8/mqdefault.jpg",
    "topics": [
     "prepare",
     "breach"
@@ -978,6 +1036,7 @@
    "url": "https://www.youtube.com/watch?v=i2M-B1uJesk",
    "published": "2026-09-01T01:20:24Z",
    "summary": "",
+   "image": "https://i.ytimg.com/vi/i2M-B1uJesk/mqdefault.jpg",
    "topics": [
     "prepare"
    ]
@@ -994,7 +1053,8 @@
    ],
    "dateOnly": true,
    "from": "picks",
-   "site": "YouTube"
+   "site": "YouTube",
+   "image": "https://i.ytimg.com/vi/PKmcJscwh4o/mqdefault.jpg"
   },
   {
    "id": "e4649a458cac",
@@ -1003,6 +1063,7 @@
    "url": "https://podcasters.spotify.com/pod/show/rob-nolan/episodes/Ep--6-The-North-Korea-Model-e3nkioq",
    "published": "2026-07-14T08:00:00Z",
    "summary": "North Korea has now successfully planted agents in companies over the world. And while businesses are getting better at flagging it, North Koreans still have to meet quota. Cybersecurity experts fear North Koreans will move to monetize…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/46582120/7df7f07bbc6302db.jpg",
    "topics": [
     "deep"
    ],
@@ -1016,6 +1077,7 @@
    "url": "https://podcasters.spotify.com/pod/show/rob-nolan/episodes/Ep--5-The-Heists-e3nkip5",
    "published": "2026-07-07T08:00:00Z",
    "summary": "In the decade after Sony, North Korea learned something fundamental: Destructive cyberattacks make headlines. Financial cyberattacks make money . One year after Sony, North Korea pulled off one of the most audacious bank heists in history…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/46582120/b27785677979ee04.jpg",
    "topics": [
     "deep"
    ],
@@ -1029,6 +1091,7 @@
    "url": "https://podcasters.spotify.com/pod/show/rob-nolan/episodes/Ep--4-The-Sony-Playbook-e3nkiom",
    "published": "2026-06-30T08:00:00Z",
    "summary": "It’s been nearly 12 years since North Korea launched its crippling attack on Sony Pictures Entertainment over a Seth Rogen film. Most Americans remember the celebrity leaks, the embarrassing emails, the Hollywood spectacle of it all. What…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/46582120/ceb432a5469e7311.jpg",
    "topics": [
     "deep"
    ],
@@ -1042,6 +1105,7 @@
    "url": "https://podcasters.spotify.com/pod/show/rob-nolan/episodes/Ep--3-The-Americans-e3nkion",
    "published": "2026-06-23T08:00:00Z",
    "summary": "All North Korean IT worker schemes hinge on one thing: a willing participant in America. We found one, and knocked on her door. Experts have dubbed some of these Americans “laptop farmers.” The North Koreans call them “facilitators” –…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/46582120/bf7a8648ad0e38a6.jpg",
    "topics": [
     "deep"
    ],
@@ -1055,6 +1119,7 @@
    "url": "https://podcasters.spotify.com/pod/show/rob-nolan/episodes/Ep--2-The-Cell-e3nkiop",
    "published": "2026-06-16T08:00:00Z",
    "summary": "Infiltrating the infiltrators. For the first time ever, host and former lead cybersecurity and digital espionage reporter for The New York Times Nicole Perlroth partners with a team of private investigators as they infiltrate a North…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/46582120/48ed817c6221b09b.jpg",
    "topics": [
     "deep"
    ],
@@ -1068,6 +1133,7 @@
    "url": "https://podcasters.spotify.com/pod/show/rob-nolan/episodes/Ep--1-Strange-Things-Are-Happening-e3nkioo",
    "published": "2026-06-09T08:00:00Z",
    "summary": "A new breed of worker is quietly clocking in across the United States. They’re writing code. Managing your passwords. Training the next generation of AI models. They’re gaining trust. And access. On paper, they’re the dream hire. Skilled…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/46582120/fbc32db84bf988df.jpg",
    "topics": [
     "deep"
    ],
@@ -1086,7 +1152,8 @@
    ],
    "dateOnly": true,
    "from": "picks",
-   "site": "YouTube"
+   "site": "YouTube",
+   "image": "https://i.ytimg.com/vi/0Vrc756olgQ/mqdefault.jpg"
   },
   {
    "id": "70613e9b6801",
@@ -1095,6 +1162,7 @@
    "url": "https://www.youtube.com/watch?v=9X3iIbAqgCk",
    "published": "2026-01-29T03:25:34Z",
    "summary": "",
+   "image": "https://i.ytimg.com/vi/9X3iIbAqgCk/mqdefault.jpg",
    "topics": [
     "prepare"
    ]
@@ -1106,6 +1174,7 @@
    "url": "https://www.youtube.com/watch?v=FNWw_DCFTvM",
    "published": "2026-01-24T22:51:40Z",
    "summary": "",
+   "image": "https://i.ytimg.com/vi/FNWw_DCFTvM/mqdefault.jpg",
    "topics": [
     "prepare"
    ]
@@ -1117,6 +1186,7 @@
    "url": "https://www.youtube.com/watch?v=-bUbplh5Q30",
    "published": "2026-01-16T23:27:04Z",
    "summary": "",
+   "image": "https://i.ytimg.com/vi/-bUbplh5Q30/mqdefault.jpg",
    "topics": [
     "prepare",
     "breach"
@@ -1129,6 +1199,7 @@
    "url": "https://www.youtube.com/shorts/nWvKdG2r6-I",
    "published": "2025-09-27T19:55:39Z",
    "summary": "",
+   "image": "https://i.ytimg.com/vi/nWvKdG2r6-I/mqdefault.jpg",
    "topics": [
     "prepare"
    ]
@@ -1140,6 +1211,7 @@
    "url": "https://www.youtube.com/watch?v=Kn5w8Y4mzpY",
    "published": "2024-08-06T21:10:20Z",
    "summary": "",
+   "image": "https://i.ytimg.com/vi/Kn5w8Y4mzpY/mqdefault.jpg",
    "topics": [
     "prepare"
    ]
@@ -1151,6 +1223,7 @@
    "url": "https://www.youtube.com/watch?v=Mqkz7tcbvuI",
    "published": "2024-07-15T13:24:27Z",
    "summary": "",
+   "image": "https://i.ytimg.com/vi/Mqkz7tcbvuI/mqdefault.jpg",
    "topics": [
     "prepare"
    ]
@@ -1162,6 +1235,7 @@
    "url": "https://www.youtube.com/watch?v=BO2l9Mnyn9U",
    "published": "2024-04-30T01:19:24Z",
    "summary": "",
+   "image": "https://i.ytimg.com/vi/BO2l9Mnyn9U/mqdefault.jpg",
    "topics": [
     "prepare"
    ]
@@ -1173,6 +1247,7 @@
    "url": "https://www.youtube.com/watch?v=jZGsAlqd6kA",
    "published": "2023-11-03T00:55:56Z",
    "summary": "",
+   "image": "https://i.ytimg.com/vi/jZGsAlqd6kA/mqdefault.jpg",
    "topics": [
     "prepare"
    ]
@@ -1184,6 +1259,7 @@
    "url": "https://www.youtube.com/watch?v=MpeMwnnNWXo",
    "published": "2023-09-08T22:16:04Z",
    "summary": "",
+   "image": "https://i.ytimg.com/vi/MpeMwnnNWXo/mqdefault.jpg",
    "topics": [
     "prepare"
    ]
@@ -1195,6 +1271,7 @@
    "url": "https://www.youtube.com/watch?v=OVa6AetzNZU",
    "published": "2023-06-09T13:44:25Z",
    "summary": "",
+   "image": "https://i.ytimg.com/vi/OVa6AetzNZU/mqdefault.jpg",
    "topics": [
     "prepare"
    ]
@@ -1206,6 +1283,7 @@
    "url": "https://www.youtube.com/watch?v=e32OS21iu3w",
    "published": "2023-06-04T11:04:41Z",
    "summary": "",
+   "image": "https://i.ytimg.com/vi/e32OS21iu3w/mqdefault.jpg",
    "topics": [
     "prepare"
    ]
@@ -1217,6 +1295,7 @@
    "url": "https://www.youtube.com/watch?v=ddbGi5_asxQ",
    "published": "2023-04-16T20:36:21Z",
    "summary": "",
+   "image": "https://i.ytimg.com/vi/ddbGi5_asxQ/mqdefault.jpg",
    "topics": [
     "prepare"
    ]
@@ -1228,6 +1307,7 @@
    "url": "https://www.youtube.com/watch?v=6IBeY7AitAk",
    "published": "2023-04-06T16:38:35Z",
    "summary": "",
+   "image": "https://i.ytimg.com/vi/6IBeY7AitAk/mqdefault.jpg",
    "topics": [
     "prepare"
    ]
