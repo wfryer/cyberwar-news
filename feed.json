@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T12:08:36Z",
+ "generatedAt": "2026-12-27T13:54:56Z",
  "sources": [
   {
    "id": "ftc",
@@ -221,19 +221,45 @@
   {
    "id": "flipboard",
    "name": "Wes Fryer: AI Cyberwar and You magazine",
-   "short": "Wes' Flipboard",
+   "short": "Flipboard",
    "kind": "stream",
    "type": "Articles picked by hand",
    "description": "Articles I choose from many different websites and save in my Flipboard magazine. If another source on this page already has an article, it is shown only once.",
    "homepage": "https://flipboard.com/@wfryer/ai-cyberwar-and-you-meu6h79iz",
    "status": {
     "state": "ok",
-    "itemCount": 1,
-    "newest": "2026-12-24T08:58:51Z"
+    "itemCount": 5,
+    "newest": "2026-12-27T13:49:39Z"
    }
   }
  ],
  "items": [
+  {
+   "id": "cd2de69acfd0",
+   "source": "flipboard",
+   "title": "Inside “Midnight in the War Room”: a new film exposing the human toll of cyberwar",
+   "url": "https://cybernews.com/cyber-war/midnight-war-room-documentary-human-cost-cyberwar/",
+   "published": "2026-12-27T13:49:39Z",
+   "summary": "Can a 90-minute warning about ransomware, nation-state attacks, and critical infrastructure cut through cyber fatigue without overwhelming the very …",
+   "topics": [
+    "breach"
+   ],
+   "dateShared": true,
+   "site": "cybernews.com"
+  },
+  {
+   "id": "359716a9666a",
+   "source": "flipboard",
+   "title": "We’re Creeping Towards No-Holds-Barred Cyberwar",
+   "url": "https://www.wired.com/video/watch/were-creeping-towards-no-holds-barred-cyberwar",
+   "published": "2026-12-27T13:48:46Z",
+   "summary": "This year, all-out cyber conflict became not just a future to fear but a reality we’re barreling into. Expired/Tired/WIRED: From the biggest wins to …",
+   "topics": [
+    "deep"
+   ],
+   "dateShared": true,
+   "site": "WIRED"
+  },
   {
    "id": "e560c82c4c5f",
    "source": "huffpost",
@@ -245,6 +271,18 @@
     "prepare"
    ],
    "dateOnly": true
+  },
+  {
+   "id": "2094d80bd73c",
+   "source": "flipboard",
+   "title": "Simple steps that can help block cyberattacks",
+   "url": "https://www.wesh.com/article/ai-driven-cyberattacks-rise-across-us-1797872350/74761573",
+   "published": "2026-12-26T11:00:00Z",
+   "summary": "AI-driven attacks have made headlines this year. The attacks involve several federal, state and local government agencies across the U.S., including …",
+   "topics": [
+    "breach"
+   ],
+   "site": "wesh.com"
   },
   {
    "id": "dd5cc26d4d65",
@@ -290,6 +328,18 @@
     "breach"
    ],
    "site": "The Independent"
+  },
+  {
+   "id": "6e6d2ee5b509",
+   "source": "flipboard",
+   "title": "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
+   "url": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html",
+   "published": "2026-12-24T06:00:02Z",
+   "summary": "It has been a landmark year for cyberattacks as artificial intelligence turbocharged cybercrime, sparking disruption across supply chains, critical …",
+   "topics": [
+    "breach"
+   ],
+   "site": "cnbc.com"
   },
   {
    "id": "bbafc4e6bd92",
