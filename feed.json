@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T05:45:14Z",
+ "generatedAt": "2026-12-27T08:00:16Z",
  "sources": [
   {
    "id": "ftc",
@@ -125,10 +125,9 @@
    "description": "My videos about getting ready for outages and emergencies with your family and neighbors.",
    "homepage": "https://commprep.wesfryer.com",
    "status": {
-    "state": "error",
+    "state": "ok",
     "itemCount": 15,
-    "newest": "2026-10-27T01:03:07Z",
-    "error": "https://www.youtube.com/feeds/videos.xml?playlist_id=PLb9tosQdE5cqQSRjfo3t9Tsfz7Gcb2NVP: HTTPError: HTTP Error 503: Service Unavailable"
+    "newest": "2026-10-27T01:03:07Z"
    }
   },
   {
