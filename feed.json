@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T14:15:29Z",
+ "generatedAt": "2026-12-27T14:16:30Z",
  "sources": [
   {
    "id": "ftc",
@@ -294,12 +294,12 @@
    "url": "https://www.malwarebytes.com/blog/bugs/2026/12/apple-fixes-exploited-iphone-flaw-in-latest-security-update",
    "published": "2026-12-23T12:05:48Z",
    "summary": "Update now: Apple has released security fixes for iPhone, iPad, Mac, and other devices, including a flaw used in targeted attacks.",
+   "image": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2026/12/apple-update.jpg",
    "topics": [
     "do"
    ],
    "from": "mwb",
-   "site": "Malwarebytes",
-   "image": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2026/12/apple-update.jpg"
+   "site": "Malwarebytes"
   },
   {
    "id": "6814cdb1dd01",
@@ -322,12 +322,12 @@
    "url": "https://www.malwarebytes.com/blog/data-breaches/2026/12/coinbase-customers-stolen-id-details-could-fuel-identity-fraud",
    "published": "2026-12-22T13:57:23Z",
    "summary": "A breach at identity verification provider AU10TIX exposed sensitive ID data belonging to Coinbase customers.",
+   "image": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2026/12/coinbase_graphs.png",
    "topics": [
     "breach"
    ],
    "from": "mwb",
-   "site": "Malwarebytes",
-   "image": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2026/12/coinbase_graphs.png"
+   "site": "Malwarebytes"
   },
   {
    "id": "091de6af2275",
@@ -350,12 +350,12 @@
    "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
    "published": "2026-12-21T23:05:56Z",
    "summary": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime…",
+   "image": "https://krebsonsecurity.com/wp-content/uploads/2026/12/trihash-yurosh.png",
    "topics": [
     "breach"
    ],
    "from": "krebs",
-   "site": "Krebs on Security",
-   "image": ""
+   "site": "Krebs on Security"
   },
   {
    "id": "596c2159ca00",
@@ -521,12 +521,12 @@
    "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
    "published": "2026-12-16T03:00:29Z",
    "summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms…",
+   "image": "https://krebsonsecurity.com/wp-content/uploads/2026/12/Cairn-tasks.png",
    "topics": [
     "breach"
    ],
    "from": "krebs",
-   "site": "Krebs on Security",
-   "image": ""
+   "site": "Krebs on Security"
   },
   {
    "id": "d2237014d21e",
@@ -605,12 +605,12 @@
    "url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
    "published": "2026-12-11T13:07:34Z",
    "summary": "Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation. In the weeks since…",
+   "image": "https://krebsonsecurity.com/wp-content/uploads/2026/12/cryptomus-heleket-appeal.png",
    "topics": [
     "breach"
    ],
    "from": "krebs",
-   "site": "Krebs on Security",
-   "image": ""
+   "site": "Krebs on Security"
   },
   {
    "id": "44f91159e5aa",
@@ -647,12 +647,12 @@
    "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
    "published": "2026-12-09T00:42:14Z",
    "summary": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet…",
+   "image": "https://krebsonsecurity.com/wp-content/uploads/2026/12/ss-awstoys.png",
    "topics": [
     "breach"
    ],
    "from": "krebs",
-   "site": "Krebs on Security",
-   "image": ""
+   "site": "Krebs on Security"
   },
   {
    "id": "e8b37d47f56a",
@@ -744,12 +744,12 @@
    "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
    "published": "2026-12-02T15:17:48Z",
    "summary": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers…",
+   "image": "https://krebsonsecurity.com/wp-content/uploads/2026/12/idcheckvendorletter.png",
    "topics": [
     "breach"
    ],
    "from": "krebs",
-   "site": "Krebs on Security",
-   "image": ""
+   "site": "Krebs on Security"
   },
   {
    "id": "0896b9d6e5ec",
@@ -917,6 +917,7 @@
    "url": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
    "published": "2026-11-21T00:36:39Z",
    "summary": "The chief technology officer and co-founder of ransomwarehelp.com, a six year old Florida business that claimed to use \"advanced cryptographic tools\" to restore data locked by ransomware, has been charged with wire fraud after an FBI sting…",
+   "image": "https://krebsonsecurity.com/wp-content/uploads/2026/11/ransomwarehelp.png",
    "topics": [
     "breach"
    ],
@@ -930,6 +931,7 @@
    "url": "https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/",
    "published": "2026-11-18T02:52:04Z",
    "summary": "At least 178 top web destinations unwittingly served a variety of malware exploits against visitors over the past 24 hours thanks to a security vulnerability involving Optimizely, a company that helps websites customize user experiences…",
+   "image": "https://krebsonsecurity.com/wp-content/uploads/2026/11/zoom-reporturi.png",
    "topics": [
     "breach"
    ],
@@ -943,6 +945,7 @@
    "url": "https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/",
    "published": "2026-11-11T18:06:01Z",
    "summary": "The cybercrime group Qilin has emerged as the world's most active ransomware affiliate program, claiming at least 365 victim organizations in the past three months alone. But even top Russian hackers make operational security mistakes, and…",
+   "image": "https://krebsonsecurity.com/wp-content/uploads/2026/11/haise-ramp-kela.png",
    "topics": [
     "breach"
    ],
@@ -956,6 +959,7 @@
    "url": "https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/",
    "published": "2026-11-10T21:55:03Z",
    "summary": "Microsoft did another four-digit patch drop today, releasing updates to fix almost 1,100 security vulnerabilities in its Windows operating systems and supported software. This month's Patch Tuesday addresses 63 critical flaws -- including…",
+   "image": "https://krebsonsecurity.com/wp-content/uploads/2026/11/ss-orangemencomputer.png",
    "topics": [
     "breach"
    ],
@@ -975,7 +979,8 @@
    "dateOnly": true,
    "titleFromPage": true,
    "from": "nca",
-   "site": "National Cybersecurity Alliance"
+   "site": "National Cybersecurity Alliance",
+   "image": "https://framerusercontent.com/images/pxojcpV53VmYPASGUEc1PNJdzk.jpg?width=4828&height=3712"
   },
   {
    "id": "49bf8b366c47",
@@ -984,6 +989,7 @@
    "url": "https://krebsonsecurity.com/2026/11/want-to-rent-an-internet-address-at-the-white-house/",
    "published": "2026-11-05T04:36:17Z",
    "summary": "Several staffers at the White House are using computers or mobile devices equipped with residential proxy services that render their internet address available for others to rent, security experts warned today. One of the proxy services is…",
+   "image": "https://krebsonsecurity.com/wp-content/uploads/2026/11/synthient-whitehouse.png",
    "topics": [
     "breach"
    ],
@@ -1014,7 +1020,8 @@
     "do"
    ],
    "from": "ic3",
-   "site": "FBI"
+   "site": "FBI",
+   "image": ""
   },
   {
    "id": "a9b2b4a8fae1",
@@ -1027,7 +1034,8 @@
     "do"
    ],
    "from": "ic3",
-   "site": "FBI"
+   "site": "FBI",
+   "image": ""
   },
   {
    "id": "dd027283a3ba",
