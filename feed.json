@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T20:44:19Z",
+ "generatedAt": "2026-12-27T02:01:46Z",
  "sources": [
   {
    "id": "ftc",
@@ -140,8 +140,8 @@
    "homepage": "https://wesfryer.com/newsroom/",
    "status": {
     "state": "ok",
-    "itemCount": 1,
-    "newest": "2026-12-03T02:07:43Z"
+    "itemCount": 2,
+    "newest": "2026-12-25T17:27:50Z"
    }
   },
   {
@@ -231,6 +231,17 @@
     "prepare"
    ],
    "dateOnly": true
+  },
+  {
+   "id": "dd5cc26d4d65",
+   "source": "wes",
+   "title": "My Christmas Gift to You",
+   "url": "https://wfryer.substack.com/p/my-christmas-gift-to-you",
+   "published": "2026-12-25T17:27:50Z",
+   "summary": "From Media Literacy with Wes. A free website to help you stay safer",
+   "topics": [
+    "do"
+   ]
   },
   {
    "id": "6885bf8c5aa8",
@@ -376,6 +387,17 @@
    ]
   },
   {
+   "id": "cd4512236531",
+   "source": "mwb",
+   "title": "Fake Muse apps stole Facebook accounts, even with 2FA switched on",
+   "url": "https://www.malwarebytes.com/blog/ai/2026/12/fake-muse-apps-stole-facebook-accounts-even-with-2fa-switched-on",
+   "published": "2026-12-21T16:14:28Z",
+   "summary": "Five fake Meta Muse apps made it onto Apple's App Store, allowing attackers to take over Facebook accounts.",
+   "topics": [
+    "do"
+   ]
+  },
+  {
    "id": "935f863a85f1",
    "source": "ftc",
    "title": "A last-minute reminder about how to avoid holiday shopping scams online",
@@ -395,17 +417,6 @@
    "summary": "Exposed patient data may include lab results, Social Security numbers, and health insurance details.",
    "topics": [
     "breach"
-   ]
-  },
-  {
-   "id": "f7703019c387",
-   "source": "mwb",
-   "title": "A week in security (December 14 – December 20)",
-   "url": "https://www.malwarebytes.com/blog/news/2026/12/a-week-in-security-december-14-december-20-2",
-   "published": "2026-12-21T08:01:00Z",
-   "summary": "Last week on Malwarebytes Labs: Stay safe!",
-   "topics": [
-    "do"
    ]
   },
   {
