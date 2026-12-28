@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T17:30:12Z",
+ "generatedAt": "2026-12-28T19:15:28Z",
  "sources": [
   {
    "id": "ftc",
@@ -39,7 +39,7 @@
    "status": {
     "state": "ok",
     "itemCount": 22,
-    "newest": "2026-12-28T17:15:00Z"
+    "newest": "2026-12-28T18:59:00Z"
    }
   },
   {
@@ -102,6 +102,20 @@
   }
  ],
  "items": [
+  {
+   "id": "1565bc601899",
+   "source": "krebs",
+   "title": "Cyberattack disrupts access to hundreds of scientific journals",
+   "url": "https://therecord.media/cyberattack-disrupts-access-to-science-journals",
+   "published": "2026-12-28T18:59:00Z",
+   "summary": "Springer Nature, which reportedly hosts more than 13 percent of the world’s scientific papers, said in a Sunday press release that there is no evidence that research records have been affected by the breach.",
+   "image": "https://cms.therecord.media/uploads/brain_1_65ffe32af5.jpg",
+   "topics": [
+    "breach"
+   ],
+   "from": "record",
+   "site": "The Record"
+  },
   {
    "id": "cc794371447f",
    "source": "krebs",
@@ -389,20 +403,6 @@
    "from": "hibp",
    "site": "Have I Been Pwned",
    "image": "https://haveibeenpwned.com/Images/OG/StanleyBlackAndDecker"
-  },
-  {
-   "id": "e893e1ee6018",
-   "source": "krebs",
-   "title": "Fidelity becomes latest UK investment platform to report data breach",
-   "url": "https://therecord.media/fidelity-uk-investment-platform-data-breach",
-   "published": "2026-12-23T16:30:00Z",
-   "summary": "The British arm of Fidelity International joins Hargreaves Lansdown and AJ Bell amid an outbreak of cyber incidents against U.K. investment platforms in the run-up to Christmas.",
-   "image": "https://cms.therecord.media/uploads/fidelity_international_logo_50bcaf9a66.jpg",
-   "topics": [
-    "breach"
-   ],
-   "from": "record",
-   "site": "The Record"
   },
   {
    "id": "d962f7915038",
