@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T19:15:28Z",
+ "generatedAt": "2026-12-28T19:30:15Z",
  "sources": [
   {
    "id": "ftc",
@@ -39,7 +39,7 @@
    "status": {
     "state": "ok",
     "itemCount": 22,
-    "newest": "2026-12-28T18:59:00Z"
+    "newest": "2026-12-28T19:15:00Z"
    }
   },
   {
@@ -102,6 +102,20 @@
   }
  ],
  "items": [
+  {
+   "id": "8fc898b2f53a",
+   "source": "krebs",
+   "title": "University of Arizona delays classes after cyberattack",
+   "url": "https://therecord.media/arizona-cyberattack-university-ai",
+   "published": "2026-12-28T19:15:00Z",
+   "summary": "A cyberattack forced the University of Arizona to shut down most campus systems and delay winter classes.",
+   "image": "https://cms.therecord.media/uploads/U_of_Arizona_5e12a8de27.jpg",
+   "topics": [
+    "breach"
+   ],
+   "from": "record",
+   "site": "The Record"
+  },
   {
    "id": "1565bc601899",
    "source": "krebs",
@@ -370,20 +384,6 @@
    "published": "2026-12-23T21:25:00Z",
    "summary": "New York state's Department of Financial Services said MoneyGram violated several cybersecurity regulations before the attack. The digital payment company said it was pleased to have resolved the lawsuit.",
    "image": "https://cms.therecord.media/uploads/Moneygram_envoi_dargent_96e6bf4288.jpg",
-   "topics": [
-    "breach"
-   ],
-   "from": "record",
-   "site": "The Record"
-  },
-  {
-   "id": "0754c253199f",
-   "source": "krebs",
-   "title": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
-   "url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
-   "published": "2026-12-23T20:00:00Z",
-   "summary": "The government of Omaha, Nebraska, confirmed it is being extorted by hackers who stole data related to the city’s nearly 500,000 residents amid a raft of incidents affecting local governments across the U.S.",
-   "image": "https://cms.therecord.media/uploads/Omaha_Neb_fce974a5cc.jpg",
    "topics": [
     "breach"
    ],
