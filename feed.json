@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T15:30:14Z",
+ "generatedAt": "2026-12-28T02:45:51Z",
  "sources": [
   {
    "id": "ftc",
@@ -97,11 +97,56 @@
    "status": {
     "state": "ok",
     "itemCount": 12,
-    "newest": "2026-12-27T13:49:39Z"
+    "newest": "2026-12-27T15:28:25Z"
    }
   }
  ],
  "items": [
+  {
+   "id": "fbea61ceecf0",
+   "source": "flipboard",
+   "title": "NIST Statement on Implications of Recent Research on Cryptographic Security",
+   "url": "https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security",
+   "published": "2026-12-27T15:28:25Z",
+   "summary": "December 3, 2026 Recent reports from Anthropic and the NSA have highlighted the critical need for organizations to ensure they are using the latest, …",
+   "image": "https://www.nist.gov/themes/custom/nist_www/img/homepage/nist_mark.png",
+   "topics": [
+    "deep"
+   ],
+   "dateShared": true,
+   "site": "NIST",
+   "from": "flipboard"
+  },
+  {
+   "id": "2094d80bd73c",
+   "source": "flipboard",
+   "title": "Simple steps that can help block cyberattacks",
+   "url": "https://www.wesh.com/article/ai-driven-cyberattacks-rise-across-us-1797872350/74761573",
+   "published": "2026-12-27T13:52:08Z",
+   "summary": "AI-driven attacks have made headlines this year. The attacks involve several federal, state and local government agencies across the U.S., including …",
+   "image": "https://kubrick.htvapps.com/htv-prod/images/e0fcc79f-a37f-46ab-810c-3f8f5b6f8b8c.png?crop=0.998xw%3A1.00xh%3B0.00160xw%2C0&resize=1200%3A*",
+   "topics": [
+    "breach"
+   ],
+   "dateShared": true,
+   "site": "WESH 2 News",
+   "from": "flipboard"
+  },
+  {
+   "id": "6e6d2ee5b509",
+   "source": "flipboard",
+   "title": "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
+   "url": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html",
+   "published": "2026-12-27T13:50:48Z",
+   "summary": "It has been a landmark year for cyberattacks as artificial intelligence turbocharged cybercrime, sparking disruption across supply chains, critical …",
+   "image": "https://image.cnbcfm.com/api/v1/image/108572832-1797497898888-gettyimages-2303578991-dsc_3938.jpeg?v=1797497941&w=1920&h=1080",
+   "topics": [
+    "breach"
+   ],
+   "dateShared": true,
+   "site": "CNBC",
+   "from": "flipboard"
+  },
   {
    "id": "cd2de69acfd0",
    "source": "flipboard",
@@ -133,6 +178,21 @@
    "image": ""
   },
   {
+   "id": "f089ba185dd5",
+   "source": "flipboard",
+   "title": "All the major organisations hit by cyber attacks as hackers target Fidelity",
+   "url": "https://www.independent.co.uk/news/uk/home-news/fidelity-breach-customer-information-uk-cyber-attack-b3107714.html",
+   "published": "2026-12-27T11:17:43Z",
+   "summary": "Fidelity International, one of the UK’s largest investment firms, has become the latest business to be hit by a data breach. The incident is the most …",
+   "image": "https://ic-cdn.flipboard.com/independent.co.uk/cefe4058be92c7e4cd59371f01d0366b7b49ffea/_xlarge.jpeg",
+   "topics": [
+    "breach"
+   ],
+   "dateShared": true,
+   "site": "The Independent",
+   "from": "flipboard"
+  },
+  {
    "id": "e560c82c4c5f",
    "source": "flipboard",
    "title": "Experts Warn The Internet Will Go Down In A Big Way, And You'd Better Be Ready",
@@ -146,20 +206,6 @@
    "from": "huffpost",
    "site": "HuffPost",
    "image": "https://img.huffingtonpost.com/asset/68a4adc61700008c9d63e84b.jpeg?ops=500_281%2Cscalefit_1200_630"
-  },
-  {
-   "id": "2094d80bd73c",
-   "source": "flipboard",
-   "title": "Simple steps that can help block cyberattacks",
-   "url": "https://www.wesh.com/article/ai-driven-cyberattacks-rise-across-us-1797872350/74761573",
-   "published": "2026-12-26T11:00:00Z",
-   "summary": "AI-driven attacks have made headlines this year. The attacks involve several federal, state and local government agencies across the U.S., including …",
-   "image": "https://kubrick.htvapps.com/htv-prod/images/e0fcc79f-a37f-46ab-810c-3f8f5b6f8b8c.png?crop=0.998xw%3A1.00xh%3B0.00160xw%2C0&resize=1200%3A*",
-   "topics": [
-    "breach"
-   ],
-   "site": "WESH 2 News",
-   "from": "flipboard"
   },
   {
    "id": "dd5cc26d4d65",
@@ -202,34 +248,6 @@
    "from": "mwb",
    "site": "Malwarebytes",
    "image": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2026/12/set-up-new-phone.jpg"
-  },
-  {
-   "id": "f089ba185dd5",
-   "source": "flipboard",
-   "title": "All the major organisations hit by cyber attacks as hackers target Fidelity",
-   "url": "https://www.independent.co.uk/news/uk/home-news/fidelity-breach-customer-information-uk-cyber-attack-b3107714.html",
-   "published": "2026-12-24T08:58:51Z",
-   "summary": "Fidelity International, one of the UK’s largest investment firms, has become the latest business to be hit by a data breach. The incident is the most …",
-   "image": "https://ic-cdn.flipboard.com/independent.co.uk/cefe4058be92c7e4cd59371f01d0366b7b49ffea/_xlarge.jpeg",
-   "topics": [
-    "breach"
-   ],
-   "site": "The Independent",
-   "from": "flipboard"
-  },
-  {
-   "id": "6e6d2ee5b509",
-   "source": "flipboard",
-   "title": "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
-   "url": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html",
-   "published": "2026-12-24T06:00:02Z",
-   "summary": "It has been a landmark year for cyberattacks as artificial intelligence turbocharged cybercrime, sparking disruption across supply chains, critical …",
-   "image": "https://image.cnbcfm.com/api/v1/image/108572832-1797497898888-gettyimages-2303578991-dsc_3938.jpeg?v=1797497941&w=1920&h=1080",
-   "topics": [
-    "breach"
-   ],
-   "site": "CNBC",
-   "from": "flipboard"
   },
   {
    "id": "bbafc4e6bd92",
@@ -694,20 +712,6 @@
    "from": "ic3",
    "site": "FBI",
    "image": ""
-  },
-  {
-   "id": "fbea61ceecf0",
-   "source": "flipboard",
-   "title": "NIST Statement on Implications of Recent Research on Cryptographic Security",
-   "url": "https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security",
-   "published": "2026-12-03T22:33:00Z",
-   "summary": "December 3, 2026 Recent reports from Anthropic and the NSA have highlighted the critical need for organizations to ensure they are using the latest, …",
-   "image": "https://www.nist.gov/themes/custom/nist_www/img/homepage/nist_mark.png",
-   "topics": [
-    "deep"
-   ],
-   "site": "nist.gov",
-   "from": "flipboard"
   },
   {
    "id": "dc6416903032",
