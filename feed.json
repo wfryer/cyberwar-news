@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T12:00:15Z",
+ "generatedAt": "2026-12-28T13:15:13Z",
  "sources": [
   {
    "id": "ftc",
@@ -38,8 +38,8 @@
    "disclosure": "Malwarebytes sells security software. Its product news is left out here. The Record is published by Recorded Future, a company that sells security services.",
    "status": {
     "state": "ok",
-    "itemCount": 19,
-    "newest": "2026-12-28T11:46:11Z"
+    "itemCount": 20,
+    "newest": "2026-12-28T13:00:00Z"
    }
   },
   {
@@ -102,6 +102,20 @@
   }
  ],
  "items": [
+  {
+   "id": "1b31355d5490",
+   "source": "krebs",
+   "title": "Christmas cyberattack on Krakow disrupts parking payments, municipal services",
+   "url": "https://therecord.media/krakow-poland-cyberattack-outages",
+   "published": "2026-12-28T13:00:00Z",
+   "summary": "A cyberattack on city hall in Krakow, Poland’s second-largest city, has disrupted most of the municipal administration’s electronic services, leaving residents struggling to obtain official documents, make payments and access public…",
+   "image": "https://cms.therecord.media/uploads/Krakow_Poland_ec19b40baf.jpg",
+   "topics": [
+    "breach"
+   ],
+   "from": "record",
+   "site": "The Record"
+  },
   {
    "id": "1484ade36fa3",
    "source": "krebs",
