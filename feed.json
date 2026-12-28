@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T13:15:13Z",
+ "generatedAt": "2026-12-28T13:45:15Z",
  "sources": [
   {
    "id": "ftc",
@@ -11,7 +11,7 @@
    "homepage": "https://consumer.ftc.gov/consumer-alerts",
    "status": {
     "state": "ok",
-    "itemCount": 12,
+    "itemCount": 13,
     "newest": "2026-12-21T16:19:00Z"
    }
   },
@@ -660,6 +660,20 @@
    "image": "https://consumer.ftc.gov/system/files/styles/social_standard/private/consumer_ftc_gov/images/articlegraphics_jobs_1200x630_en_1.png?h=ec041e41&itok=00fiJWZV"
   },
   {
+   "id": "6ad182d1faa7",
+   "source": "ftc",
+   "title": "Scammers impersonate real charities on crowdfunding sites",
+   "url": "https://consumer.ftc.gov/consumer-alerts/2026/12/scammers-impersonate-real-charities-crowdfunding-sites",
+   "published": "2026-12-09T19:30:00Z",
+   "summary": "By BCP Staff If you’re active on social media, you’ve probably seen posts asking for donations to crowdfunding campaigns hosted on platforms like GoFundMe, Kickstarter, and Indiegogo. Crowdfunding is a way to raise money person-to-person…",
+   "topics": [
+    "do"
+   ],
+   "from": "ftc",
+   "site": "FTC",
+   "image": "https://consumer.ftc.gov/system/files/styles/social_standard/private/consumer_ftc_gov/images/ArticleGraphics_Donating-to-Charity_1200x630_EN.png?h=ec041e41&itok=dVpkCoJh"
+  },
+  {
    "id": "307ed7a4a727",
    "source": "sn",
    "title": "P-256: An Obituary - Elliptic Curve Exposed",
@@ -836,9 +850,9 @@
    "topics": [
     "do"
    ],
+   "image": "https://consumer.ftc.gov/system/files/styles/social_standard/private/consumer_ftc_gov/images/ArticleGraphics_Donating-to-Charity_1200x630_EN.png?h=ec041e41&itok=dVpkCoJh",
    "from": "ftc",
-   "site": "FTC",
-   "image": "https://consumer.ftc.gov/system/files/styles/social_standard/private/consumer_ftc_gov/images/ArticleGraphics_Donating-to-Charity_1200x630_EN.png?h=ec041e41&itok=dVpkCoJh"
+   "site": "FTC"
   },
   {
    "id": "05793ec7f601",
