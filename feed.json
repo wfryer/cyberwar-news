@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T17:15:15Z",
+ "generatedAt": "2026-12-28T17:30:12Z",
  "sources": [
   {
    "id": "ftc",
@@ -38,8 +38,8 @@
    "disclosure": "Malwarebytes sells security software. Its product news is left out here. The Record is published by Recorded Future, a company that sells security services.",
    "status": {
     "state": "ok",
-    "itemCount": 21,
-    "newest": "2026-12-28T14:45:00Z"
+    "itemCount": 22,
+    "newest": "2026-12-28T17:15:00Z"
    }
   },
   {
@@ -102,6 +102,20 @@
   }
  ],
  "items": [
+  {
+   "id": "cc794371447f",
+   "source": "krebs",
+   "title": "Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees",
+   "url": "https://therecord.media/cyberattack-targets-hamburg-hacker-conference",
+   "published": "2026-12-28T17:15:00Z",
+   "summary": "The fraudulent emails, sent in German and English, claimed there was a security threat to the 40th Chaos Communication Congress (40C3) and its attendees.",
+   "image": "https://cms.therecord.media/uploads/hamburg_414c6d3f75.jpg",
+   "topics": [
+    "breach"
+   ],
+   "from": "record",
+   "site": "The Record"
+  },
   {
    "id": "777d214dbed7",
    "source": "krebs",
