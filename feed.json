@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T08:00:14Z",
+ "generatedAt": "2026-12-28T08:30:15Z",
  "sources": [
   {
    "id": "ftc",
@@ -39,7 +39,7 @@
    "status": {
     "state": "ok",
     "itemCount": 19,
-    "newest": "2026-12-24T11:49:33Z"
+    "newest": "2026-12-28T08:01:00Z"
    }
   },
   {
@@ -102,6 +102,20 @@
   }
  ],
  "items": [
+  {
+   "id": "16e6da9f7afe",
+   "source": "krebs",
+   "title": "A week in security (December 21 – December 27)",
+   "url": "https://www.malwarebytes.com/blog/news/2026/12/a-week-in-security-december-21-december-27-2",
+   "published": "2026-12-28T08:01:00Z",
+   "summary": "Last week on Malwarebytes Labs: Stay safe!",
+   "topics": [
+    "do"
+   ],
+   "from": "mwb",
+   "site": "Malwarebytes",
+   "image": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2023/11/Week_in_Security.jpg"
+  },
   {
    "id": "fbea61ceecf0",
    "source": "flipboard",
@@ -429,20 +443,6 @@
    "from": "ftc",
    "site": "FTC",
    "image": "https://consumer.ftc.gov/system/files/styles/social_standard/private/consumer_ftc_gov/images/generic_shopping_en_0.png?h=ec041e41&itok=p6kL71xh"
-  },
-  {
-   "id": "52fc38859ead",
-   "source": "krebs",
-   "title": "Quest Diagnostics breach: 2.45 million patients notified",
-   "url": "https://www.malwarebytes.com/blog/data-breaches/2026/12/quest-diagnostics-reveals-scale-of-breach-as-2-45-million-patients-are-notified",
-   "published": "2026-12-21T11:59:00Z",
-   "summary": "Exposed patient data may include lab results, Social Security numbers, and health insurance details.",
-   "topics": [
-    "breach"
-   ],
-   "from": "mwb",
-   "site": "Malwarebytes",
-   "image": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2025/07/Healthcare-Data-Searchbox.jpg"
   },
   {
    "id": "aa26dc82ae85",
