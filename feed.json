@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T15:00:16Z",
+ "generatedAt": "2026-12-28T16:15:12Z",
  "sources": [
   {
    "id": "ftc",
@@ -68,7 +68,7 @@
    "status": {
     "state": "ok",
     "itemCount": 14,
-    "newest": "2026-12-28T12:28:49Z"
+    "newest": "2026-12-28T14:36:58Z"
    }
   },
   {
@@ -115,6 +115,20 @@
    ],
    "from": "record",
    "site": "The Record"
+  },
+  {
+   "id": "dcf013419fb4",
+   "source": "hibp",
+   "title": "Leaked.cx - 327,296 breached accounts",
+   "url": "https://haveibeenpwned.com/Breach/LeakedCx",
+   "published": "2026-12-28T14:36:58Z",
+   "summary": "In December 2026, the unreleased music forum Leaked.cx suffered a data breach when an attacker copied its entire database. The data was subsequently published online and included 327k unique email addresses along with usernames, IP…",
+   "topics": [
+    "breach"
+   ],
+   "from": "hibp",
+   "site": "Have I Been Pwned",
+   "image": "https://haveibeenpwned.com/Images/OG/LeakedCx"
   },
   {
    "id": "1b31355d5490",
@@ -825,20 +839,6 @@
    ],
    "from": "krebs",
    "site": "Krebs on Security"
-  },
-  {
-   "id": "0896b9d6e5ec",
-   "source": "hibp",
-   "title": "ARTE - 576,724 breached accounts",
-   "url": "https://haveibeenpwned.com/Breach/ARTE",
-   "published": "2026-12-02T05:03:09Z",
-   "summary": "In November 2026, data from several services operated by the French-German broadcaster ARTE was published to a public hacking forum . The data included 577k unique email addresses, with approximately 20% of the addresses appearing…",
-   "topics": [
-    "breach"
-   ],
-   "from": "hibp",
-   "site": "Have I Been Pwned",
-   "image": "https://haveibeenpwned.com/Images/OG/ARTE"
   },
   {
    "id": "d94a988eeb88",
