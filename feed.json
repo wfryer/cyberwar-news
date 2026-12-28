@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T08:30:15Z",
+ "generatedAt": "2026-12-28T12:00:15Z",
  "sources": [
   {
    "id": "ftc",
@@ -39,7 +39,7 @@
    "status": {
     "state": "ok",
     "itemCount": 19,
-    "newest": "2026-12-28T08:01:00Z"
+    "newest": "2026-12-28T11:46:11Z"
    }
   },
   {
@@ -102,6 +102,21 @@
   }
  ],
  "items": [
+  {
+   "id": "1484ade36fa3",
+   "source": "krebs",
+   "title": "2026: The year cybercriminals hired an AI workforce",
+   "url": "https://www.malwarebytes.com/blog/ai/2026/12/2026-the-year-cybercriminals-hired-an-ai-workforce",
+   "published": "2026-12-28T11:46:11Z",
+   "summary": "AI agents can now carry out complex cyberattacks with little human help. Here's how the new speed and scale of attacks will impact you.",
+   "topics": [
+    "do",
+    "breach"
+   ],
+   "from": "mwb",
+   "site": "Malwarebytes",
+   "image": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2026/12/agent_workforce.png"
+  },
   {
    "id": "16e6da9f7afe",
    "source": "krebs",
@@ -415,20 +430,6 @@
    "from": "ftc",
    "site": "FTC",
    "image": "https://consumer.ftc.gov/system/files/styles/social_standard/private/consumer_ftc_gov/images/passport_scams_graphics_1200x630_en.png?h=ec041e41&itok=tIqhKbXx"
-  },
-  {
-   "id": "cd4512236531",
-   "source": "krebs",
-   "title": "Fake Muse apps stole Facebook accounts, even with 2FA switched on",
-   "url": "https://www.malwarebytes.com/blog/ai/2026/12/fake-muse-apps-stole-facebook-accounts-even-with-2fa-switched-on",
-   "published": "2026-12-21T16:14:28Z",
-   "summary": "Five fake Meta Muse apps made it onto Apple's App Store, allowing attackers to take over Facebook accounts.",
-   "topics": [
-    "do"
-   ],
-   "from": "mwb",
-   "site": "Malwarebytes",
-   "image": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2026/09/Muse_logo_on_phone.png"
   },
   {
    "id": "935f863a85f1",
