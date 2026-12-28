@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T14:00:14Z",
+ "generatedAt": "2026-12-28T14:30:16Z",
  "sources": [
   {
    "id": "ftc",
@@ -68,7 +68,7 @@
    "status": {
     "state": "ok",
     "itemCount": 14,
-    "newest": "2026-12-24T16:26:38Z"
+    "newest": "2026-12-28T12:28:49Z"
    }
   },
   {
@@ -115,6 +115,20 @@
    ],
    "from": "record",
    "site": "The Record"
+  },
+  {
+   "id": "bd3dada8b617",
+   "source": "hibp",
+   "title": "Mouvement Réformateur - 57,678 breached accounts",
+   "url": "https://haveibeenpwned.com/Breach/MR",
+   "published": "2026-12-28T12:28:49Z",
+   "summary": "On Christmas Day 2026, Belgian political party Mouvement Réformateur (MR) suffered a data breach . A group calling itself GoonSec subsequently set up a dedicated website to widely disseminate the data. The breach impacted over 100k current…",
+   "topics": [
+    "breach"
+   ],
+   "from": "hibp",
+   "site": "Have I Been Pwned",
+   "image": "https://haveibeenpwned.com/Images/OG/MR"
   },
   {
    "id": "1484ade36fa3",
@@ -882,20 +896,6 @@
     "deep"
    ],
    "from": "hunt"
-  },
-  {
-   "id": "241dcbe4c5c6",
-   "source": "hibp",
-   "title": "Decathlon - 137,535 breached accounts",
-   "url": "https://haveibeenpwned.com/Breach/Decathlon",
-   "published": "2026-11-29T23:50:14Z",
-   "summary": "In November 2026, French sporting goods retailer Decathlon suffered a data breach at one of its external service providers . The data was subsequently published to a popular hacking forum and contained 138k unique email addresses alongside…",
-   "topics": [
-    "breach"
-   ],
-   "from": "hibp",
-   "site": "Have I Been Pwned",
-   "image": "https://haveibeenpwned.com/Images/OG/Decathlon"
   },
   {
    "id": "d6064bf08cd3",
