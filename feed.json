@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T14:30:16Z",
+ "generatedAt": "2026-12-28T15:00:16Z",
  "sources": [
   {
    "id": "ftc",
@@ -38,8 +38,8 @@
    "disclosure": "Malwarebytes sells security software. Its product news is left out here. The Record is published by Recorded Future, a company that sells security services.",
    "status": {
     "state": "ok",
-    "itemCount": 20,
-    "newest": "2026-12-28T13:00:00Z"
+    "itemCount": 21,
+    "newest": "2026-12-28T14:45:00Z"
    }
   },
   {
@@ -102,6 +102,20 @@
   }
  ],
  "items": [
+  {
+   "id": "777d214dbed7",
+   "source": "krebs",
+   "title": "French law firm whose clients include Telegram’s Durov confirms cyberattack",
+   "url": "https://therecord.media/france-cyberattack-ransomware-anubis",
+   "published": "2026-12-28T14:45:00Z",
+   "summary": "A prominent French law firm whose clients have included Telegram founder Pavel Durov and former French President Nicolas Sarkozy confirmed over the weekend that it was hit by a cyberattack after a ransomware group claimed responsibility…",
+   "image": "https://cms.therecord.media/uploads/Briefcase_b22e074260.jpg",
+   "topics": [
+    "breach"
+   ],
+   "from": "record",
+   "site": "The Record"
+  },
   {
    "id": "1b31355d5490",
    "source": "krebs",
