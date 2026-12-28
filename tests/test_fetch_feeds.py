@@ -324,6 +324,17 @@ class BuildTests(unittest.TestCase):
         self.assertEqual(first, second)
         self.assertEqual(len(calls), 2)
 
+    def test_share_order_uses_the_date_an_article_was_shared(self):
+        now = ff.datetime(2026, 12, 28, tzinfo=ff.timezone.utc)
+        rss = (b"<rss><channel><item><title>An older article</title><link>https://a.example/old</link>"
+               b"<pubDate>Sun, 27 Dec 2026 15:28:25 GMT</pubDate></item></channel></rss>")
+        cfg = {"sources": [{"id": "f", "name": "F", "fetch": [
+            {"type": "rss", "url": "https://f.example/rss", "shared_dates": True, "share_order": True}]}]}
+        old = {"items": [{"id": "x", "source": "f", "title": "An older article", "url": "https://a.example/old",
+                          "published": "2026-12-03T22:33:00Z", "summary": ""}]}
+        item = ff.build_feed(cfg, old, lambda u: rss, now)["items"][0]
+        self.assertEqual((item["published"], item["dateShared"]), ("2026-12-27T15:28:25Z", True))
+
     def test_article_key_matches_variants_but_not_other_articles(self):
         k = ff.article_key
         self.assertEqual(k("https://www.x.org/a/?utm_medium=e"), k("http://x.org/a#top"))

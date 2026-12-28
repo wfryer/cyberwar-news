@@ -442,7 +442,8 @@
         {
           "type": "rss",
           "url": "https://flipboard.com/@wfryer/ai-cyberwar-and-you-meu6h79iz.rss",
-          "shared_dates": true
+          "shared_dates": true,
+          "share_order": true
         }
       ],
       "fallbackTopic": "deep",
@@ -482,7 +483,8 @@
         "therecord.media": "The Record",
         "krebsonsecurity.com": "Krebs on Security",
         "consumer.ftc.gov": "Federal Trade Commission",
-        "wfryer.substack.com": "Wes Fryer"
+        "wfryer.substack.com": "Wes Fryer",
+        "nist.gov": "NIST"
       },
       "maxPerSource": 20
     }

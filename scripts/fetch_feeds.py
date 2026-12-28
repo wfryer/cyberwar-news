@@ -17,6 +17,7 @@ entries:
          With "shared_dates": true, the feed's dates show when someone shared
          an article, so the real date is read once from the article's page. If
          it is not found, the item is marked as shared on the feed's date.
+        Add "share_order": true to always use the date it was shared.
 
   picks  use the items typed into sources.json (hand-picked interviews and
          videos). Nothing is fetched and picks never expire.
@@ -511,7 +512,10 @@ def run_source(src, fetcher, now, old, summary_chars=280, topics=None, seen=froz
             approx = e.get("approx", False)
             prior = old.get(url)
             shared = False
-            if strat.get("shared_dates"):
+            if strat.get("share_order") and published:
+                # Newly shared articles go to the top, however old they are.
+                shared = True
+            elif strat.get("shared_dates"):
                 # The feed's date is when the article was shared, so look for the
                 # real one on its page, once. Stop looking if the run gets slow.
                 if prior:
