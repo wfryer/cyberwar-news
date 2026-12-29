@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T07:45:12Z",
+ "generatedAt": "2026-12-29T12:00:16Z",
  "sources": [
   {
    "id": "ftc",
@@ -39,7 +39,7 @@
    "status": {
     "state": "ok",
     "itemCount": 22,
-    "newest": "2026-12-28T19:15:00Z"
+    "newest": "2026-12-29T11:53:00Z"
    }
   },
   {
@@ -102,6 +102,20 @@
   }
  ],
  "items": [
+  {
+   "id": "f96059099920",
+   "source": "krebs",
+   "title": "If your phone is lost or stolen, do these 5 things first",
+   "url": "https://www.malwarebytes.com/blog/mobile/2026/12/if-your-phone-is-lost-or-stolen-do-these-5-things-first",
+   "published": "2026-12-29T11:53:00Z",
+   "summary": "If your phone is lost or stolen, acting quickly can help protect your money, online accounts, and personal information. Here's what to do first.",
+   "topics": [
+    "do"
+   ],
+   "from": "mwb",
+   "site": "Malwarebytes",
+   "image": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2026/11/forgotten_phone.png"
+  },
   {
    "id": "8fc898b2f53a",
    "source": "krebs",
@@ -445,20 +459,6 @@
    ],
    "from": "mwb",
    "site": "Malwarebytes"
-  },
-  {
-   "id": "091de6af2275",
-   "source": "krebs",
-   "title": "Yazio breach exposes deeply personal data of millions of users",
-   "url": "https://www.malwarebytes.com/blog/data-breaches/2026/12/yazio-breach-exposes-deeply-personal-data-of-millions-of-users",
-   "published": "2026-12-22T13:24:18Z",
-   "summary": "A breach at calorie-tracking app Yazio may have exposed users’ weight, height, dietary goals, and other personal information.",
-   "topics": [
-    "breach"
-   ],
-   "from": "mwb",
-   "site": "Malwarebytes",
-   "image": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2026/12/yazio-app.jpg"
   },
   {
    "id": "c529b7d71ebb",
