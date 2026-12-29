@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T18:15:12Z",
+ "generatedAt": "2026-12-29T18:30:18Z",
  "sources": [
   {
    "id": "ftc",
@@ -82,7 +82,7 @@
    "status": {
     "state": "ok",
     "itemCount": 10,
-    "newest": "2026-12-29T18:15:12Z"
+    "newest": "2026-12-29T18:15:00Z"
    }
   },
   {
@@ -107,7 +107,7 @@
    "source": "sn",
    "title": "Best of 2026 - The Biggest Security Stories of 2026",
    "url": "https://twit.tv/shows/security-now/episodes/1111",
-   "published": "2026-12-29T18:15:12Z",
+   "published": "2026-12-29T18:15:00Z",
    "summary": "Leo looks back at the biggest security stories & moments of 2026: MongoBleed: 87,000 Exposed MongoDB Servers OpenClaw: The Internet's Most Insecure AI Experiment 21 Years of Security Now — Live at Zero Trust World Cisco Sounds the Alarm…",
    "image": "https://elroy.twit.tv/sites/default/files/styles/twit_thumb_720x405/public/images/episodes/2026/12/864140/hero/SN1111_thumbnail.jpg",
    "topics": [
