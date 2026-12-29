@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T12:00:16Z",
+ "generatedAt": "2026-12-29T13:45:13Z",
  "sources": [
   {
    "id": "ftc",
@@ -39,7 +39,7 @@
    "status": {
     "state": "ok",
     "itemCount": 22,
-    "newest": "2026-12-29T11:53:00Z"
+    "newest": "2026-12-29T13:30:00Z"
    }
   },
   {
@@ -102,6 +102,36 @@
   }
  ],
  "items": [
+  {
+   "id": "61da39fb5c3f",
+   "source": "krebs",
+   "title": "Citrix says breach exposed customers’ device management credentials",
+   "url": "https://therecord.media/citrix-cyberattack-breach-cloud",
+   "published": "2026-12-29T13:30:00Z",
+   "summary": "Citrix said an attacker broke into one of its cloud services on Christmas Eve and stole customer data, potentially exposing the passwords and keys organizations use to manage their employees’ phones and laptops.",
+   "image": "https://cms.therecord.media/uploads/ave_calvar_8_8xu_Jp8_M_unsplash_a03b8ab318.jpg",
+   "topics": [
+    "do",
+    "breach"
+   ],
+   "from": "record",
+   "site": "The Record"
+  },
+  {
+   "id": "2c91eb7e3b65",
+   "source": "krebs",
+   "title": "Yale New Haven Health to pay $7 million for cybersecurity failings leading to 2025 breach",
+   "url": "https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach",
+   "published": "2026-12-29T13:27:00Z",
+   "summary": "The attorneys general of New York, Connecticut and Massachusetts alleged that a hacker gained access to the academic health system — and data for about 5.83 million patients — after a firewall engineer temporarily turned off multifactor…",
+   "image": "https://cms.therecord.media/uploads/Yale_New_Haven_Hospital_1_a8b733c22b.jpg",
+   "topics": [
+    "do",
+    "breach"
+   ],
+   "from": "record",
+   "site": "The Record"
+  },
   {
    "id": "f96059099920",
    "source": "krebs",
@@ -185,20 +215,6 @@
    "from": "hibp",
    "site": "Have I Been Pwned",
    "image": "https://haveibeenpwned.com/Images/OG/LeakedCx"
-  },
-  {
-   "id": "1b31355d5490",
-   "source": "krebs",
-   "title": "Cyberattack on Krakow disrupts parking payments, municipal services",
-   "url": "https://therecord.media/krakow-poland-cyberattack-outages",
-   "published": "2026-12-28T13:00:00Z",
-   "summary": "A cyberattack on city hall in Krakow, Poland’s second-largest city, has disrupted most of the municipal administration’s electronic services, leaving residents struggling to obtain official documents, make payments and access public…",
-   "image": "https://cms.therecord.media/uploads/Krakow_Poland_ec19b40baf.jpg",
-   "topics": [
-    "breach"
-   ],
-   "from": "record",
-   "site": "The Record"
   },
   {
    "id": "bd3dada8b617",
@@ -389,20 +405,6 @@
    "from": "mwb",
    "site": "Malwarebytes",
    "image": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2026/12/set-up-new-phone.jpg"
-  },
-  {
-   "id": "bbafc4e6bd92",
-   "source": "krebs",
-   "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
-   "url": "https://therecord.media/moneygram-new-york-state-5-million-settlement",
-   "published": "2026-12-23T21:25:00Z",
-   "summary": "New York state's Department of Financial Services said MoneyGram violated several cybersecurity regulations before the attack. The digital payment company said it was pleased to have resolved the lawsuit.",
-   "image": "https://cms.therecord.media/uploads/Moneygram_envoi_dargent_96e6bf4288.jpg",
-   "topics": [
-    "breach"
-   ],
-   "from": "record",
-   "site": "The Record"
   },
   {
    "id": "e6017a7d53db",
