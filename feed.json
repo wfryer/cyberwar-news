@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T13:45:13Z",
+ "generatedAt": "2026-12-29T17:15:12Z",
  "sources": [
   {
    "id": "ftc",
@@ -39,7 +39,7 @@
    "status": {
     "state": "ok",
     "itemCount": 22,
-    "newest": "2026-12-29T13:30:00Z"
+    "newest": "2026-12-29T16:45:00Z"
    }
   },
   {
@@ -102,6 +102,20 @@
   }
  ],
  "items": [
+  {
+   "id": "f6d0bd6af9b2",
+   "source": "krebs",
+   "title": "Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty",
+   "url": "https://therecord.media/starlink-hack-vienna-students",
+   "published": "2026-12-29T16:45:00Z",
+   "summary": "Two university students in Vienna who bought second-hand Starlink dishes found a way to seize control of one of the satellite terminals’ operating systems, earning a $100,000 bug bounty from SpaceX.",
+   "image": "https://cms.therecord.media/uploads/Wien_Space_X_1_395347c586.jpg",
+   "topics": [
+    "breach"
+   ],
+   "from": "record",
+   "site": "The Record"
+  },
   {
    "id": "61da39fb5c3f",
    "source": "krebs",
@@ -182,20 +196,6 @@
    "published": "2026-12-28T17:15:00Z",
    "summary": "The fraudulent emails, sent in German and English, claimed there was a security threat to the 40th Chaos Communication Congress (40C3) and its attendees.",
    "image": "https://cms.therecord.media/uploads/hamburg_414c6d3f75.jpg",
-   "topics": [
-    "breach"
-   ],
-   "from": "record",
-   "site": "The Record"
-  },
-  {
-   "id": "777d214dbed7",
-   "source": "krebs",
-   "title": "French law firm whose clients include Telegram’s Durov confirms cyberattack",
-   "url": "https://therecord.media/france-cyberattack-ransomware-anubis",
-   "published": "2026-12-28T14:45:00Z",
-   "summary": "A prominent French law firm whose clients have included Telegram founder Pavel Durov and former French President Nicolas Sarkozy confirmed over the weekend that it was hit by a cyberattack after a ransomware group claimed responsibility…",
-   "image": "https://cms.therecord.media/uploads/Briefcase_b22e074260.jpg",
    "topics": [
     "breach"
    ],
