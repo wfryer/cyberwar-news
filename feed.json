@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T17:15:12Z",
+ "generatedAt": "2026-12-29T18:15:12Z",
  "sources": [
   {
    "id": "ftc",
@@ -82,7 +82,7 @@
    "status": {
     "state": "ok",
     "itemCount": 10,
-    "newest": "2026-12-23T01:28:46Z"
+    "newest": "2026-12-29T18:15:12Z"
    }
   },
   {
@@ -102,6 +102,20 @@
   }
  ],
  "items": [
+  {
+   "id": "070f95ea2d93",
+   "source": "sn",
+   "title": "Best of 2026 - The Biggest Security Stories of 2026",
+   "url": "https://twit.tv/shows/security-now/episodes/1111",
+   "published": "2026-12-29T18:15:12Z",
+   "summary": "Leo looks back at the biggest security stories & moments of 2026: MongoBleed: 87,000 Exposed MongoDB Servers OpenClaw: The Internet's Most Insecure AI Experiment 21 Years of Security Now — Live at Zero Trust World Cisco Sounds the Alarm…",
+   "image": "https://elroy.twit.tv/sites/default/files/styles/twit_thumb_720x405/public/images/episodes/2026/12/864140/hero/SN1111_thumbnail.jpg",
+   "topics": [
+    "deep"
+   ],
+   "from": "sn",
+   "site": "Security Now"
+  },
   {
    "id": "f6d0bd6af9b2",
    "source": "krebs",
@@ -855,20 +869,6 @@
    ],
    "from": "krebs",
    "site": "Krebs on Security"
-  },
-  {
-   "id": "d94a988eeb88",
-   "source": "sn",
-   "title": "Did AI Crack Quantum Crypto? - The Cryptography Incident Review Group's Assessment",
-   "url": "https://twit.tv/shows/security-now/episodes/1107",
-   "published": "2026-12-02T03:51:40Z",
-   "summary": "Rumors surged this week that AI had cracked RSA-2048, but the real story is even more fascinating: AI has begun reshaping cryptography, not by breaking it, but by possibly helping build stronger algorithms. From a fresh 1Password breach to…",
-   "image": "https://elroy.twit.tv/sites/default/files/styles/twit_thumb_720x405/public/images/episodes/2026/12/863893/hero/SN1107_thumbnail.jpg",
-   "topics": [
-    "deep"
-   ],
-   "from": "sn",
-   "site": "Security Now"
   },
   {
    "id": "253e52a9e36a",
