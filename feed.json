@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T21:30:12Z",
+ "generatedAt": "2026-12-29T23:30:13Z",
  "sources": [
   {
    "id": "ftc",
@@ -38,8 +38,8 @@
    "disclosure": "Malwarebytes sells security software. Its product news is left out here. The Record is published by Recorded Future, a company that sells security services.",
    "status": {
     "state": "ok",
-    "itemCount": 22,
-    "newest": "2026-12-29T21:19:00Z"
+    "itemCount": 23,
+    "newest": "2026-12-29T23:17:21Z"
    }
   },
   {
@@ -102,6 +102,20 @@
   }
  ],
  "items": [
+  {
+   "id": "46ddb5d571c3",
+   "source": "krebs",
+   "title": "Happy 17th Birthday to KrebsOnSecurity.com",
+   "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+   "published": "2026-12-29T23:17:21Z",
+   "summary": "KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we've learned about security. Despite featuring far fewer stories than…",
+   "image": "https://krebsonsecurity.com/wp-content/uploads/2026/12/ss-17.png",
+   "topics": [
+    "breach"
+   ],
+   "from": "krebs",
+   "site": "Krebs on Security"
+  },
   {
    "id": "0a99f45f0242",
    "source": "krebs",
