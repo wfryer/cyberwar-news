@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T18:30:18Z",
+ "generatedAt": "2026-12-29T21:30:12Z",
  "sources": [
   {
    "id": "ftc",
@@ -39,7 +39,7 @@
    "status": {
     "state": "ok",
     "itemCount": 22,
-    "newest": "2026-12-29T16:45:00Z"
+    "newest": "2026-12-29T21:19:00Z"
    }
   },
   {
@@ -102,6 +102,20 @@
   }
  ],
  "items": [
+  {
+   "id": "0a99f45f0242",
+   "source": "krebs",
+   "title": "Wyoming latest state to declare state of emergency after series of cyber intrusions",
+   "url": "https://therecord.media/wyoming-state-government-cyberattacks",
+   "published": "2026-12-29T21:19:00Z",
+   "summary": "The director of Wyoming's Department of Enterprise Technology Service said the state had “experienced a series of separate, similarly styled cyberattacks targeting state websites and infrastructure.”",
+   "image": "https://cms.therecord.media/uploads/pete_alexopoulos_ce5kz0_Ztw_PI_unsplash_786c3fce27.jpg",
+   "topics": [
+    "breach"
+   ],
+   "from": "record",
+   "site": "The Record"
+  },
   {
    "id": "070f95ea2d93",
    "source": "sn",
@@ -196,20 +210,6 @@
    "published": "2026-12-28T18:59:00Z",
    "summary": "Springer Nature, which reportedly hosts more than 13 percent of the world’s scientific papers, said in a Sunday press release that there is no evidence that research records have been affected by the breach.",
    "image": "https://cms.therecord.media/uploads/brain_1_65ffe32af5.jpg",
-   "topics": [
-    "breach"
-   ],
-   "from": "record",
-   "site": "The Record"
-  },
-  {
-   "id": "cc794371447f",
-   "source": "krebs",
-   "title": "Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees",
-   "url": "https://therecord.media/cyberattack-targets-hamburg-hacker-conference",
-   "published": "2026-12-28T17:15:00Z",
-   "summary": "The fraudulent emails, sent in German and English, claimed there was a security threat to the 40th Chaos Communication Congress (40C3) and its attendees.",
-   "image": "https://cms.therecord.media/uploads/hamburg_414c6d3f75.jpg",
    "topics": [
     "breach"
    ],
