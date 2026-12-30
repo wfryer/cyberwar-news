@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T18:45:14Z",
+ "generatedAt": "2026-12-30T19:30:13Z",
  "sources": [
   {
    "id": "ftc",
@@ -108,7 +108,7 @@
    "title": "Singapore grapples with wave of cyberattacks as HIV treatment provider discloses ransom demand",
    "url": "https://therecord.media/singapore-cyberattacks-hiv-ai",
    "published": "2026-12-30T18:30:00Z",
-   "summary": "A Singapore nonprofit providing HIV prevention and treatment on Tuesday said it received a ransom demand from a hacker claiming to have breached its testing registration system, the latest in a string of cyber incidents affecting the…",
+   "summary": "A Singapore nonprofit providing HIV prevention and treatment said it received a ransom demand from a hacker claiming to have breached its testing registration system, the latest in a string of cyber incidents affecting the country.",
    "image": "https://cms.therecord.media/uploads/Singapore_23fda7d4e3.jpg",
    "topics": [
     "breach"
