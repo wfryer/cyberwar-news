@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T13:30:35Z",
+ "generatedAt": "2026-12-30T16:00:15Z",
  "sources": [
   {
    "id": "ftc",
@@ -68,7 +68,7 @@
    "status": {
     "state": "ok",
     "itemCount": 14,
-    "newest": "2026-12-28T14:36:58Z"
+    "newest": "2026-12-30T14:30:42Z"
    }
   },
   {
@@ -102,6 +102,20 @@
   }
  ],
  "items": [
+  {
+   "id": "4325fba9f3eb",
+   "source": "hibp",
+   "title": "Vail Resorts - 8,945,406 breached accounts",
+   "url": "https://haveibeenpwned.com/Breach/Vail",
+   "published": "2026-12-30T14:30:42Z",
+   "summary": "In December 2026, ski resort operator Vail Resorts confirmed a data breach . The company had been named by the Inception extortion group, which subsequently published the data on its leak site. The breach exposed 8.9M unique email…",
+   "topics": [
+    "breach"
+   ],
+   "from": "hibp",
+   "site": "Have I Been Pwned",
+   "image": "https://haveibeenpwned.com/Images/OG/Vail"
+  },
   {
    "id": "2508678e311d",
    "source": "krebs",
@@ -870,20 +884,6 @@
    "from": "wes",
    "site": "Wes Fryer",
    "image": "https://img.youtube.com/vi/XvYjPKz2vl8/0.jpg"
-  },
-  {
-   "id": "91b8f15b2bba",
-   "source": "hibp",
-   "title": "LifeStance - 1,683,676 breached accounts",
-   "url": "https://haveibeenpwned.com/Breach/LifeStance",
-   "published": "2026-12-02T20:04:17Z",
-   "summary": "In December 2026, the Redwire ransomware group published data they claimed to have obtained from LifeStance Health . The group sent emails directly to patients of the mental and behavioural health services provider, claiming the company…",
-   "topics": [
-    "breach"
-   ],
-   "from": "hibp",
-   "site": "Have I Been Pwned",
-   "image": "https://haveibeenpwned.com/Images/OG/LifeStance"
   },
   {
    "id": "90ac76e5f96e",
