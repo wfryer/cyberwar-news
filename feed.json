@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T13:15:10Z",
+ "generatedAt": "2026-12-30T13:30:35Z",
  "sources": [
   {
    "id": "ftc",
@@ -39,7 +39,7 @@
    "status": {
     "state": "ok",
     "itemCount": 23,
-    "newest": "2026-12-30T00:00:00Z"
+    "newest": "2026-12-30T13:15:00Z"
    }
   },
   {
@@ -103,6 +103,49 @@
  ],
  "items": [
   {
+   "id": "2508678e311d",
+   "source": "krebs",
+   "title": "Slovakia confirms cyberattack on government systems",
+   "url": "https://therecord.media/slovakia-cyberattack-government-office",
+   "published": "2026-12-30T13:15:00Z",
+   "summary": "Slovakia’s Government Office — a body supporting the prime minister and cabinet — has taken some services offline as a precaution following a cyberattack.",
+   "image": "https://cms.therecord.media/uploads/Slovakia_Government_Office_8ee0095352.jpg",
+   "topics": [
+    "breach"
+   ],
+   "from": "record",
+   "site": "The Record"
+  },
+  {
+   "id": "a690f010197c",
+   "source": "krebs",
+   "title": "5 hard lessons in cybersecurity from 2026",
+   "url": "https://www.malwarebytes.com/blog/ai/2026/12/5-hard-lessons-in-cybersecurity-from-2026",
+   "published": "2026-12-30T13:11:00Z",
+   "summary": "Five lessons from a year that challenged our trust in technology and changed how cybercriminals operate.",
+   "image": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2026/04/Iphone_mobile_page_update-CTA.png?w=126",
+   "topics": [
+    "do",
+    "breach"
+   ],
+   "from": "mwb",
+   "site": "Malwarebytes"
+  },
+  {
+   "id": "74686739578c",
+   "source": "krebs",
+   "title": "AI agents breached dozens of systems in Uzbekistan hacking campaign",
+   "url": "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan",
+   "published": "2026-12-30T13:00:00Z",
+   "summary": "A hacker used autonomous artificial intelligence to scan Uzbekistan’s internet infrastructure and reportedly gained access to dozens of systems in approximately 16 hours, according to new research.",
+   "image": "https://cms.therecord.media/uploads/Screenshot_2026_12_30_at_12_56_07_9b45739a12.png",
+   "topics": [
+    "breach"
+   ],
+   "from": "record",
+   "site": "The Record"
+  },
+  {
    "id": "4cf2860291ad",
    "source": "flipboard",
    "title": "My Mom's Phone Call",
@@ -115,20 +158,6 @@
    "from": "wes",
    "site": "Wes Fryer",
    "image": ""
-  },
-  {
-   "id": "74686739578c",
-   "source": "krebs",
-   "title": "AI agents breached dozens of systems in Uzbekistan hacking campaign",
-   "url": "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan",
-   "published": "2026-12-30T00:00:00Z",
-   "summary": "A hacker used autonomous artificial intelligence to scan Uzbekistan’s internet infrastructure and reportedly gained access to dozens of systems in approximately 16 hours, according to new research.",
-   "image": "https://cms.therecord.media/uploads/Screenshot_2026_12_30_at_12_56_07_9b45739a12.png",
-   "topics": [
-    "breach"
-   ],
-   "from": "record",
-   "site": "The Record"
   },
   {
    "id": "46ddb5d571c3",
@@ -229,20 +258,6 @@
    "from": "mwb",
    "site": "Malwarebytes",
    "image": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2026/11/forgotten_phone.png"
-  },
-  {
-   "id": "8fc898b2f53a",
-   "source": "krebs",
-   "title": "University of Arizona delays classes after cyberattack",
-   "url": "https://therecord.media/arizona-cyberattack-university-ai",
-   "published": "2026-12-28T19:15:00Z",
-   "summary": "A cyberattack forced the University of Arizona to shut down most campus systems and delay winter classes.",
-   "image": "https://cms.therecord.media/uploads/U_of_Arizona_5e12a8de27.jpg",
-   "topics": [
-    "breach"
-   ],
-   "from": "record",
-   "site": "The Record"
   },
   {
    "id": "dcf013419fb4",
@@ -489,20 +504,6 @@
    ],
    "from": "sn",
    "site": "Security Now"
-  },
-  {
-   "id": "6486a524bd76",
-   "source": "krebs",
-   "title": "Coinbase customers’ stolen ID details could fuel identity fraud",
-   "url": "https://www.malwarebytes.com/blog/data-breaches/2026/12/coinbase-customers-stolen-id-details-could-fuel-identity-fraud",
-   "published": "2026-12-22T13:57:23Z",
-   "summary": "A breach at identity verification provider AU10TIX exposed sensitive ID data belonging to Coinbase customers.",
-   "image": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2026/12/coinbase_graphs.png",
-   "topics": [
-    "breach"
-   ],
-   "from": "mwb",
-   "site": "Malwarebytes"
   },
   {
    "id": "c529b7d71ebb",
