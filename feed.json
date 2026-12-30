@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T08:00:15Z",
+ "generatedAt": "2026-12-30T10:30:14Z",
  "sources": [
   {
    "id": "ftc",
@@ -96,12 +96,26 @@
    "disclosure": "In the interviews, Nicole Perlroth invests in cybersecurity companies. Kevin Mandia runs Armadin, an AI security company, and Evan Peña is a founder there.",
    "status": {
     "state": "ok",
-    "itemCount": 12,
-    "newest": "2026-12-27T15:28:25Z"
+    "itemCount": 13,
+    "newest": "2026-12-30T00:06:12Z"
    }
   }
  ],
  "items": [
+  {
+   "id": "4cf2860291ad",
+   "source": "flipboard",
+   "title": "My Mom's Phone Call",
+   "url": "https://wfryer.substack.com/p/my-moms-phone-call",
+   "published": "2026-12-30T00:06:12Z",
+   "summary": "From Media Literacy with Wes. Three habits to outsmart AI-powered scams",
+   "topics": [
+    "do"
+   ],
+   "from": "wes",
+   "site": "Wes Fryer",
+   "image": ""
+  },
   {
    "id": "46ddb5d571c3",
    "source": "krebs",
