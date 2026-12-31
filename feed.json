@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T10:30:09Z",
+ "generatedAt": "2026-12-31T13:00:13Z",
  "sources": [
   {
    "id": "ftc",
@@ -39,7 +39,7 @@
    "status": {
     "state": "ok",
     "itemCount": 23,
-    "newest": "2026-12-31T00:00:00Z"
+    "newest": "2026-12-31T11:00:00Z"
    }
   },
   {
@@ -102,6 +102,20 @@
   }
  ],
  "items": [
+  {
+   "id": "419584889c10",
+   "source": "krebs",
+   "title": "European banks shut off online services as cyberattacks surge",
+   "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+   "published": "2026-12-31T11:00:00Z",
+   "summary": "At least 18 banks in six European countries have restricted their online services over the past two weeks — some after security breaches, others as a precaution — amid growing concerns that AI-enabled cyberattacks could cause widespread…",
+   "image": "https://cms.therecord.media/uploads/Screenshot_2026_12_31_at_10_20_54_baa74fd010.png",
+   "topics": [
+    "breach"
+   ],
+   "from": "record",
+   "site": "The Record"
+  },
   {
    "id": "ff2bbb1d9ec5",
    "source": "ftc",
@@ -221,20 +235,6 @@
    "image": "",
    "from": "ftc",
    "site": "FTC"
-  },
-  {
-   "id": "419584889c10",
-   "source": "krebs",
-   "title": "European banks shut off online services as cyberattacks surge",
-   "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
-   "published": "2026-12-31T00:00:00Z",
-   "summary": "At least 18 banks in six European countries have restricted their online services over the past two weeks — some after security breaches while others as a precaution — amid growing concerns that AI-enabled cyberattacks could cause…",
-   "image": "https://cms.therecord.media/uploads/Screenshot_2026_12_31_at_10_20_54_baa74fd010.png",
-   "topics": [
-    "breach"
-   ],
-   "from": "record",
-   "site": "The Record"
   },
   {
    "id": "a0d692c8718f",
