@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T13:30:27Z",
+ "generatedAt": "2026-12-31T14:30:25Z",
  "sources": [
   {
    "id": "ftc",
@@ -39,7 +39,7 @@
    "status": {
     "state": "ok",
     "itemCount": 23,
-    "newest": "2026-12-31T13:15:00Z"
+    "newest": "2026-12-31T14:15:00Z"
    }
   },
   {
@@ -102,6 +102,20 @@
   }
  ],
  "items": [
+  {
+   "id": "c2f91f5b1a53",
+   "source": "krebs",
+   "title": "France pulls the plug on state websites amid ‘unprecedented’ hacks",
+   "url": "https://therecord.media/france-cyberattacks-website-offline",
+   "published": "2026-12-31T14:15:00Z",
+   "summary": "The French government took its tax website offline and suspended driver’s license applications following a cyber intrusion, with Prime Minister Sébastien Lecornu warning that an unprecedented wave of cyberattacks is disrupting public…",
+   "image": "https://cms.therecord.media/uploads/ANSSI_9afa0eb9cf.jpg",
+   "topics": [
+    "breach"
+   ],
+   "from": "record",
+   "site": "The Record"
+  },
   {
    "id": "d16b2ade6a70",
    "source": "krebs",
@@ -320,20 +334,6 @@
    ],
    "from": "mwb",
    "site": "Malwarebytes"
-  },
-  {
-   "id": "74686739578c",
-   "source": "krebs",
-   "title": "AI agents breached dozens of systems in Uzbekistan hacking campaign",
-   "url": "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan",
-   "published": "2026-12-30T13:00:00Z",
-   "summary": "A hacker used autonomous artificial intelligence to scan Uzbekistan’s internet infrastructure and reportedly gained access to dozens of systems in approximately 16 hours, according to new research.",
-   "image": "https://cms.therecord.media/uploads/Screenshot_2026_12_30_at_12_56_07_9b45739a12.png",
-   "topics": [
-    "breach"
-   ],
-   "from": "record",
-   "site": "The Record"
   },
   {
    "id": "4cf2860291ad",
