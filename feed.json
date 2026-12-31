@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T08:00:09Z",
+ "generatedAt": "2026-12-31T10:30:09Z",
  "sources": [
   {
    "id": "ftc",
@@ -39,7 +39,7 @@
    "status": {
     "state": "ok",
     "itemCount": 23,
-    "newest": "2026-12-30T19:55:00Z"
+    "newest": "2026-12-31T00:00:00Z"
    }
   },
   {
@@ -223,6 +223,20 @@
    "site": "FTC"
   },
   {
+   "id": "419584889c10",
+   "source": "krebs",
+   "title": "European banks shut off online services as cyberattacks surge",
+   "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+   "published": "2026-12-31T00:00:00Z",
+   "summary": "At least 18 banks in six European countries have restricted their online services over the past two weeks — some after security breaches while others as a precaution — amid growing concerns that AI-enabled cyberattacks could cause…",
+   "image": "https://cms.therecord.media/uploads/Screenshot_2026_12_31_at_10_20_54_baa74fd010.png",
+   "topics": [
+    "breach"
+   ],
+   "from": "record",
+   "site": "The Record"
+  },
+  {
    "id": "a0d692c8718f",
    "source": "krebs",
    "title": "Rhode Island cancels New Year court dates after cyberattack",
@@ -362,20 +376,6 @@
    ],
    "from": "sn",
    "site": "Security Now"
-  },
-  {
-   "id": "f6d0bd6af9b2",
-   "source": "krebs",
-   "title": "Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty",
-   "url": "https://therecord.media/starlink-hack-vienna-students",
-   "published": "2026-12-29T16:45:00Z",
-   "summary": "Two university students in Vienna who bought second-hand Starlink dishes found a way to seize control of one of the satellite terminals’ operating systems, earning a $100,000 bug bounty from SpaceX.",
-   "image": "https://cms.therecord.media/uploads/Wien_Space_X_1_395347c586.jpg",
-   "topics": [
-    "breach"
-   ],
-   "from": "record",
-   "site": "The Record"
   },
   {
    "id": "f96059099920",
