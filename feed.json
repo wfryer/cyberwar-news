@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T20:15:12Z",
+ "generatedAt": "2026-12-31T02:15:12Z",
  "sources": [
   {
    "id": "ftc",
@@ -11,8 +11,8 @@
    "homepage": "https://consumer.ftc.gov/consumer-alerts",
    "status": {
     "state": "ok",
-    "itemCount": 13,
-    "newest": "2026-12-21T16:19:00Z"
+    "itemCount": 20,
+    "newest": "2026-12-31T02:15:12Z"
    }
   },
   {
@@ -102,6 +102,126 @@
   }
  ],
  "items": [
+  {
+   "id": "ff2bbb1d9ec5",
+   "source": "ftc",
+   "title": "Buying something online? Here are some ways to protect yourself",
+   "url": "https://consumer.ftc.gov/consumer-alerts/2026/11/buying-something-online-here-are-some-ways-protect-yourself",
+   "published": "2026-12-31T02:15:12Z",
+   "summary": "",
+   "topics": [
+    "do"
+   ],
+   "dateApprox": true,
+   "from": "ftc",
+   "site": "FTC",
+   "image": ""
+  },
+  {
+   "id": "c1dd3ca81377",
+   "source": "ftc",
+   "title": "How to avoid holiday shopping scams in your search results",
+   "url": "https://consumer.ftc.gov/consumer-alerts/2026/11/how-avoid-holiday-shopping-scams-your-search-results",
+   "published": "2026-12-31T02:15:12Z",
+   "summary": "",
+   "topics": [
+    "do"
+   ],
+   "dateApprox": true,
+   "from": "ftc",
+   "site": "FTC",
+   "image": ""
+  },
+  {
+   "id": "9a7fa87bfb90",
+   "source": "ftc",
+   "title": "Three new tactics scammers use to go after VA benefits",
+   "url": "https://consumer.ftc.gov/consumer-alerts/2026/11/three-new-tactics-scammers-use-go-after-va-benefits",
+   "published": "2026-12-31T02:15:12Z",
+   "summary": "",
+   "topics": [
+    "do"
+   ],
+   "dateApprox": true,
+   "from": "ftc",
+   "site": "FTC",
+   "image": "https://consumer.ftc.gov/system/files/styles/social_standard/private/consumer_ftc_gov/images/articlegraphics_military_1200x630_en_0.png?h=ec041e41&itok=r7ZHfBnR"
+  },
+  {
+   "id": "96a9e3fc0345",
+   "source": "ftc",
+   "title": "A Veterans Day reminder on how to spot scams on social media",
+   "url": "https://consumer.ftc.gov/consumer-alerts/2026/11/veterans-day-reminder-how-spot-scams-social-media",
+   "published": "2026-12-31T02:15:12Z",
+   "summary": "",
+   "topics": [
+    "do"
+   ],
+   "dateApprox": true,
+   "from": "ftc",
+   "site": "FTC",
+   "image": ""
+  },
+  {
+   "id": "702f85809bd0",
+   "source": "ftc",
+   "title": "“Grandpa, I need your help!” How to spot and avoid grandkid scams",
+   "url": "https://consumer.ftc.gov/consumer-alerts/2026/11/grandpa-i-need-your-help-how-spot-and-avoid-grandkid-scams",
+   "published": "2026-12-31T02:15:12Z",
+   "summary": "",
+   "topics": [
+    "do"
+   ],
+   "dateApprox": true,
+   "from": "ftc",
+   "site": "FTC",
+   "image": ""
+  },
+  {
+   "id": "5d40c8914a30",
+   "source": "ftc",
+   "title": "How to spot fake FTC websites and FTC impersonators",
+   "url": "https://consumer.ftc.gov/consumer-alerts/2026/11/how-spot-fake-ftc-websites-and-ftc-impersonators",
+   "published": "2026-12-31T02:15:12Z",
+   "summary": "",
+   "topics": [
+    "do"
+   ],
+   "dateApprox": true,
+   "from": "ftc",
+   "site": "FTC",
+   "image": ""
+  },
+  {
+   "id": "093fd77818e9",
+   "source": "ftc",
+   "title": "Share your scam story: Global fraud networks and you",
+   "url": "https://consumer.ftc.gov/consumer-alerts/2026/11/share-your-scam-story-global-fraud-networks-and-you",
+   "published": "2026-12-31T02:15:12Z",
+   "summary": "",
+   "topics": [
+    "do"
+   ],
+   "dateApprox": true,
+   "from": "ftc",
+   "site": "FTC",
+   "image": ""
+  },
+  {
+   "id": "03da5bc0c9cb",
+   "source": "ftc",
+   "title": "Buy from small businesses — not scammers — this Saturday",
+   "url": "https://consumer.ftc.gov/consumer-alerts/2026/11/buy-small-businesses-not-scammers-saturday",
+   "published": "2026-12-31T02:15:12Z",
+   "summary": "",
+   "topics": [
+    "do"
+   ],
+   "dateApprox": true,
+   "from": "ftc",
+   "site": "FTC",
+   "image": ""
+  },
   {
    "id": "a0d692c8718f",
    "source": "krebs",
@@ -550,7 +670,7 @@
    "title": "Take a pass on scammy passport websites",
    "url": "https://consumer.ftc.gov/consumer-alerts/2026/12/take-pass-scammy-passport-websites",
    "published": "2026-12-21T16:19:00Z",
-   "summary": "By BCP Staff Whether you’re renewing your passport or applying for the first time, you’re likely to start with a quick online search. But clicking the top search results could land you a long way from your desired destination — and into…",
+   "summary": "",
    "topics": [
     "do"
    ],
@@ -564,7 +684,7 @@
    "title": "A last-minute reminder about how to avoid holiday shopping scams online",
    "url": "https://consumer.ftc.gov/consumer-alerts/2026/12/last-minute-reminder-about-how-avoid-holiday-shopping-scams-online",
    "published": "2026-12-21T13:12:00Z",
-   "summary": "By BCP Staff As the holidays get closer, ads on social media can inspire you to make last-minute holiday purchases. But clicking the wrong ad and buying from a scam site can ruin your budget and your holiday cheer. Whether you’re on the…",
+   "summary": "",
    "topics": [
     "do"
    ],
@@ -606,7 +726,7 @@
    "title": "Scammers are still pretending to be Chairman Andrew Ferguson",
    "url": "https://consumer.ftc.gov/consumer-alerts/2026/12/scammers-are-still-pretending-be-chairman-andrew-ferguson",
    "published": "2026-12-16T22:31:00Z",
-   "summary": "By BCP Staff Scammers pretending to be FTC Chairman Andrew Ferguson have found a new twist: they now ask you to put your money in a shoebox and mail it to him to protect it. That’s a lie — and it’s a scam. FTC Chairman Ferguson will never…",
+   "summary": "",
    "topics": [
     "do"
    ],
@@ -706,7 +826,7 @@
    "title": "Avoiding work-from-home scams this holiday season",
    "url": "https://consumer.ftc.gov/consumer-alerts/2026/12/avoiding-work-home-scams-holiday-season",
    "published": "2026-12-14T15:38:00Z",
-   "summary": "By BCP Staff Bringing in more money can help any time of year, but especially during and right after the holidays. It might be tempting to respond to a random text, email, messenger app, or social media message offering you a remote gig…",
+   "summary": "",
    "topics": [
     "do"
    ],
@@ -764,7 +884,7 @@
    "title": "Looking for seasonal work? Steer clear of job scams",
    "url": "https://consumer.ftc.gov/consumer-alerts/2026/12/looking-seasonal-work-steer-clear-job-scams",
    "published": "2026-12-10T14:45:00Z",
-   "summary": "By BCP Staff With the holidays coming up, there are more opportunities for seasonal work. You may see temporary work postings on job websites and social media, but unfortunately, some of those are scams. Here’s how these scams work, along…",
+   "summary": "",
    "topics": [
     "do"
    ],
@@ -778,7 +898,7 @@
    "title": "Scammers impersonate real charities on crowdfunding sites",
    "url": "https://consumer.ftc.gov/consumer-alerts/2026/12/scammers-impersonate-real-charities-crowdfunding-sites",
    "published": "2026-12-09T19:30:00Z",
-   "summary": "By BCP Staff If you’re active on social media, you’ve probably seen posts asking for donations to crowdfunding campaigns hosted on platforms like GoFundMe, Kickstarter, and Indiegogo. Crowdfunding is a way to raise money person-to-person…",
+   "summary": "",
    "topics": [
     "do"
    ],
@@ -865,9 +985,9 @@
    "topics": [
     "do"
    ],
+   "image": "https://consumer.ftc.gov/themes/custom/cfg_uswds/img/ftc_social_share_default_en.jpg",
    "from": "ftc",
-   "site": "FTC",
-   "image": "https://consumer.ftc.gov/themes/custom/cfg_uswds/img/ftc_social_share_default_en.jpg"
+   "site": "FTC"
   },
   {
    "id": "19258b5d5fe3",
@@ -910,20 +1030,6 @@
    "from": "ic3",
    "site": "FBI",
    "image": ""
-  },
-  {
-   "id": "f2ad47c762f9",
-   "source": "ftc",
-   "title": "How to avoid charity scams when donating this Giving Tuesday",
-   "url": "https://consumer.ftc.gov/consumer-alerts/2026/11/how-avoid-charity-scams-when-donating-giving-tuesday",
-   "published": "2026-11-30T13:33:00Z",
-   "summary": "By BCP Staff Tomorrow is Giving Tuesday, a great opportunity to donate money to causes you care about. While plenty of legitimate charities are counting on your support, scammers are also looking to steal from generous donors. Here’s how…",
-   "topics": [
-    "do"
-   ],
-   "image": "https://consumer.ftc.gov/system/files/styles/social_standard/private/consumer_ftc_gov/images/ArticleGraphics_Donating-to-Charity_1200x630_EN.png?h=ec041e41&itok=dVpkCoJh",
-   "from": "ftc",
-   "site": "FTC"
   },
   {
    "id": "05793ec7f601",
