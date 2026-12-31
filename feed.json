@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T14:30:25Z",
+ "generatedAt": "2026-12-31T14:45:13Z",
  "sources": [
   {
    "id": "ftc",
@@ -39,7 +39,7 @@
    "status": {
     "state": "ok",
     "itemCount": 23,
-    "newest": "2026-12-31T14:15:00Z"
+    "newest": "2026-12-31T14:37:00Z"
    }
   },
   {
@@ -102,6 +102,20 @@
   }
  ],
  "items": [
+  {
+   "id": "d5f6fd2bba18",
+   "source": "krebs",
+   "title": "Italian luxury brand Brunello Cucinelli confirms data theft, ransom demand",
+   "url": "https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom",
+   "published": "2026-12-31T14:37:00Z",
+   "summary": "The company said it received the demand on December 30 and was investigating whether the attack was linked to a breach disclosed earlier this month, when a ransomware group claimed to have stolen data from four major Italian luxury brands.",
+   "image": "https://cms.therecord.media/uploads/brunello_cucinelli_0641ef1e89.jpg",
+   "topics": [
+    "breach"
+   ],
+   "from": "record",
+   "site": "The Record"
+  },
   {
    "id": "c2f91f5b1a53",
    "source": "krebs",
@@ -305,20 +319,6 @@
    "from": "hibp",
    "site": "Have I Been Pwned",
    "image": "https://haveibeenpwned.com/Images/OG/Vail"
-  },
-  {
-   "id": "2508678e311d",
-   "source": "krebs",
-   "title": "Slovakia confirms cyberattack on government systems",
-   "url": "https://therecord.media/slovakia-cyberattack-government-office",
-   "published": "2026-12-30T13:15:00Z",
-   "summary": "Slovakia’s Government Office — a body supporting the prime minister and cabinet — has taken some services offline as a precaution following a cyberattack.",
-   "image": "https://cms.therecord.media/uploads/Slovakia_Government_Office_8ee0095352.jpg",
-   "topics": [
-    "breach"
-   ],
-   "from": "record",
-   "site": "The Record"
   },
   {
    "id": "a690f010197c",
