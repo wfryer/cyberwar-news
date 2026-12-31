@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T14:45:13Z",
+ "generatedAt": "2026-12-31T16:45:11Z",
  "sources": [
   {
    "id": "ftc",
@@ -68,7 +68,7 @@
    "status": {
     "state": "ok",
     "itemCount": 14,
-    "newest": "2026-12-30T14:30:42Z"
+    "newest": "2026-12-31T15:44:51Z"
    }
   },
   {
@@ -102,6 +102,19 @@
   }
  ],
  "items": [
+  {
+   "id": "99650fa7cd33",
+   "source": "hibp",
+   "title": "Weekly Update 536: live with Scott Helme from a cabin in the Norwegian mountains",
+   "url": "https://www.troyhunt.com/weekly-update-536/",
+   "published": "2026-12-31T15:44:51Z",
+   "summary": "Presently sponsored by: Report URI: Guarding you from rogue JavaScript! Don’t get pwned; get real-time alerts & prevent breaches #SecureYourSite We're ending the year in an extraordinary, unprecedented time for cybersecurity. Even since…",
+   "image": "https://storage.ghost.io/c/fb/33/fb3391dc-723d-4e74-b95a-d641b5feb38e/content/images/2026/12/vActEeNgyXo.jpg",
+   "topics": [
+    "deep"
+   ],
+   "from": "hunt"
+  },
   {
    "id": "d5f6fd2bba18",
    "source": "krebs",
@@ -1106,19 +1119,6 @@
    "from": "picks",
    "site": "YouTube",
    "image": "https://i.ytimg.com/vi/f1jI38-E0rQ/mqdefault.jpg"
-  },
-  {
-   "id": "2e92de5c4e42",
-   "source": "hibp",
-   "title": "Here's Why Data Breach Disclosure is so Hard: Lessons from Hundreds of Emails with Hacked Companies",
-   "url": "https://www.troyhunt.com/heres-why-data-breach-disclosure-is-so-hard-lessons-from-hundreds-of-emails-with-hacked-companies/",
-   "published": "2026-11-23T07:58:47Z",
-   "summary": "Presently sponsored by: Report URI: Guarding you from rogue JavaScript! Don’t get pwned; get real-time alerts & prevent breaches #SecureYourSite When I asked Claude to write the blog post below, I already knew what was in the messages it…",
-   "image": "https://storage.ghost.io/c/fb/33/fb3391dc-723d-4e74-b95a-d641b5feb38e/content/images/2026/11/4----Marked-up-close-up@2x.png",
-   "topics": [
-    "deep"
-   ],
-   "from": "hunt"
   },
   {
    "id": "93138fbb4db2",
