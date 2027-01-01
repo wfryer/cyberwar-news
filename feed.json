@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T12:30:08Z",
+ "generatedAt": "2027-01-01T17:45:28Z",
  "sources": [
   {
    "id": "ftc",
@@ -10,9 +10,10 @@
    "description": "Short, plain-language warnings from the FTC about current scams, and public warnings from the FBI's Internet Crime Complaint Center. Some FBI alerts are written for businesses.",
    "homepage": "https://consumer.ftc.gov/consumer-alerts",
    "status": {
-    "state": "ok",
+    "state": "error",
     "itemCount": 20,
-    "newest": "2026-12-31T02:15:12Z"
+    "newest": "2026-12-31T02:15:12Z",
+    "error": "ic3: https://www.ic3.gov/PSA/RSS: HTTPError: HTTP Error 403: Forbidden"
    }
   },
   {
@@ -729,9 +730,9 @@
    "topics": [
     "do"
    ],
+   "image": "",
    "from": "ic3",
-   "site": "FBI",
-   "image": ""
+   "site": "FBI"
   },
   {
    "id": "1c21ec1bf296",
@@ -984,9 +985,9 @@
    "topics": [
     "do"
    ],
+   "image": "",
    "from": "ic3",
-   "site": "FBI",
-   "image": ""
+   "site": "FBI"
   },
   {
    "id": "dc6416903032",
@@ -1040,9 +1041,9 @@
    "topics": [
     "do"
    ],
+   "image": "",
    "from": "ic3",
-   "site": "FBI",
-   "image": ""
+   "site": "FBI"
   },
   {
    "id": "05793ec7f601",
@@ -1229,9 +1230,9 @@
    "topics": [
     "do"
    ],
+   "image": "",
    "from": "ic3",
-   "site": "FBI",
-   "image": ""
+   "site": "FBI"
   },
   {
    "id": "a9b2b4a8fae1",
@@ -1243,9 +1244,9 @@
    "topics": [
     "do"
    ],
+   "image": "",
    "from": "ic3",
-   "site": "FBI",
-   "image": ""
+   "site": "FBI"
   },
   {
    "id": "dd027283a3ba",
