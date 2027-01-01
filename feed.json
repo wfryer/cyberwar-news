@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T08:00:10Z",
+ "generatedAt": "2027-01-01T12:30:08Z",
  "sources": [
   {
    "id": "ftc",
@@ -39,7 +39,7 @@
    "status": {
     "state": "ok",
     "itemCount": 23,
-    "newest": "2026-12-31T14:37:00Z"
+    "newest": "2027-01-01T12:10:00Z"
    }
   },
   {
@@ -102,6 +102,20 @@
   }
  ],
  "items": [
+  {
+   "id": "909909078171",
+   "source": "krebs",
+   "title": "The 30-minute New Year security reset",
+   "url": "https://www.malwarebytes.com/blog/how-to/2027/01/the-30-minute-new-year-security-reset",
+   "published": "2027-01-01T12:10:00Z",
+   "summary": "Seven steps you can start in half an hour to help you stay safer online in the new year.",
+   "topics": [
+    "do"
+   ],
+   "from": "mwb",
+   "site": "Malwarebytes",
+   "image": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2026/12/2027_New_Year.png"
+  },
   {
    "id": "99650fa7cd33",
    "source": "hibp",
@@ -621,20 +635,6 @@
    "from": "hibp",
    "site": "Have I Been Pwned",
    "image": "https://haveibeenpwned.com/Images/OG/StanleyBlackAndDecker"
-  },
-  {
-   "id": "d962f7915038",
-   "source": "krebs",
-   "title": "Apple fixes exploited iPhone flaw in latest security update",
-   "url": "https://www.malwarebytes.com/blog/bugs/2026/12/apple-fixes-exploited-iphone-flaw-in-latest-security-update",
-   "published": "2026-12-23T12:05:48Z",
-   "summary": "Update now: Apple has released security fixes for iPhone, iPad, Mac, and other devices, including a flaw used in targeted attacks.",
-   "image": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2026/12/apple-update.jpg",
-   "topics": [
-    "do"
-   ],
-   "from": "mwb",
-   "site": "Malwarebytes"
   },
   {
    "id": "6814cdb1dd01",
